@@ -88,7 +88,7 @@
 | 应用代码或词包变化 | `npm test`、`npm run build` |
 | 界面或学习操作变化 | 在上述检查外执行 `npm run test:ui`，并查看相关截图 |
 | 本机内容校审 | `npm run editorial`，端口4175；真实校审记录会写回仓库 |
-| 隔离校审测试 | 界面测试自动启动4176端口及临时词库，不对4175的真实词库提交虚构校审 |
+| 隔离校审测试 | 界面测试自动启动34173与34176端口及临时词库，不对4175的真实词库提交虚构校审 |
 | Windows打包 | 最终生产构建后执行 `npm run package:windows` |
 | 安卓打包 | 最终生产构建后执行 `npm run android:sync`，再执行已配置工具目录的 `scripts/build-android.ps1`；见 README |
 | 正式发行检查 | `npm run release:check`；当前未完成项会列为待办并返回退出码2 |

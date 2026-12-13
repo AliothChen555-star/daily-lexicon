@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { content, families, familyById, topics, topicById, scenes, sceneById, concepts, conceptById, words, wordById, type Word } from './content';
+import { matchesWord, content, families, familyById, topics, topicById, scenes, sceneById, concepts, conceptById, words, wordById, type Word } from './content';
 import { activeEvents, courseQueue, coveredWords, currentRound, dayEvents, getPlan, intervalLabel, learnedWords, MODE_NAMES, previewIntervals, reviewQueue, streak, todayCourseDone, type AppState, type Grade, type OrderMode, type Settings, type StudyMode } from './engine';
 import { Icon, WeekChart, WordBody } from './components';
 
@@ -43,38 +43,145 @@ export function StudyPage({ state, now, session, word, flipped, grading, flip, g
   </main>;
 }
 
+const INDEX_PAGE_SIZE = 120;
+
+function IndexPagination({ label, currentPage, pageCount, onPageChange }: {
+  label: string;
+  currentPage: number;
+  pageCount: number;
+  onPageChange: (page: number) => void;
+}) {
+  if (pageCount <= 1) return null;
+  return <nav className="catalog-pager" aria-label={label}>
+    <button className="text-link" disabled={currentPage === 0} onClick={() => onPageChange(currentPage - 1)}>上一页</button>
+    <span aria-live="polite">第 {currentPage + 1} / {pageCount} 页</span>
+    <button className="text-link" disabled={currentPage + 1 === pageCount} onClick={() => onPageChange(currentPage + 1)}>下一页</button>
+  </nav>;
+}
+
 export function LibraryPage({ state, onWord, play, onBookmark }: BaseProps & { onBookmark: (id: string) => void }) {
   const [query,setQuery] = useState('');
+  const [pageIndex,setPageIndex] = useState(0);
   const [topic,setTopic] = useState(() => { const id=sessionStorage.getItem('lexicon-topic') ?? ''; sessionStorage.removeItem('lexicon-topic'); return topicById.has(id)?id:''; });
   const [scene,setScene]=useState(''),[concept,setConcept]=useState('');
   const [level,setLevel] = useState(''); const [status,setStatus] = useState('');
   const learned = learnedWords(state), search=query.trim().toLowerCase();
-  const chooseTopic=(id:string)=>{setTopic(id);setScene('');setConcept('');};
-  const chooseScene=(id:string)=>{setScene(id);setConcept('');};
+  const chooseTopic=(id:string)=>{setTopic(id);setScene('');setConcept('');setPageIndex(0);};
+  const chooseScene=(id:string)=>{setScene(id);setConcept('');setPageIndex(0);};
   const clear=()=>{setQuery('');chooseTopic('');setLevel('');setStatus('');};
-  const filtered = words.filter(w => (!topic || w.topic===topic) && (!scene || w.scene===scene) && (!concept || w.concept===concept) && (!level || w.level===level) && (!search || `${w.word} ${w.meaning}`.toLowerCase().includes(search)) && (!status || (status==='saved' ? state.bookmarks.includes(w.id) : status==='read' ? learned.has(w.id) : !learned.has(w.id))));
+  const filtered = words.filter(w => (!topic || w.topic===topic) && (!scene || w.scene===scene) && (!concept || w.concept===concept) && (!level || w.level===level) && (!search || matchesWord(w, search)) && (!status || (status==='saved' ? state.bookmarks.includes(w.id) : status==='read' ? learned.has(w.id) : !learned.has(w.id))));
+  // Preserve the course order of the remaining matches and all active filters.
+  if (search) {
+    const index=filtered.findIndex(word=>word.word.toLowerCase()===search);
+    if (index>0) filtered.unshift(...filtered.splice(index,1));
+  }
+  const pageCount = Math.ceil(filtered.length / INDEX_PAGE_SIZE);
+  const currentPage = Math.min(pageIndex, Math.max(0, pageCount - 1));
+  const firstResult = currentPage * INDEX_PAGE_SIZE;
+  const visibleWords = filtered.slice(firstResult, firstResult + INDEX_PAGE_SIZE);
   const topicScenes=scenes.filter(s=>s.topic===topic),sceneConcepts=concepts.filter(c=>c.scene===scene);
   return <main className="catalog-page"><div className="page-heading"><div><p className="story-kicker">词库目录 / 本地词库 {words.length} 词</p><h1>把词放回语境里。</h1><p>{topics.length} 个主题，{scenes.length} 个场景，{concepts.length} 个概念分块。一层一层找到单词的位置。</p></div><span className="edition-number">{words.length}<small>个词条</small></span></div>
-    <div className="catalog-controls"><label className="search-field"><Icon name="search"/><input aria-label="搜索单词或中文释义" placeholder="搜索单词或中文释义" value={query} onChange={e => setQuery(e.target.value)}/></label><select aria-label="词汇级别" value={level} onChange={e => setLevel(e.target.value)}><option value="">全部级别</option>{['基础','四级','六级','扩展'].map(x => <option key={x}>{x}</option>)}</select><select aria-label="学习状态" value={status} onChange={e => setStatus(e.target.value)}><option value="">全部状态</option><option value="saved">我的收藏</option><option value="read">已经读过</option><option value="unread">尚未读过</option></select></div>
+    <div className="catalog-controls"><label className="search-field"><Icon name="search"/><input aria-label="搜索单词或中文释义" placeholder="搜索单词或中文释义" value={query} onChange={e => {setQuery(e.target.value);setPageIndex(0);}}/></label><select aria-label="词汇级别" value={level} onChange={e => {setLevel(e.target.value);setPageIndex(0);}}><option value="">全部级别</option>{['基础','四级','六级','扩展'].map(x => <option key={x}>{x}</option>)}</select><select aria-label="学习状态" value={status} onChange={e => {setStatus(e.target.value);setPageIndex(0);}}><option value="">全部状态</option><option value="saved">我的收藏</option><option value="read">已经读过</option><option value="unread">尚未读过</option></select></div>
     <div className="topic-tabs catalog-topics" aria-label="语义主题"><button className={!topic ? 'selected' : ''} aria-pressed={!topic} onClick={() => chooseTopic('')}>全部词汇</button>{topics.map(t => <button key={t.id} className={topic===t.id ? 'selected' : ''} aria-pressed={topic===t.id} onClick={() => chooseTopic(t.id)}>{t.label}</button>)}</div>
     <section className="semantic-directory" aria-label="三级语义目录">
       <div className="semantic-filter-row"><div className="directory-label"><Icon name="book" size={19}/><span>主题 / 场景 / 概念</span></div>
         <label>场景<select aria-label="学习场景" disabled={!topic} value={scene} onChange={e=>chooseScene(e.target.value)}><option value="">{topic?'全部场景':'先选择一个主题'}</option>{topicScenes.map(s=><option value={s.id} key={s.id}>{s.label}（{s.words.length}）</option>)}</select></label>
-        <label>概念<select aria-label="概念分块" disabled={!scene} value={concept} onChange={e=>setConcept(e.target.value)}><option value="">{scene?'全部概念':'先选择一个场景'}</option>{sceneConcepts.map(c=><option value={c.id} key={c.id}>{c.label}（{c.words.length}）</option>)}</select></label>
+        <label>概念<select aria-label="概念分块" disabled={!scene} value={concept} onChange={e=>{setConcept(e.target.value);setPageIndex(0);}}><option value="">{scene?'全部概念':'先选择一个场景'}</option>{sceneConcepts.map(c=><option value={c.id} key={c.id}>{c.label}（{c.words.length}）</option>)}</select></label>
         {(topic||query||level||status) && <button className="text-link clear-filters" onClick={clear}>清除筛选</button>}
       </div>
-      {topic && <details className="semantic-outline"><summary>展开「{topicById.get(topic)!.label}」的分块目录<span>{topicScenes.length} 个场景</span></summary><div className="outline-scenes">{topicScenes.map((s,i)=><section key={s.id}><button className={scene===s.id?'outline-scene selected':'outline-scene'} onClick={()=>chooseScene(s.id)}><span>{String(i+1).padStart(2,'0')}</span>{s.label}<small>{s.words.length} 词</small></button>{s.concepts.map(id=>{const c=conceptById.get(id)!;return <button className={concept===id?'outline-concept selected':'outline-concept'} key={id} onClick={()=>{setScene(s.id);setConcept(id);}}>{c.label}<span>{c.words.length}</span></button>;})}</section>)}</div></details>}
+      {topic && <details className="semantic-outline"><summary>展开「{topicById.get(topic)!.label}」的分块目录<span>{topicScenes.length} 个场景</span></summary><div className="outline-scenes">{topicScenes.map((s,i)=><section key={s.id}><button className={scene===s.id?'outline-scene selected':'outline-scene'} onClick={()=>chooseScene(s.id)}><span>{String(i+1).padStart(2,'0')}</span>{s.label}<small>{s.words.length} 词</small></button>{s.concepts.map(id=>{const c=conceptById.get(id)!;return <button className={concept===id?'outline-concept selected':'outline-concept'} key={id} onClick={()=>{chooseScene(s.id);setConcept(id);}}>{c.label}<span>{c.words.length}</span></button>;})}</section>)}</div></details>}
     </section>
     <div className="catalog-result-heading"><p>{topic?topicById.get(topic)!.label:'全部词汇'}{scene && <> / {sceneById.get(scene)!.label}</>}{concept && <> / {conceptById.get(concept)!.label}</>}</p><span aria-live="polite">{filtered.length} 个词条</span></div>
-    <div className="dictionary-list">{filtered.map(w => <div className="dictionary-row" key={w.id}><button className="dictionary-word" onClick={() => onWord(w)}><strong lang="en">{w.word}</strong>{state.settings.showIpa && <span>{w.ipa}</span>}</button><button className="dictionary-meaning" onClick={() => onWord(w)}><span><small>{w.pos}</small> {w.meaning}</span><small>{topicById.get(w.topic)?.label} / {conceptById.get(w.concept)?.label}</small></button><span className="level-label">{w.level}</span><div className="dictionary-tools"><button className="icon-button" aria-label={`朗读 ${w.word}`} onClick={() => play(w.audio)}><Icon name="sound" size={18}/></button><button className="icon-button" aria-label={`收藏 ${w.word}`} aria-pressed={state.bookmarks.includes(w.id)} onClick={() => onBookmark(w.id)}><Icon name="bookmark" size={18}/></button><span className={learned.has(w.id) ? 'word-status read' : 'word-status'} aria-label={learned.has(w.id) ? '已经读过' : '尚未读过'}>{learned.has(w.id) ? <Icon name="check" size={15}/> : '—'}</span></div></div>)}</div>
+    <IndexPagination label="词库分页" currentPage={currentPage} pageCount={pageCount} onPageChange={setPageIndex}/>
+    <div className="dictionary-list">{visibleWords.map(w => <div className="dictionary-row" key={w.id}><button className="dictionary-word" onClick={() => onWord(w)}><strong lang="en">{w.word}</strong>{state.settings.showIpa && <span>{w.ipa}</span>}</button><button className="dictionary-meaning" onClick={() => onWord(w)}><span><small>{w.pos}</small> {w.meaning}</span><small>{topicById.get(w.topic)?.label} / {conceptById.get(w.concept)?.label}</small></button><span className="level-label">{w.level}</span><div className="dictionary-tools"><button className="icon-button" aria-label={`朗读 ${w.word}`} onClick={() => play(w.audio)}><Icon name="sound" size={18}/></button><button className="icon-button" aria-label={`收藏 ${w.word}`} aria-pressed={state.bookmarks.includes(w.id)} onClick={() => onBookmark(w.id)}><Icon name="bookmark" size={18}/></button><span className={learned.has(w.id) ? 'word-status read' : 'word-status'} aria-label={learned.has(w.id) ? '已经读过' : '尚未读过'}>{learned.has(w.id) ? <Icon name="check" size={15}/> : '—'}</span></div></div>)}</div>
     {!filtered.length && <div className="empty-state"><h2>这一栏还没有词条。</h2><p>换一个关键词，或清除筛选再看看。</p><button className="secondary" onClick={clear}>清除筛选</button></div>}
   </main>;
 }
 
 export function RootsPage({ onWord }: { onWord: (word: Word) => void }) {
-  const [kind,setKind]=useState(''),[query,setQuery]=useState('');
-  const filtered=families.filter(f => (!kind || f.kind===kind) && `${f.label} ${f.meaning} ${f.words.map(id => wordById.get(id)!.word).join(' ')}`.toLowerCase().includes(query.trim().toLowerCase()));
-  return <main className="roots-page"><div className="page-heading"><div><p className="story-kicker">词根索引 / 第二遍的线索</p><h1>沿着词根，重新认识。</h1><p>古典词根与现代词族分别标注。每个词，都有自己的位置。</p></div><span className="edition-number">{families.length}<small>组线索</small></span></div><div className="root-controls"><div className="topic-tabs">{[['','全部线索'],['root','古典词根'],['family','现代词族'],['independent','独立词条']].map(([id,title]) => <button key={id} className={kind===id ? 'selected' : ''} onClick={() => setKind(id)}>{title}</button>)}</div><label className="search-field"><Icon name="search"/><input aria-label="搜索词根或单词" placeholder="搜索词根或单词" value={query} onChange={e => setQuery(e.target.value)}/></label></div><div className="root-index">{filtered.map(f => <section className="family-entry" key={f.id}><div className="family-label"><small>{f.kind==='root' ? '古典词根' : f.kind==='family' ? '现代词族' : '独立词条'}</small><h2 lang="en">{f.label}</h2><p>{f.meaning}</p><span>{f.words.length} 个词</span></div><div className="family-content"><p>{f.note}</p><div className="family-word-list">{f.words.map(id => {const w=wordById.get(id)!;return <button key={id} onClick={() => onWord(w)}><strong lang="en">{w.word}</strong><span>{w.meaning}</span></button>;})}</div></div></section>)}</div>{!filtered.length && <div className="empty-state"><p>没有找到这条线索，试试搜索单词本身。</p></div>}</main>;
+  const [kind, setKind] = useState('');
+  const [query, setQuery] = useState('');
+  const [pageIndex, setPageIndex] = useState(0);
+  const search = query.trim().toLowerCase();
+  const filtered = families.flatMap(family => {
+    if (kind && family.kind !== kind) return [];
+    const matchesFamily = !search || `${family.label} ${family.meaning}`.toLowerCase().includes(search);
+    const wordIds = matchesFamily
+      ? family.words
+      : family.words.filter(id => wordById.get(id)!.word.toLowerCase().includes(search));
+    return wordIds.length ? [{ family, wordIds }] : [];
+  });
+
+  if (search) {
+    const exact=wordById.get('dl-'+search);
+    if (exact) {
+      const index=filtered.findIndex(group=>group.family.id===exact.family);
+      if (index>=0) {
+        const [group]=filtered.splice(index,1);
+        filtered.unshift({family:group.family,wordIds:[exact.id,...group.wordIds.filter(id=>id!==exact.id)]});
+      }
+    }
+  }
+  const wordCount = filtered.reduce((total, group) => total + group.wordIds.length, 0);
+  const pageCount = Math.ceil(wordCount / INDEX_PAGE_SIZE);
+  const currentPage = Math.min(pageIndex, Math.max(0, pageCount - 1));
+  const pageStart = currentPage * INDEX_PAGE_SIZE;
+  const pageEnd = pageStart + INDEX_PAGE_SIZE;
+  const visible: typeof filtered = [];
+  let offset = 0;
+  for (const { family, wordIds } of filtered) {
+    const onPage = wordIds.slice(Math.max(0, pageStart - offset), pageEnd - offset);
+    if (onPage.length) visible.push({ family, wordIds: onPage });
+    offset += wordIds.length;
+    if (offset >= pageEnd) break;
+  }
+
+  return <main className="roots-page">
+    <div className="page-heading">
+      <div>
+        <p className="story-kicker">词根索引 / 第二遍的线索</p>
+        <h1>沿着词根，重新认识。</h1>
+        <p>古典词根与现代词族分别标注。每个词，都有自己的位置。</p>
+      </div>
+      <span className="edition-number">{families.length}<small>组线索</small></span>
+    </div>
+    <div className="root-controls">
+      <div className="topic-tabs">
+        {[['', '全部线索'], ['root', '古典词根'], ['family', '现代词族'], ['independent', '独立词条']].map(([id, title]) =>
+          <button key={id} className={kind === id ? 'selected' : ''} aria-pressed={kind === id}
+            onClick={() => { setKind(id); setPageIndex(0); }}>{title}</button>
+        )}
+      </div>
+      <label className="search-field">
+        <Icon name="search"/>
+        <input aria-label="搜索词根或单词" placeholder="搜索词根或单词" value={query}
+          onChange={event => { setQuery(event.target.value); setPageIndex(0); }}/>
+      </label>
+    </div>
+    <IndexPagination label="词根索引分页" currentPage={currentPage} pageCount={pageCount} onPageChange={setPageIndex}/>
+    <div className="root-index">
+      {visible.map(({ family, wordIds }) => <section className="family-entry" key={family.id}>
+        <div className="family-label">
+          <small>{family.kind === 'root' ? '古典词根' : family.kind === 'family' ? '现代词族' : '独立词条'}</small>
+          <h2 lang="en">{family.label}</h2>
+          <p>{family.meaning}</p>
+          <span>{family.words.length} 个词</span>
+        </div>
+        <div className="family-content">
+          <p>{family.note}</p>
+          <div className="family-word-list">
+            {wordIds.map(id => {
+              const word = wordById.get(id)!;
+              return <button key={id} onClick={() => onWord(word)}>
+                <strong lang="en">{word.word}</strong><span>{word.meaning}</span>
+              </button>;
+            })}
+          </div>
+        </div>
+      </section>)}
+    </div>
+    {!filtered.length && <div className="empty-state"><p>没有找到这条线索，试试搜索单词本身。</p></div>}
+  </main>;
 }
 
 export function ArchivePage({ state, now, onWord, exportProgress, importProgress, begin }: { state: AppState; now: Date; onWord: (word: Word) => void; exportProgress: () => void; importProgress: () => void; begin: (mode: StudyMode) => void }) {
@@ -82,6 +189,6 @@ export function ArchivePage({ state, now, onWord, exportProgress, importProgress
   return <main className="archive-page"><div className="page-heading"><div><p className="story-kicker">学习档案 / 每次相遇都有记录</p><h1>每一页，都算数。</h1><p>记录读过的词，也留下重新认识它们的过程。</p></div><button className="secondary" onClick={exportProgress}><Icon name="download" size={18}/> 导出学习备份</button></div><div className="archive-stats"><div><strong>{learnedWords(state).size}</strong><span>累计读过的词</span></div><div><strong>{streak(state,now)}<small>天</small></strong><span>连续学习</span></div><div><strong>{new Set(dayEvents(state,now).map(e=>e.wordId)).size}</strong><span>今天读过的词</span></div><div><strong>{events.length}</strong><span>有效评分记录</span></div></div><div className="archive-columns"><div><section className="round-history"><div className="column-title"><h2>读词的几轮旅程</h2></div>{state.rounds.map(r => <div className="round-row" key={r.id}><span>{String(r.index+1).padStart(2,'0')}</span><div><h3>{MODE_NAMES[r.mode]}</h3><p>{coveredWords(state,r.id).size} / {r.order.length} 词 · {r.status==='complete' ? '已完成' : r.status==='skipped' ? '提前切换' : '进行中'}</p></div><span className={`round-status ${r.status}`}>{r.status==='complete' ? <Icon name="check"/> : r.status==='active' ? '在读' : '已存档'}</span></div>)}</section><section className="backup-column"><h2>把积累带到另一台设备</h2><p>导出备份，再在另一台设备导入。学习记录、轮次、收藏和笔记会一起带走。目前通过文件交换学习记录。</p><button className="secondary" onClick={importProgress}><Icon name="upload" size={17}/> 导入学习备份</button></section></div><section className="recent-history"><div className="column-title"><h2>最近读过</h2><span className="quiet">最近 20 条记录</span></div>{history.length ? <div className="history-list">{history.map(e => <button key={e.id} onClick={() => onWord(wordById.get(e.wordId)!)}><strong lang="en">{wordById.get(e.wordId)!.word}</strong><span>{GRADE_NAMES[e.grade]}</span><time>{new Intl.DateTimeFormat('zh-CN',{month:'numeric',day:'numeric',hour:'2-digit',minute:'2-digit',timeZone:'Asia/Shanghai'}).format(new Date(e.occurredAt))}</time></button>)}</div> : <div className="empty-state"><p>第一条学习记录，等你来写。</p><button className="text-link" onClick={() => begin('course')}>开始今日学习 <Icon name="arrow" size={17}/></button></div>}</section></div></main>;
 }
 
-export function SettingsPage({ state, onSettings, onMode, exportProgress, importProgress, hasRecovery, recover, about }: { state: AppState; onSettings: (s: Partial<Settings>) => void; onMode: (mode: OrderMode) => void; exportProgress: () => void; importProgress: () => void; hasRecovery: boolean; recover: () => void; about: () => void }) {
-  return <main className="settings-page"><div className="page-heading"><div><p className="story-kicker">阅读偏好</p><h1>按自己的节奏。</h1><p>让每日的三十词，成为一件容易坚持的小事。</p></div></div><section className="settings-section"><h2>每日学习</h2><div className="setting-row"><div><h3>每日课程词数</h3><p>按课程顺序学习，到期复习另计。没读完的词次日优先安排。</p></div><select aria-label="每日课程词数" value={state.settings.dailyTarget} onChange={e => onSettings({dailyTarget:Number(e.target.value)})}>{[5,10,15,20,25,30,40,50,60,80,100].map(n => <option value={n} key={n}>{n} 词</option>)}</select></div>{([{key:'autoAudio',title:'自动朗读单词',description:'进入词卡时播放本地美音。'}, {key:'showIpa',title:'显示音标',description:'在词卡正面和词库目录中显示音标。'}, {key:'largeText',title:'稍大的阅读文字',description:'放大释义、例句和正文。'}] as const).map(({key,title,description}) => <div className="setting-row" key={key}><div><h3>{title}</h3><p>{description}</p></div><button className="paper-switch" role="switch" aria-label={title} aria-checked={state.settings[key]} onClick={() => onSettings({[key]:!state.settings[key]})}><span/>{state.settings[key] ? '开' : '关'}</button></div>)}</section><section className="settings-section"><h2>课程顺序</h2><p className="section-intro">默认按「语义 → 词根与词族 → 乱序」完整学习。每轮都会覆盖本词包全部单词，复习安排持续保留。</p><div className="order-options">{(['semantic','roots','random'] as OrderMode[]).map((mode,i) => <button key={mode} onClick={() => onMode(mode)}><span>{i+1}</span><div><h3>{MODE_NAMES[mode]}</h3><p>{['从语义关联开始一轮','按词根与词族重新排序','重新洗牌，开始完整一轮'][i]}</p></div><Icon name="arrow" size={18}/></button>)}</div></section><section className="settings-section"><h2>备份与恢复</h2><p className="section-intro">记录保存在当前设备。定期导出备份，换设备时先导入同一份档案，再交替使用。</p><div className="backup-actions"><button className="secondary" onClick={exportProgress}><Icon name="download" size={17}/> 导出备份</button><button className="secondary" onClick={importProgress}><Icon name="upload" size={17}/> 导入备份</button>{hasRecovery && <button className="text-link" onClick={recover}>恢复保留的档案</button>}</div></section><section className="settings-section content-edition"><h2>当前词包</h2><p>本地词库 {words.length} 词 · {topics.length} 个语义主题 · {families.length} 组构词线索</p><p className="muted">{content.notice}</p><button className="text-link" onClick={about}>内容来源与开源说明 <Icon name="arrow" size={17}/></button></section></main>;
+export function SettingsPage({ state, onSettings, onMode, exportProgress, importProgress, transfer, hasRecovery, recover, about }: { state: AppState; onSettings: (s: Partial<Settings>) => void; onMode: (mode: OrderMode) => void; exportProgress: () => void; importProgress: () => void; transfer: () => void; hasRecovery: boolean; recover: () => void; about: () => void }) {
+  return <main className="settings-page"><div className="page-heading"><div><p className="story-kicker">阅读偏好</p><h1>按自己的节奏。</h1><p>让每日的三十词，成为一件容易坚持的小事。</p></div></div><section className="settings-section"><h2>每日学习</h2><div className="setting-row"><div><h3>每日课程词数</h3><p>按课程顺序学习，到期复习另计。没读完的词次日优先安排。</p></div><select aria-label="每日课程词数" value={state.settings.dailyTarget} onChange={e => onSettings({dailyTarget:Number(e.target.value)})}>{[5,10,15,20,25,30,40,50,60,80,100].map(n => <option value={n} key={n}>{n} 词</option>)}</select></div>{([{key:'autoAudio',title:'自动朗读单词',description:'进入词卡时播放本地美音。'}, {key:'showIpa',title:'显示音标',description:'在词卡正面和词库目录中显示音标。'}, {key:'largeText',title:'稍大的阅读文字',description:'放大释义、例句和正文。'}] as const).map(({key,title,description}) => <div className="setting-row" key={key}><div><h3>{title}</h3><p>{description}</p></div><button className="paper-switch" role="switch" aria-label={title} aria-checked={state.settings[key]} onClick={() => onSettings({[key]:!state.settings[key]})}><span/>{state.settings[key] ? '开' : '关'}</button></div>)}</section><section className="settings-section"><h2>课程顺序</h2><p className="section-intro">默认按「语义 → 词根与词族 → 乱序」完整学习。每轮都会覆盖本词包全部单词，复习安排持续保留。</p><div className="order-options">{(['semantic','roots','random'] as OrderMode[]).map((mode,i) => <button key={mode} onClick={() => onMode(mode)}><span>{i+1}</span><div><h3>{MODE_NAMES[mode]}</h3><p>{['从语义关联开始一轮','按词根与词族重新排序','重新洗牌，开始完整一轮'][i]}</p></div><Icon name="arrow" size={18}/></button>)}</div></section><section className="settings-section"><h2>备份与恢复</h2><p className="section-intro">记录保存在当前设备。定期导出备份，换设备时先导入同一份档案，再交替使用。</p><div className="backup-actions"><button className="secondary" onClick={exportProgress}><Icon name="download" size={17}/> 导出备份</button><button className="secondary" onClick={importProgress}><Icon name="upload" size={17}/> 导入备份</button><button className="secondary" onClick={transfer}>局域网传送</button>{hasRecovery && <button className="text-link" onClick={recover}>恢复保留的档案</button>}</div></section><section className="settings-section content-edition"><h2>当前词包</h2><p>本地词库 {words.length} 词 · {topics.length} 个语义主题 · {families.length} 组构词线索</p><p className="muted">{content.notice}</p><button className="text-link" onClick={about}>内容来源与开源说明 <Icon name="arrow" size={17}/></button></section></main>;
 }

@@ -1,14 +1,25 @@
 apply plugin: 'com.android.application'
 
+// Debug uses the developer's usual Android debug identity. Only the release
+// variant can consume an explicitly supplied long-term signing configuration.
+def releaseStore = System.getenv('DAILY_LEXICON_KEYSTORE')
+def releaseStorePassword = System.getenv('DAILY_LEXICON_STORE_PASSWORD')
+def releaseAlias = System.getenv('DAILY_LEXICON_KEY_ALIAS')
+def releaseKeyPassword = System.getenv('DAILY_LEXICON_KEY_PASSWORD')
+def releaseConfigured = [releaseStore, releaseStorePassword, releaseAlias, releaseKeyPassword].every { it?.trim() } &&
+    new File(releaseStore).isAbsolute() && new File(releaseStore).isFile() &&
+    !new File(releaseStore).name.equalsIgnoreCase('debug.keystore') && !releaseAlias.equalsIgnoreCase('AndroidDebugKey')
+
 android {
     namespace = "org.dailylexicon.app"
     compileSdk = rootProject.ext.compileSdkVersion
+    buildToolsVersion = '36.0.0'
     defaultConfig {
         applicationId "org.dailylexicon.app"
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
-        versionCode 6
-        versionName "1.0.0-dev.3"
+        versionCode 9
+        versionName "1.0.0-dev.6"
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
         aaptOptions {
              // Files and dirs to omit from the packaged assets dir, modified to accommodate modern web apps.
@@ -16,10 +27,29 @@ android {
             ignoreAssetsPattern = '!.svn:!.git:!.ds_store:!*.scc:.*:!CVS:!thumbs.db:!picasa.ini:!*~'
         }
     }
+    signingConfigs {
+        if (releaseConfigured) {
+            release {
+                storeFile file(releaseStore)
+                storePassword releaseStorePassword
+                keyAlias releaseAlias
+                keyPassword releaseKeyPassword
+            }
+        }
+    }
     buildTypes {
         release {
+            if (releaseConfigured) signingConfig signingConfigs.release
             minifyEnabled false
             proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.pro'
+        }
+    }
+}
+
+tasks.matching { it.name == 'preReleaseBuild' }.configureEach {
+    doFirst {
+        if (!releaseConfigured) {
+            throw new GradleException('Release requires a non-debug keystore and all DAILY_LEXICON signing variables.')
         }
     }
 }

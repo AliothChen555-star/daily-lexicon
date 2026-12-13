@@ -1,9 +1,10 @@
 import { beforeAll, describe, expect, it } from 'vitest';
 import { content, families, wordIds } from '../src/content';
-import { activeEvents, courseQueue, coveredWords, createState, currentRound, ensureDaily, exportBackup, getPlan, gradeWord, initializeEngine, makeRound, parseBackup, restoreBackup, reviewQueue, startRound, studyDay, todayCourseDone, undoLast, updateSettings, type AppState } from '../src/engine';
+import { activeEvents, courseQueue, coveredWords, createState, currentRound, ensureDaily, exportBackup, getPlan, gradeWord, initializeEngine, makeRound, parseBackup, previewIntervals, restoreBackup, reviewQueue, setNote, startRound, studyDay, todayCourseDone, toggleBookmark, undoLast, updateSettings, type AppState } from '../src/engine';
 
 const day = (n=0,hour=9) => new Date(Date.UTC(2026,10,4+n,hour-8));
 const courseDays = Math.ceil(wordIds.length / 30);
+const fullCourseTimeout = Math.max(30_000, wordIds.length * 18);
 const initial = () => createState(day(),'profile-test','device-test');
 function completeToday(input: AppState,date: Date) { let state=ensureDaily(input,date); for (const [i,id] of courseQueue(state,date).entries()) state=gradeWord(state,id,3,'course',new Date(+date+i*1000),`score-${state.rounds.length}-${date.toISOString()}-${i}`); return state; }
 let completedCourse:AppState|undefined;
@@ -64,13 +65,13 @@ describe('课程、记忆和备份的实际约束', () => {
     const next=ensureDaily(state,day(courseDays)); expect(currentRound(next).mode).toBe('roots');
     expect(coveredWords(next).size).toBe(0); expect(Object.keys(next.memory)).toHaveLength(wordIds.length);
     expect(courseQueue(next,day(courseDays))).toHaveLength(30);
-  },30_000);
+  },fullCourseTimeout);
   it('撤销最后一个词会重新打开已完成轮次，并保留其他已读词', () => {
     const state=completeSemanticCourse();
     const undone=undoLast(state,day(courseDays-1,10));
     expect(currentRound(undone).status).toBe('active'); expect(coveredWords(undone).size).toBe(wordIds.length-1);
     expect(courseQueue(undone,day(courseDays-1,10))).toEqual([wordIds.at(-1)]); expect(activeEvents(undone)).toHaveLength(wordIds.length-1);
-  },30_000);
+  },fullCourseTimeout);
   it('调整目标不删除已完成的词，手动换轮不删除复习', () => {
     let state=initial(); for(let i=0;i<8;i++) state=gradeWord(state,wordIds[i],3,'course',new Date(+day()+i*1000));
     state=updateSettings(state,{dailyTarget:5},day()); expect(getPlan(state,day()).words).toHaveLength(8); expect(courseQueue(state,day())).toHaveLength(0);
@@ -106,6 +107,56 @@ describe('课程、记忆和备份的实际约束', () => {
     const switched=startRound(finished,'roots',day());
     const undoInOldRound=undoLast(switched,day());
     expect(currentRound(undoInOldRound).mode).toBe('roots'); expect(undoInOldRound.rounds[0].status).toBe('skipped');
+  });
+  it('跨轮连续撤销不产生失去轮次的评分，备份可恢复并与撤销前的档案合并',()=>{
+    const now = day(courseDays);
+    const roots = ensureDaily(completeSemanticCourse(),now);
+    const scored = gradeWord(roots,courseQueue(roots,now)[0],3,'course',now,'first-root');
+    const undone = undoLast(undoLast(scored,now),now);
+    expect(currentRound(undone).mode).toBe('semantic');
+    expect(courseQueue(undone,now)).toEqual([wordIds.at(-1)]);
+    expect(undone.events).toHaveLength(wordIds.length+1);
+    expect(undone.events.every(e=>!e.roundId || undone.rounds.some(r=>r.id===e.roundId))).toBe(true);
+    const backup = parseBackup(exportBackup(undone,now));
+    const restored = restoreBackup(createState(now),backup,now);
+    expect(activeEvents(restored)).toHaveLength(wordIds.length-1);
+    expect(restored.memory).toEqual(undone.memory);
+    const merged = restoreBackup(undone,parseBackup(exportBackup(scored,now)),now);
+    expect(activeEvents(merged)).toHaveLength(wordIds.length-1);
+    expect(currentRound(merged).mode).toBe('semantic');
+  },fullCourseTimeout);
+  it('设备时间回拨后预览不崩溃，评分提示校时并保留记录',()=>{
+    const state = gradeWord(initial(),wordIds[0],3,'course',day());
+    expect(previewIntervals(state,wordIds[0],day(0,8))).toEqual([]);
+    expect(()=>gradeWord(state,wordIds[0],3,'review',day(0,8))).toThrow('设备时间');
+    expect(previewIntervals(state,wordIds[0],day(0,10))).toHaveLength(4);
+    expect(state.events).toHaveLength(1);
+  });
+  it('清空笔记、取消收藏后双向导入旧档案不复活，重新收藏和编写仍可同步',()=>{
+    const id = wordIds[0];
+    const first = toggleBookmark(setNote(initial(),id,'旧笔记'),id);
+    const prior = parseBackup(exportBackup(first,day()));
+    const cleared = toggleBookmark(setNote(first,id,''),id);
+    const deletion = parseBackup(exportBackup(cleared,day()));
+    const edited = toggleBookmark(setNote(cleared,id,'重新记录'),id);
+    for (const merged of [restoreBackup(cleared,prior,day()),restoreBackup(first,deletion,day())]) {
+      expect(merged.notes[id] || '').toBe('');
+      expect(merged.bookmarks).not.toContain(id);
+      const newer = restoreBackup(merged,parseBackup(exportBackup(edited,day())),day());
+      expect(newer.notes[id]).toBe('重新记录');
+      expect(newer.bookmarks).toContain(id);
+    }
+    expect(restoreBackup(edited,prior,day()).notes[id]).toBe('重新记录');
+  });
+  it('独立编辑相同笔记时保留双方内容，重复合并不重复追加',()=>{
+    const id = wordIds[0];
+    const a = setNote(initial(),id,'设备甲');
+    const b = setNote(createState(day(),'profile-test','device-b'),id,'设备乙');
+    const backup = parseBackup(exportBackup(b,day()));
+    const merged = restoreBackup(a,backup,day());
+    expect(merged.notes[id]).toContain('设备甲');
+    expect(merged.notes[id]).toContain('设备乙');
+    expect(restoreBackup(merged,backup,day()).notes).toEqual(merged.notes);
   });
   it('课程分叉与超长冲突笔记在导入前被拒绝，不改动原档案', () => {
     const state=initial(), a=startRound(state,'roots',day()), b=startRound(state,'random',day());

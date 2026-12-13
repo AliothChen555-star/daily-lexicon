@@ -1,5 +1,7 @@
 from pathlib import Path
 import json, hashlib, csv, re
+from audio_assets import asset_path
+from lexical_forms import matched_forms
 from study_scope import load_scope
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -52,7 +54,7 @@ for key,label in independent.items():
 for group_file in sorted((ROOT/'content').glob('groups-*.json')):
     for key,group in json.loads(group_file.read_text(encoding='utf-8')).items():
         roots[key]=tuple(group[field] for field in ['label','meaning','kind','note'])
-roots['science']=('science 词族','科学与科学的','family','science与scientific按相关现代词形联系；research、experiment与theory属于独立词，不属于本词族。')
+roots['science']=('science 词族','科学与科学的','family','science、scientific 和 scientist 可联系记忆。research、experiment 与 theory 各有自己的相关词形，分别归组。')
 
 forms = {
  'see':['过去式 saw','过去分词 seen','第三人称 sees'],
@@ -136,6 +138,86 @@ forms.update({
  'overflow':['本卡主读音为动词 /ˌoʊvərˈfloʊ/','名词 overflow 的主重音常在首音节'],
  'vegetation':['通常为不可数名词'],
 })
+forms.update({
+ 'alloy':["本卡主读音为名词 /ˈælɔɪ/","动词 alloy 表示熔合成合金，常重读第二音节"],
+ 'artery':["复数 arteries"],
+ 'autobiography':["复数 autobiographies"],
+ 'clog':["过去式与过去分词 clogged","现在分词 clogging"],
+ 'compliment':["本卡为名词，表示称赞","形近词 complement 表示补充或补足"],
+ 'condolence':["表示慰问时常用复数 condolences"],
+ 'console':["本卡主读音为动词 /kənˈsoʊl/","名词 console 指控制台或游戏机等，读 /ˈkɑːnsoʊl/"],
+ 'debut':["本卡采用第二音节重读的美式读音","词尾 t 不发音"],
+ 'dub':["过去式与过去分词 dubbed","现在分词 dubbing"],
+ 'embed':["过去式与过去分词 embedded","现在分词 embedding"],
+ 'grease':["本卡用作名词，词尾读 /s/","动词 grease 表示给部件上油，词尾也可读 /z/"],
+ 'knob':["词首 k 不发音"],
+ 'lyric':["表示一首歌的歌词时通常用复数 lyrics"],
+ 'midwife':["复数 midwives"],
+ 'overhaul':["本卡采用动词读音，主重音在末音节","名词 overhaul 表示全面检修或改革，主重音常在首音节"],
+ 'plumber':["拼写中的 b 不发音"],
+ 'plumbing':["拼写中的 b 不发音"],
+ 'proofread':["本卡主读音为原形 /ˈpruːfriːd/","过去式与过去分词仍写作 proofread，读 /ˈpruːfred/"],
+ 'recur':["过去式与过去分词 recurred","现在分词 recurring"],
+ 'scrub':["过去式与过去分词 scrubbed","现在分词 scrubbing"],
+ 'spectator':["本卡采用第二音节重读的美式读音，也可重读首音节"],
+ 'trauma':["美式发音也可读 /ˈtrɑːmə/","复数 traumas 或 traumata"],
+})
+def plain_text(value):
+    return isinstance(value, str) and bool(value) and value == value.strip() and value.isprintable()
+
+
+def audio_overrides_are_valid(overrides):
+    if not isinstance(overrides, dict) or overrides.keys() - {'synthesisText', 'audioPhonemes'}:
+        return False
+    if 'synthesisText' in overrides and not plain_text(overrides['synthesisText']):
+        return False
+    if 'audioPhonemes' in overrides:
+        phones = overrides['audioPhonemes']
+        return isinstance(phones, list) and bool(phones) and all(
+            isinstance(phone, str) and len(phone) == 1 and phone.isprintable() for phone in phones
+        )
+    return True
+
+
+def load_lexical_notes(directory):
+    notes = {}
+    for file in sorted(directory.glob('*.json')):
+        entries = json.loads(file.read_text(encoding='utf-8'))
+        if not isinstance(entries, dict):
+            raise ValueError(f'{file}: expected an object keyed by lowercase spelling')
+        for spelling, entry in entries.items():
+            context = f'{file}: {spelling!r}'
+            if not plain_text(spelling) or spelling != spelling.lower() or spelling in notes:
+                raise ValueError(f'{context}: invalid or duplicate lowercase spelling')
+            allowed = {'forms', 'variants', 'additionalSenses', 'usageNote', 'audioPhonemes', 'synthesisText', 'exampleAudio'}
+            if not isinstance(entry, dict) or entry.keys() - allowed:
+                raise ValueError(f'{context}: invalid annotation fields')
+            form_notes = entry.get('forms', [])
+            if not isinstance(form_notes, list) or not all(map(plain_text, form_notes)):
+                raise ValueError(f'{context}: forms must be a list of nonempty strings')
+            for name, required, optional in (
+                ('variants', {'form', 'note'}, set()),
+                ('additionalSenses', {'pos', 'meaning'}, {'ipa', 'note'}),
+            ):
+                items = entry.get(name, [])
+                if not isinstance(items, list) or any(
+                    not isinstance(item, dict) or required - item.keys() or item.keys() - required - optional
+                    or not all(map(plain_text, item.values())) for item in items
+                ):
+                    raise ValueError(f'{context}: invalid {name}')
+            if 'usageNote' in entry and not plain_text(entry['usageNote']):
+                raise ValueError(f'{context}: usageNote must be a nonempty string')
+            if not audio_overrides_are_valid({field: entry[field] for field in ('synthesisText', 'audioPhonemes') if field in entry}):
+                raise ValueError(f'{context}: invalid word pronunciation overrides')
+            example_audio = entry.get('exampleAudio', {})
+            if not isinstance(example_audio, dict) or example_audio.keys() - {'1', '2'} or not all(
+                map(audio_overrides_are_valid, example_audio.values())
+            ):
+                raise ValueError(f'{context}: invalid example pronunciation overrides')
+            notes[spelling] = entry
+    return notes
+
+
 words=[]
 topics=[]
 scenes=[]
@@ -146,14 +228,26 @@ pack=json.loads((ROOT/'content/pack.json').read_text(encoding='utf-8'))
 version_key=lambda path:tuple(int(part) for part in re.findall(r'\d+',path.stem)[:3])
 catalogs=[json.loads(p.read_text(encoding='utf-8')) for p in sorted((ROOT/'content/catalogs').glob('*.json'),key=version_key)]
 origin_versions={}
+audio_formats={}
 for catalog in catalogs:
     for word_id in catalog['wordIds']:
         origin_versions.setdefault(word_id,'.'.join(catalog['version'].split('.')[:2]))
 for batch_file in sorted((ROOT/'content/batches').glob('*.json'),key=version_key):
     batch=json.loads(batch_file.read_text(encoding='utf-8'))
+    audio_format = batch.get('audioFormat', 'wav')
+    if audio_format not in ('wav', 'ogg'):
+        raise ValueError(f'{batch_file}: invalid audioFormat {audio_format!r}')
     for topic in batch['topics']:
-        for word in topic['words'].split():
-            origin_versions.setdefault('dl-'+word.lower(),'.'.join(batch['version'].split('.')[:2]))
+        spellings = topic['words']
+        if isinstance(spellings, str):
+            spellings = spellings.split()
+        if not isinstance(spellings, list) or not all(map(plain_text, spellings)):
+            raise ValueError(f'{batch_file}: words must be a whitespace-separated string or a list of exact spellings')
+        for word in spellings:
+            word_id = 'dl-' + word.lower()
+            origin_versions.setdefault(word_id, '.'.join(batch['version'].split('.')[:2]))
+            audio_formats.setdefault(word_id, audio_format)
+lexical_notes = load_lexical_notes(ROOT / 'content/lexical-notes')
 with (ROOT/'content/scope/ecdict-words.tsv').open(encoding='utf-8',newline='') as source:
     candidate_tags={row['word']:set(row['tags'].split()) for row in csv.DictReader(source,delimiter='\t')}
 scope=load_scope(ROOT)
@@ -178,9 +272,26 @@ for topic in taxonomy:
         assert word_id in origin_versions,(word,'missing editorial batch provenance')
         source_version=origin_versions[word_id]
         level=scope['entries'].get(stem,{}).get('level','扩展')
+        audio_format = audio_formats.get(word_id, 'wav')
+        annotations = lexical_notes.get(stem, {})
+        form_notes = list(forms.get(stem, []))
+        for note in annotations.get('forms', []):
+            if note not in form_notes:
+                form_notes.append(note)
         item={'id':word_id,'word':word,'ipa':ipa,'pos':pos,'meaning':meaning,'level':level,'topic':topic_id,'family':family,
-              'phrases':[bilingual(x) for x in phrases.split(';')], 'examples':[{**bilingual(example1),'audio':'audio/'+stem+'--1.wav'},{**bilingual(example2),'audio':'audio/'+stem+'--2.wav'}],
-              'forms':forms.get(stem,[]),'audio':'audio/'+stem+'.wav', 'source':'daily-lexicon-editorial-'+source_version, 'reviewStatus':'editorial-draft'}
+              'phrases':[bilingual(x) for x in phrases.split(';')],
+              'examples':[{**bilingual(example), 'audio':asset_path(word, audio_format, number)}
+                          for number, example in enumerate((example1, example2), start=1)],
+              'forms':form_notes,'audio':asset_path(word, audio_format), 'source':'daily-lexicon-editorial-'+source_version, 'reviewStatus':'editorial-draft'}
+        for field in ('variants', 'additionalSenses', 'usageNote', 'synthesisText', 'audioPhonemes'):
+            if annotations.get(field):
+                item[field] = annotations[field]
+        for number, overrides in annotations.get('exampleAudio', {}).items():
+            item['examples'][int(number)-1].update(overrides)
+        for line in item['examples']:
+            targets = matched_forms(item, line['en'])
+            if targets and {target.lower() for target in targets} != {stem}:
+                line['targets'] = targets
         parsed[word]=item
     assigned=set()
     for scene in topic['scenes']:
@@ -203,6 +314,8 @@ for topic in taxonomy:
     topics.append({'id':topic_id,'label':label,'subtitle':subtitle,'description':subtitle,'column':label,'scenes':[s['id'] for s in topic['scenes']],'words':topic_words})
 assert len(words)==pack['expectedWords']
 assert len({w['id'] for w in words})==len(words)
+if unassigned_notes := lexical_notes.keys() - seen:
+    raise ValueError(f'Lexical notes have no card: {", ".join(sorted(unassigned_notes))}')
 for catalog in catalogs:
     assert set(catalog['wordIds'])<=set(w['id'] for w in words),'existing word IDs must be preserved'
     if catalog['version']==pack['catalogVersion']:

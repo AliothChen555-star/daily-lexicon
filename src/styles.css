@@ -42,7 +42,6 @@
   kbd { font-family:var(--sans); font-size:11px; border:1px solid var(--line); padding:1px 5px; border-radius:2px; }
   .empty-state { padding:55px 20px; text-align:center; color:var(--muted); }
   .empty-state p { margin-bottom:18px; }
-  .large-text .word-body,.large-text .section-intro,.large-text .lead-copy,.large-text .setting-row p { font-size:17px; }
 }
 @layer layout {
   .app { max-width:1280px; margin:0 auto; padding:25px 48px 0; }
@@ -172,6 +171,9 @@
   .catalog-result-heading { display:flex; align-items:baseline; justify-content:space-between; gap:15px; padding:18px 0 11px; border-bottom:1px solid var(--ink); }
   .catalog-result-heading>p { font-family:var(--serif); font-size:13px; }
   .catalog-result-heading>span { font-size:11px; color:var(--muted); white-space:nowrap; }
+  .catalog-pager { display:flex; align-items:center; justify-content:flex-end; gap:16px; padding:9px 0; }
+  .catalog-pager>span { font-size:12px; color:var(--muted); }
+  .catalog-pager>button { min-height:38px; }
   .topic-tabs>button { position:relative; padding:12px 0; font-size:12px; white-space:nowrap; }
   .topic-tabs>button.selected { color:var(--forest); font-weight:650; }
   .topic-tabs>button.selected::after { content:''; position:absolute; bottom:-1px; height:3px; left:0; right:0; background:var(--forest); }
@@ -554,3 +556,22 @@
   }
   @media (prefers-reduced-motion:reduce) { *,*::before,*::after { scroll-behavior:auto !important; animation:none !important; transition:none !important; } }
 }
+
+@layer responsive {
+  .large-text .word-body, .large-text .section-intro, .large-text .lead-copy,
+  .large-text .setting-row p, .large-text .word-body .translation,
+  .large-text .phrase-list li>span:last-child, .large-text .word-forms p { font-size:17px; }
+  .large-text .definition>p, .large-text .phrase-list li>[lang=en] { font-size:25px; }
+  .large-text .example-en p { font-size:28px; }
+  .large-text .word-body { overflow-wrap:anywhere; }
+  .large-text .word-body h3, .large-text .part-of-speech { font-size:1em; }
+  @media (max-width: 520px) {
+    .large-text .phrase-list li { display:grid; gap:3px; }
+  }
+}
+
+.transfer-panel section { border-top:1px solid var(--line); margin-top:18px; padding-top:16px; }
+.transfer-panel h3 { font:600 18px var(--serif); margin-bottom:12px; }
+.transfer-panel textarea { display:block; width:100%; padding:9px; margin:6px 0 12px; resize:vertical; font:14px/1.4 monospace; word-break:break-all; }
+.transfer-panel .peer-code { display:block; margin:22px 0; color:var(--forest); font:600 clamp(24px,7vw,36px) monospace; letter-spacing:.08em; text-align:center; }
+.transfer-panel button { white-space:normal; }

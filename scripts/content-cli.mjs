@@ -2,12 +2,13 @@ import { spawnSync } from 'node:child_process';
 import path from 'node:path';
 const root=path.resolve(import.meta.dirname,'..');
 const python=process.env.PYTHON ?? (process.platform==='win32'?'python':'python3');
+const contentSteps=[['scripts/study_scope.py'],['scripts/build-content.py'],['scripts/scope_review.py'],['scripts/audit-content.py'],['scripts/production.py','database']];
 const commands={
-  build:[['scripts/study_scope.py'],['scripts/build-content.py'],['scripts/audit-content.py'],['scripts/production.py','database']],
+  build:contentSteps,
   database:[['scripts/production.py','database']],
-  release:[['scripts/study_scope.py'],['scripts/build-content.py'],['scripts/audit-content.py'],['scripts/production.py','database'],['scripts/production.py','check','--require-ready']],
+  release:[...contentSteps,['scripts/production.py','check','--require-ready']],
   editorial:[['scripts/editorial-server.py',...process.argv.slice(3)]],
-  'editorial-test':[['scripts/editorial-server.py','--test-fixture','--port','4176']],
+  'editorial-test':[['scripts/editorial-server.py','--test-fixture','--port','34176']],
   test:[['-m','unittest','discover','-s','tests/editorial','-p','test_*.py']],
 };
 const steps=commands[process.argv[2]];

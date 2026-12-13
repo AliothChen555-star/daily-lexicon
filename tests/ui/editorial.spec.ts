@@ -1,5 +1,5 @@
 import { test,expect } from '@playwright/test';
-test.use({baseURL:'http://127.0.0.1:4176'});
+test.use({baseURL:'http://127.0.0.1:34176'});
 
 test('校审工作台区分待制词，逐项核对后保存到隔离数据库',async({page})=>{
   await page.goto('/');

@@ -16,8 +16,12 @@ concurrency:
 
 jobs:
   check:
-    runs-on: ubuntu-latest
-    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-24.04, windows-2025]
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 40
     steps:
       - name: Check out source
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
@@ -31,6 +35,55 @@ jobs:
       - name: Install locked dependencies
         run: npm ci
       - name: Check vocabulary, audio, scheduling, and backups
+        if: runner.os == 'Linux'
         run: npm test
+      - name: Rebuild vocabulary and verify the release report
+        if: runner.os == 'Linux'
+        shell: bash
+        run: |
+          status=0
+          npm run release:check || status=$?
+          node - "$status" <<'JS'
+          const report = require('./content/reports/release.json');
+          const version = require('./package.json').version;
+          const pending = !report.ready;
+          if (report.appVersion !== version || Number(process.argv[2]) !== (pending ? 2 : 0)
+              || (pending && !/-(dev|rc)\.\d+$/.test(version))) {
+            throw new Error('Unexpected release status for ' + version);
+          }
+          for (const id of ['official-extraction', 'levels', 'source-snapshot', 'audio', 'structure']) {
+            if (!report.checks.some(check => check.id === id && check.passed)) throw new Error(id);
+          }
+          if (pending) console.log('Prerelease only. Pending checks:', report.checks.filter(c => !c.passed).map(c => c.id));
+          JS
+          git diff --exit-code -- content/reports content/scope src/data/content.json
       - name: Type check and build the application
         run: npm run build
+      - name: Compare generated license files with the checkout
+        if: runner.os == 'Linux'
+        run: |
+          git diff --exit-code -- public/licenses
+          test -z "$(git ls-files --others --exclude-standard -- public/licenses)"
+      - name: Build Android debug and instrumentation APKs
+        if: runner.os == 'Linux'
+        run: |
+          export JAVA_HOME="$JAVA_HOME_21_X64"
+          export PATH="$JAVA_HOME/bin:$PATH"
+          npm run android:sync
+          android/gradlew -p android :app:assembleDebug :app:assembleDebugAndroidTest --no-daemon --console=plain
+          apk=android/app/build/outputs/apk/debug/app-debug.apk
+          "$ANDROID_HOME/build-tools/36.0.0/apksigner" verify --verbose "$apk"
+          python3 -X utf8 scripts/create-delivery.py --check-apk "$apk"
+          sha256sum "$apk"
+      - name: Package and check the Windows portable archive
+        if: runner.os == 'Windows'
+        run: |
+          npm run package:windows
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          python -X utf8 scripts/create-delivery.py --windows-candidate
+      - name: Play offline audio and reopen the packaged app
+        if: runner.os == 'Windows'
+        run: |
+          $env:DAILY_LEXICON_PACKAGED_EXE = (Resolve-Path -LiteralPath 'release/windows/词汇日报-win32-x64/词汇日报.exe').Path
+          # The upgrade test explicitly skips when no previous executable is available.
+          npm run test:ui -- tests/ui/desktop.spec.ts tests/ui/desktop-upgrade.spec.ts

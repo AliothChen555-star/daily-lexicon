@@ -2,6 +2,7 @@
 *.bat text eol=crlf
 *.cmd text eol=crlf
 *.wav binary
+*.ogg binary
 *.woff2 binary
 *.png binary
 *.ico binary
@@ -10,4 +11,5 @@
 # Empty final TSV fields are represented by trailing tabs.
 *.tsv whitespace=-blank-at-eol
 public/licenses/** -whitespace
+public/licenses/dependencies/** -text
 LICENSE -whitespace

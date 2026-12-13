@@ -3,6 +3,17 @@ const path = require('node:path');
 app.setName('词汇日报');
 app.setAppUserModelId('org.dailylexicon.desktop');
 if (process.env.DAILY_LEXICON_TEST_PROFILE) app.setPath('userData', path.resolve(process.env.DAILY_LEXICON_TEST_PROFILE));
+if (!app.requestSingleInstanceLock()) {
+  app.quit();
+  return;
+}
+app.on('second-instance', () => {
+  const win = BrowserWindow.getAllWindows()[0];
+  if (!win) return;
+  if (win.isMinimized()) win.restore();
+  if (!process.env.DAILY_LEXICON_TEST_PROFILE) win.show();
+  win.focus();
+});
 function createWindow() {
   const win = new BrowserWindow({
     title: '词汇日报', width: 1360, height: 960, minWidth: 760, minHeight: 600,

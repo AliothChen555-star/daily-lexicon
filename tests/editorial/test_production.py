@@ -2,6 +2,7 @@ import unittest, tempfile, json, sqlite3, threading, urllib.request, urllib.erro
 from pathlib import Path
 from contextlib import closing
 from http.server import ThreadingHTTPServer
+from unittest.mock import patch
 from fixtures import make_fixture,make_official_fixture
 from content_core import REVIEW_AXES, atomic_json, read_json, workspace, review_status, submit_review, build_database, release_report, digest
 from importlib.util import spec_from_file_location, module_from_spec
@@ -51,6 +52,127 @@ class ProductionTests(unittest.TestCase):
         self.assertEqual(review_status(ws,'dl-see'),'changes-requested')
         self.assertEqual(release_report(ws)['approvedCards'],0)
 
+    def test_submit_rechecks_only_three_clips_and_keeps_other_database_objects(self):
+        path=self.root/'src/data/content.json'
+        data=read_json(path)
+        data['words'].append({**data['words'][0], 'word':'unrelated', 'id':'dl-unrelated'})
+        data['hash']=digest({k:v for k,v in data.items() if k!='hash'})
+        atomic_json(path,data)
+        build_database(self.root)
+        with closing(sqlite3.connect(self.root/'public/lexicon.sqlite')) as db:
+            db.execute('CREATE TABLE isolated_marker (value TEXT)')
+        request=self.approval()
+        reads=[]
+        original=Path.read_bytes
+        def count_audio(path):
+            if path.suffix in ('.ogg','.wav'): reads.append(path.name)
+            return original(path)
+        with patch.object(Path,'read_bytes',count_audio):
+            submit_review(self.root,request)
+        self.assertCountEqual(reads,['see.wav','see--1.wav','see--2.wav'])
+        with closing(sqlite3.connect(self.root/'public/lexicon.sqlite')) as db:
+            self.assertIsNotNone(db.execute("SELECT name FROM sqlite_master WHERE name='isolated_marker'").fetchone())
+            self.assertEqual(db.execute("SELECT review_status FROM words WHERE id='dl-unrelated'").fetchone()[0],'pending')
+            summary=json.loads(db.execute("SELECT value FROM metadata WHERE key='releaseReport'").fetchone()[0])
+        self.assertEqual(summary,read_json(self.root/'content/reports/release.json'))
+        self.assertEqual(summary['approvedCards'],1)
+
+    def test_database_abort_leaves_canonical_reviews_and_report_intact(self):
+        initial=build_database(self.root)
+        with closing(sqlite3.connect(self.root/'public/lexicon.sqlite')) as db:
+            db.execute("""CREATE TRIGGER fail_review BEFORE INSERT ON reviews
+                          BEGIN SELECT RAISE(ABORT,'isolated simulated failure'); END""")
+        with self.assertRaises(sqlite3.Error):
+            submit_review(self.root,self.approval())
+        self.assertEqual(read_json(self.root/'content/reviews.json')['records'],[])
+        self.assertEqual(read_json(self.root/'content/reports/release.json'),initial)
+
+    def test_report_write_failure_rolls_back_then_retry_is_safe(self):
+        initial=build_database(self.root)
+        request=self.approval()
+        report=self.root/'content/reports/release.json'
+        def fail_report(path,value):
+            if path==report: raise OSError('isolated simulated full disk')
+            atomic_json(path,value)
+        with patch('content_core.atomic_json',fail_report),self.assertRaises(OSError):
+            submit_review(self.root,request)
+        self.assertEqual(read_json(self.root/'content/reviews.json')['records'],[])
+        with closing(sqlite3.connect(self.root/'public/lexicon.sqlite')) as db:
+            self.assertEqual(db.execute("SELECT COUNT(*) FROM reviews").fetchone()[0],0)
+            self.assertEqual(db.execute("SELECT review_status FROM words").fetchone()[0],'pending')
+        self.assertEqual(read_json(report),initial)
+        submit_review(self.root,request)
+        self.assertEqual(len(read_json(self.root/'content/reviews.json')['records']),1)
+
+    def test_lost_response_and_delayed_retry_do_not_duplicate_or_resurrect_old_decision(self):
+        build_database(self.root)
+        approve={**self.approval(),'requestId':'isolated-approval','previousReviewAt':None}
+        first=submit_review(self.root,approve)
+        self.assertEqual(submit_review(self.root,approve),first)
+        with self.assertRaises(ValueError):
+            submit_review(self.root,{**approve,'decision':'changes-requested'})
+        with self.assertRaises(ValueError):
+            submit_review(self.root,{**approve,'decision':'changes-requested','requestId':'outdated-view'})
+        changes={**approve,'decision':'changes-requested','requestId':'isolated-fix','previousReviewAt':first['reviewedAt']}
+        submit_review(self.root,changes)
+        build_database(self.root)
+        self.assertEqual(submit_review(self.root,approve),first)
+        ws=workspace(self.root)
+        self.assertEqual(len(ws['reviews']['records']),2)
+        self.assertEqual(review_status(ws,'dl-see'),'changes-requested')
+
+    def test_review_retries_without_request_id_are_idempotent(self):
+        request=self.approval()
+        self.assertEqual(submit_review(self.root,request),submit_review(self.root,request))
+        self.assertEqual(len(read_json(self.root/'content/reviews.json')['records']),1)
+
+    def test_each_card_binds_its_own_batch_references_and_authoring_model(self):
+        path=self.root/'content/batches/0.1.0.json'
+        batch={'version':'0.1.0','topics':[{'id':'test','words':['see','another']}],
+               'sourceRecords':{'see':{'records':['original']},'another':{'records':['elsewhere']}},
+               'authorship':{'model':'isolated-model','modelManifestSha256':'a'*64},
+               'referenceChecks':{'see':['seen-page'],'another':['other-page']}}
+        atomic_json(path,batch)
+        request=self.approval()
+        submit_review(self.root,request)
+        batch['sourceRecords']['another']['records']=['other-change']
+        batch['referenceChecks']['another']=['other-new-reference']
+        atomic_json(path,batch)
+        self.assertEqual(review_status(workspace(self.root),'dl-see'),'approved')
+        for field,change in [('sourceRecords',{'see':{'records':['updated']}}),
+                             ('referenceChecks',{'see':['replacement-page']}),
+                             ('authorship',{'model':'isolated-model','modelManifestSha256':'b'*64})]:
+            with self.subTest(field=field):
+                atomic_json(path,{**batch,field:change})
+                self.assertEqual(review_status(workspace(self.root),'dl-see'),'stale')
+                with self.assertRaises(ValueError):submit_review(self.root,request)
+
+    def test_audio_model_and_clip_metadata_invalidate_approval_even_when_bytes_match(self):
+        model=self.root/'content/audio-provenance.json'
+        atomic_json(model,{'voice':'fixture','files':[{'name':'voice','sha256':'a'*64}]})
+        request=self.approval()
+        submit_review(self.root,request)
+        atomic_json(model,{'voice':'fixture','files':[{'name':'voice','sha256':'b'*64}]})
+        self.assertEqual(review_status(workspace(self.root),'dl-see'),'stale')
+        with self.assertRaises(ValueError):submit_review(self.root,request)
+        atomic_json(model,{'voice':'fixture','files':[{'name':'voice','sha256':'a'*64}]})
+        manifest=self.root/'public/audio/manifest.json'
+        clips=read_json(manifest)
+        clips[0]['phonemes']=[['changed']]
+        atomic_json(manifest,clips)
+        self.assertEqual(review_status(workspace(self.root),'dl-see'),'stale')
+        with self.assertRaises(ValueError):submit_review(self.root,request)
+
+    def test_review_rechecks_changed_source_even_after_warm_submission(self):
+        request=self.approval()
+        submit_review(self.root,request)
+        manuscript=next((self.root/'content/editorial').glob('*.tsv'))
+        manuscript.write_bytes(manuscript.read_bytes().replace(b'see|',b'See|'))
+        with self.assertRaises(ValueError):submit_review(self.root,request)
+        self.assertEqual(review_status(workspace(self.root),'dl-see'),'stale')
+        build_database(self.root)
+        with self.assertRaises(ValueError):submit_review(self.root,self.approval())
+
     def test_changed_audio_or_content_invalidates_approval_and_stale_submission(self):
         request=self.approval();submit_review(self.root,request)
         sound=self.root/'public/audio/see.wav';sound.write_bytes(sound.read_bytes()+b'changed')
@@ -93,15 +215,35 @@ class ProductionTests(unittest.TestCase):
         ws=workspace(self.root)
         policy['officialScope'].update(status='approved',reviewer='isolated-test-reviewer',evidence='隔离测试来源已核对，不能作为项目实际验收。',adoptedSha256=ws['source']['adoptedSha256'])
         policy['scopeDecisions']=[{'word':'abandon','decision':'exclude','reviewer':'isolated-test-reviewer','evidence':'隔离测试范围只有see，本测试排除另一个候选词。'}]
+        for item in ws['source']['deferredEntries']:
+            policy['scopeDecisions'].append({'word':item['word'],'decision':'exclude','reviewer':'isolated-test-reviewer',
+                                             'evidence':'隔离测试范围只有see，测试不含此体例。'})
         (self.root/'release').mkdir()
         for name,result in policy['platforms'].items():
-            file=self.root/'release'/f'{name}.test';file.write_bytes(b'isolated-test-artifact')
+            file=self.root/'release'/('windows.zip' if name=='windows' else 'android.apk')
+            file.write_bytes(b'isolated-test-artifact')
             result.update(status='approved',appVersion='1.0.0',contentHash=ws['data']['hash'],artifactFile='release/'+file.name,artifactSha256=hashlib.sha256(file.read_bytes()).hexdigest(),evidence='隔离测试产物的验证记录，非实际平台验收。')
         policy['distribution'].update(status='approved',evidence='隔离测试的许可与签名记录，非实际正式发行依据。')
         atomic_json(self.root/'content/release-policy.json',policy)
         self.assertTrue(release_report(workspace(self.root))['ready'])
-        (self.root/'release/windows.test').write_bytes(b'changed-artifact')
+        (self.root/'release/windows.zip').write_bytes(b'changed-artifact')
         self.assertFalse(release_report(workspace(self.root))['ready'])
+
+    def test_wrong_platform_artifact_cannot_pass_with_matching_digest(self):
+        (self.root/'release').mkdir()
+        apk=self.root/'release/app-debug.apk'
+        apk.write_bytes(b'isolated-test-artifact')
+        ws=workspace(self.root)
+        policy=read_json(self.root/'content/release-policy.json')
+        for entry in policy['platforms'].values():
+            entry.update(status='approved',appVersion='1.0.0-dev.1',contentHash=ws['data']['hash'],
+                         artifactFile='release/app-debug.apk',artifactSha256=hashlib.sha256(apk.read_bytes()).hexdigest(),
+                         evidence='隔离测试中摘要匹配，但不属于正式安装包。')
+        atomic_json(self.root/'content/release-policy.json',policy)
+        checks={c['id']:c for c in release_report(ws)['checks']}
+        for platform in policy['platforms']:
+            with self.subTest(platform=platform):
+                self.assertFalse(checks[platform]['passed'])
 
 class BundledDatabaseTests(unittest.TestCase):
     def test_bundled_database_matches_the_current_content_snapshot(self):
@@ -135,6 +277,27 @@ class EditorialAPITests(unittest.TestCase):
         self.assertEqual(result['total'],1);self.assertIsNone(result['entries'][0]['id'])
         self.assertEqual(self.request('/api/entries?q=%27%20OR%201%3D1')['total'],0)
         self.assertEqual(self.request('/api/cards/dl-see')['word']['word'],'see')
+
+    def test_directory_matches_mixed_case_without_scanning_all_cards_per_candidate(self):
+        # Count SQLite VM instructions rather than timing the host or relying on planner text.
+        with closing(sqlite3.connect(self.root/'public/lexicon.sqlite')) as db:
+            db.execute("UPDATE words SET word='See' WHERE id='dl-see'")
+            db.executemany("""INSERT INTO words SELECT ?,?,ipa,pos,meaning,level,topic_id,scene_id,
+                concept_id,family_id,audio,?,fingerprint,review_status,source,data
+                FROM words WHERE id='dl-see'""", [(f'dl-{i}', f'word{i}', i) for i in range(1,1001)])
+            db.executemany("""INSERT INTO candidates SELECT ?,?,level,tags,source_id,required,evidence
+                FROM candidates WHERE word='see'""", [(f'word{i}', f'Word{i}') for i in range(1,1001)])
+            db.commit()
+        steps=[]
+        def measured_connection(*args,**kwargs):
+            db=sqlite3.Connection(*args,**kwargs)
+            db.set_progress_handler(lambda:steps.append(1),1000)
+            return db
+        with patch.object(sqlite3,'connect',measured_connection):
+            result=self.request('/api/entries?limit=2')
+        self.assertEqual(result['total'],1002)
+        self.assertEqual(result['entries'][1]['id'],'dl-see')
+        self.assertLess(len(steps),1000, 'A directory page used over one million SQLite instructions')
 
     def test_official_evidence_and_reference_only_filter_are_available(self):
         make_official_fixture(self.root);build_database(self.root)

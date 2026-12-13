@@ -3,8 +3,9 @@ from http.server import ThreadingHTTPServer, BaseHTTPRequestHandler
 from urllib.parse import urlparse, parse_qs, unquote
 from pathlib import Path
 from contextlib import closing
-import argparse, json, sqlite3, secrets, tempfile, re
-from content_core import ROOT, REVIEW_AXES, build_database, submit_review, read_json, workspace, review_status, release_report
+import argparse, json, sqlite3, secrets, tempfile
+from audio_assets import AUDIO_TYPES, audio_filename
+from content_core import ROOT, REVIEW_AXES, build_database, submit_review
 
 def handler_for(root, token):
     root=Path(root)
@@ -42,19 +43,24 @@ def handler_for(root, token):
                     limit=max(1,min(100,int(query.get('limit',['40'])[0])))
                     sql='''WITH entries AS (
                       SELECT c.word key,c.display word,c.level reference_level,w.id,w.meaning,w.level,COALESCE(w.review_status,'missing') status,c.required,c.evidence
-                      FROM candidates c LEFT JOIN words w ON lower(w.word)=c.word
+                      FROM candidates c LEFT JOIN words w ON w.word=c.word COLLATE NOCASE
                       UNION ALL SELECT lower(w.word),w.word,'扩展',w.id,w.meaning,w.level,w.review_status,0,'[]'
                       FROM words w WHERE NOT EXISTS(SELECT 1 FROM candidates c WHERE c.word=lower(w.word))
                     ) SELECT * FROM entries WHERE (?='' OR instr(lower(word),?)>0 OR instr(COALESCE(meaning,''),?)>0) AND (?='' OR status=?) AND (?='all' OR (?='target' AND required=1) OR (?='reference' AND required=0))'''
                     params=(term,term,term,status,status,scope_filter,scope_filter,scope_filter)
                     with closing(sqlite3.connect(root/'public/lexicon.sqlite')) as db:
                         db.row_factory=sqlite3.Row
+                        # Directory scans touch scattered word pages. SQLite will cap or
+                        # ignore this request when memory mapping is unavailable.
+                        db.execute('PRAGMA mmap_size=33554432')
+                        db.execute('BEGIN')  # Count and page share one review snapshot.
                         total=db.execute('SELECT COUNT(*) FROM ('+sql+')',params).fetchone()[0]
                         rows=[dict(r) for r in db.execute(sql+' ORDER BY key LIMIT ? OFFSET ?',(*params,limit,offset))]
                     return self.send(200,{'total':total,'entries':rows,'offset':offset,'limit':limit})
                 if url.path.startswith('/api/cards/'):
                     word_id=unquote(url.path.removeprefix('/api/cards/'))
                     with closing(sqlite3.connect(root/'public/lexicon.sqlite')) as db:
+                        db.execute('BEGIN')
                         row=db.execute('SELECT data,fingerprint,review_status FROM words WHERE id=?',(word_id,)).fetchone()
                         if not row:return self.send(404,{'error':'这个词尚未制作词卡。'})
                         word=json.loads(row[0])
@@ -65,9 +71,15 @@ def handler_for(root, token):
                     return self.send(200,{'word':word,'fingerprint':row[1],'status':row[2],'family':{'label':family[0],'kind':family[1],'note':family[2]},'location':location,'history':history,
                                           'scope':{'required':bool(scope[0]),'evidence':json.loads(scope[1]),'referenceTags':scope[2]} if scope else {'required':False,'evidence':[],'referenceTags':''}})
                 if url.path.startswith('/audio/'):
-                    name=unquote(url.path.removeprefix('/audio/'))
-                    if not re.fullmatch(r'[a-z]+(?:--[12])?\.wav',name):return self.send(404,{'error':'找不到音频。'})
-                    return self.send(200,(root/'public/audio'/name).read_bytes(),'audio/wav')
+                    try:
+                        name=audio_filename(unquote(url.path.removeprefix('/')))
+                        directory=(root/'public/audio').resolve()
+                        path=(directory/name).resolve()
+                        if path.parent != directory or not path.is_file():
+                            return self.send(404,{'error':'找不到音频。'})
+                        return self.send(200,path.read_bytes(),AUDIO_TYPES[name.rsplit('.',1)[1]])
+                    except (ValueError, FileNotFoundError):
+                        return self.send(404,{'error':'找不到音频。'})
                 static={'/':('index.html','text/html; charset=utf-8'),'/app.js':('app.js','text/javascript; charset=utf-8'),'/editorial.css':('editorial.css','text/css; charset=utf-8')}
                 if url.path in static:
                     name,mime=static[url.path];return self.send(200,(ROOT/'editorial'/name).read_bytes(),mime)

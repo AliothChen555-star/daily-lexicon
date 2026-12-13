@@ -1,7 +1,9 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { packager } from '@electron/packager';
+import { checkLicenses, projectLicenses } from './collect-licenses.mjs';
 const root=path.resolve(import.meta.dirname,'..'),stage=path.join(root,'release','desktop-source');
+await checkLicenses(path.join(root,'dist/licenses'));
 await fs.mkdir(path.join(root,'release'),{recursive:true});
 if(await fs.realpath(path.join(root,'release'))!==path.join(await fs.realpath(root),'release') || path.dirname(stage)!==path.join(root,'release')) throw new Error('Unexpected packaging directory');
 const oldStage=await fs.lstat(stage).catch(error=>{if(error.code!=='ENOENT')throw error;});
@@ -18,5 +20,12 @@ const output=await packager({dir:stage,name:'词汇日报',platform:'win32',arch
   win32metadata:{CompanyName:'Daily Lexicon contributors',FileDescription:'词汇日报 — 每日三十词',ProductName:'词汇日报'},
   download:{cacheRoot:process.env.ELECTRON_CACHE ?? path.join(root,'.toolchain/electron-cache')},
 });
-for(const dir of output) for(const file of ['README.md','LICENSE','THIRD_PARTY_NOTICES.md']) await fs.copyFile(path.join(root,file),path.join(dir,file));
+for(const dir of output) {
+  // Electron owns LICENSE and LICENSES.chromium.html in the portable directory.
+  await fs.copyFile(path.join(root,'README.md'),path.join(dir,'README.md'));
+  for (const name of Object.keys(projectLicenses)) {
+    const target=name==='GPL-3.0.txt' ? 'LICENSE.app.txt' : name;
+    await fs.copyFile(path.join(stage,'dist/licenses',name),path.join(dir,target));
+  }
+}
 console.log('Windows portable application:',output.join(', '));

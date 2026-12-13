@@ -1,0 +1,200 @@
+{
+  "clinical-condition": {
+    "label": "起病与病程独立词",
+    "meaning": "按起病与病程的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "clinical-exam": {
+    "label": "身体部位与检查独立词",
+    "meaning": "按身体部位与检查的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "clinical-injury": {
+    "label": "损伤与体表表现独立词",
+    "meaning": "按损伤与体表表现的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "clinical-transmission": {
+    "label": "感染、传播与防护独立词",
+    "meaning": "按感染、传播与防护的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "clinical-medicine": {
+    "label": "用药与敷料独立词",
+    "meaning": "按用药与敷料的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "clinical-profession": {
+    "label": "医疗人员与照护独立词",
+    "meaning": "按医疗人员与照护的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "clinical-hygiene": {
+    "label": "卫生与清洁独立词",
+    "meaning": "按卫生与清洁的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "clinical-course": {
+    "label": "病情变化与风险独立词",
+    "meaning": "按病情变化与风险的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "built-spaces": {
+    "label": "室内外空间与结构独立词",
+    "meaning": "按室内外空间与结构的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "built-city": {
+    "label": "城市建筑与场所独立词",
+    "meaning": "按城市建筑与场所的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "built-materials": {
+    "label": "常见材料独立词",
+    "meaning": "按常见材料的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "built-properties": {
+    "label": "形态与材料性质独立词",
+    "meaning": "按形态与材料性质的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "built-assembly": {
+    "label": "加工与施工独立词",
+    "meaning": "按加工与施工的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "built-components": {
+    "label": "常用机械构件独立词",
+    "meaning": "按常用机械构件的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "built-services": {
+    "label": "给排水、供电与通风独立词",
+    "meaning": "按给排水、供电与通风的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "built-upkeep": {
+    "label": "检修与保养独立词",
+    "meaning": "按检修与保养的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "literature-genres": {
+    "label": "文体与民间传说独立词",
+    "meaning": "按文体与民间传说的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "literature-language": {
+    "label": "诗歌与修辞独立词",
+    "meaning": "按诗歌与修辞的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "literature-visual": {
+    "label": "描绘与视觉呈现独立词",
+    "meaning": "按描绘与视觉呈现的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "literature-craft": {
+    "label": "手工艺与文物独立词",
+    "meaning": "按手工艺与文物的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "literature-music": {
+    "label": "曲调与排练独立词",
+    "meaning": "按曲调与排练的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "literature-stage": {
+    "label": "演出与观众独立词",
+    "meaning": "按演出与观众的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "literature-editing": {
+    "label": "文稿与小型出版物独立词",
+    "meaning": "按文稿与小型出版物的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "literature-media": {
+    "label": "影像与公开传播独立词",
+    "meaning": "按影像与公开传播的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "emotions-distress": {
+    "label": "苦痛与焦虑独立词",
+    "meaning": "按苦痛与焦虑的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "emotions-confusion": {
+    "label": "困惑与烦躁独立词",
+    "meaning": "按困惑与烦躁的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "emotions-support": {
+    "label": "安慰与同情独立词",
+    "meaning": "按安慰与同情的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "emotions-positive": {
+    "label": "欣喜与向往独立词",
+    "meaning": "按欣喜与向往的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "emotions-etiquette": {
+    "label": "礼节与分寸独立词",
+    "meaning": "按礼节与分寸的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "emotions-social": {
+    "label": "交谈与赞许独立词",
+    "meaning": "按交谈与赞许的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "emotions-resentment": {
+    "label": "轻蔑与愤慨独立词",
+    "meaning": "按轻蔑与愤慨的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "emotions-resolution": {
+    "label": "应对冲突独立词",
+    "meaning": "按应对冲突的语境理解",
+    "kind": "independent",
+    "note": "把在相似场景中出现的词放在一起，结合搭配和例句逐个记忆。"
+  },
+  "plumbing-work": {
+    "label": "plumb 相关词",
+    "meaning": "给排水管道与施工",
+    "kind": "family",
+    "note": "plumber 是管道工，plumbing 可指楼内的给排水系统或管道工程。两词拼写中的 b 都不发音。"
+  }
+}

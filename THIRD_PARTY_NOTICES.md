@@ -12,6 +12,9 @@
 | Zod | 备份数据校验 | MIT；https://github.com/colinhacks/zod |
 | Newsreader / Noto Serif SC | 离线字体 | SIL Open Font License 1.1；字体许可见public/licenses |
 | Piper | 制作离线语音 | GPL-3.0；https://github.com/OHF-Voice/piper1-gpl |
+| FFmpeg / libopus | 将新增离线语音编码为Ogg Opus的开发工具 | 本机构建为GPL-3.0-or-later，libopus为BSD-3-Clause；https://ffmpeg.org/legal.html、https://opus-codec.org/license/ |
+| Qwen3-4B-Instruct-2507 | 辅助起草与自动查验词卡的本机模型 | Apache-2.0；https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507 |
+| [BGE-small-zh-v1.5](https://huggingface.co/Xenova/bge-small-zh-v1.5) 和 [all-MiniLM-L6-v2](https://huggingface.co/Xenova/all-MiniLM-L6-v2) | 内容 0.7.1 制作时在本机辅助语义归类 | 仅用于编辑，模型和计算缓存均不随包分发，版本见词库修订记录 |
 | en_US-ljspeech-medium | 美音合成模型 | 模型说明见随附model card；https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/ljspeech/medium |
 | LJSpeech数据 | 语音模型训练来源 | Public domain；https://keithito.com/LJ-Speech-Dataset/ |
 | Wiktionary | 构词校对参考链接 | 项目未批量复制其释义；https://en.wiktionary.org/ |

@@ -64,7 +64,7 @@ for(const {version,state,now} of [
   await page.getByRole('button',{name:'词库目录',exact:true}).click();
   await page.getByRole('combobox',{name:'学习状态'}).selectOption('saved');
   await expect(page.locator('.dictionary-row')).toHaveCount(state.bookmarks.length);
-  await page.getByRole('textbox',{name:'搜索单词或中文释义'}).fill('see');await page.locator('.dictionary-word').click();
+  await page.getByRole('textbox',{name:'搜索单词或中文释义'}).fill('see');await page.locator('.dictionary-word').getByText('see',{exact:true}).click();
   await expect(page.getByRole('textbox',{name:'我的笔记'})).toHaveValue(state.notes['dl-see']);
 });
 

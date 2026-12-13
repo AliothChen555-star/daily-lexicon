@@ -1,9 +1,11 @@
 """Produce reproducible scope and card-quality reports without promoting drafts to reviewed."""
 from pathlib import Path
 from collections import Counter
-import csv, hashlib, json, re, wave
+import csv, hashlib, json, re
+from audio_assets import audio_duration, audio_filename
 from content_core import workspace, review_status, release_report
 from study_scope import load_scope
+from lexical_forms import mentions_card_word, usage_issues
 
 ROOT=Path(__file__).resolve().parents[1]
 data=json.loads((ROOT/'src/data/content.json').read_text(encoding='utf-8'))
@@ -16,9 +18,8 @@ scope=load_scope(ROOT)
 reference_candidates=candidates
 candidates={w:set(e['tags']) for w,e in scope['entries'].items()}
 required={w for w,e in scope['entries'].items() if e['required']}
-source['adoptedSha256']=hashlib.sha256((ROOT/'content/scope/ecdict-words.tsv').read_bytes()).hexdigest()
-source['licenseSha256']=hashlib.sha256((ROOT/'content/scope/ECDICT-LICENSE').read_bytes()).hexdigest()
-(ROOT/'content/scope/source.json').write_text(json.dumps(source,ensure_ascii=False,indent=2),encoding='utf-8',newline='\n')
+if hashlib.sha256((ROOT/'content/scope/ECDICT-LICENSE').read_bytes()).hexdigest()!=source['licenseSha256']:
+    raise ValueError('ECDICT 许可文件校验值与登记不符。')
 tags=Counter(tag for group in candidates.values() for tag in sorted(group))
 stages=Counter(e['level'] for e in scope['entries'].values() if e['required'])
 app_words={w['word'].lower():w for w in data['words']}
@@ -33,22 +34,23 @@ for word in data['words']:
     if not word['meaning'] or not word['ipa']: issues.append('missing-core-field')
     if len(word['phrases'])<2 or len(word['examples'])<2: issues.append('missing-usage')
     base=word['word'].lower()
-    forms={base,base+'s',base+'es',base+'d',base+'ed',base+'ing',base+"'s"}
-    if base.endswith('e'): forms.add(base[:-1]+'ing')
-    if base.endswith('y'): forms.update({base[:-1]+'ies',base[:-1]+'ied'})
-    for form in word['forms']:
-        forms.update(re.findall(r'\b[a-z]+\b',form.lower()))
-    for index,example in enumerate(word['examples']):
-        tokens=set(re.findall(r"[a-z]+(?:'[a-z]+)?",example['en'].lower()))
-        if not forms & tokens: issues.append('example-target-'+str(index+1))
-        if not example['zh'].strip(): issues.append('missing-translation')
+    if 'rr' in word['ipa'] or word['ipa'].count('ˈ')>1: issues.append('check-transcription')
+    for key in ('phrases','examples'):
+        for index,example in enumerate(word[key],1):
+            if not mentions_card_word(word, example['en']): issues.append(f'{key}-target-{index}')
+            if not example['zh'].strip(): issues.append('missing-translation')
+            issues.extend(f'{key}-{index}-{issue}' for issue in usage_issues(example['en'],example['zh']))
     for asset in [word['audio']]+[x['audio'] for x in word['examples']]:
-        file=ROOT/'public'/asset
-        entry=audio_by_file.get(file.name)
+        name=audio_filename(asset)
+        file=ROOT/'public/audio'/name
+        entry=audio_by_file.get(name)
         if not file.is_file() or not entry: issues.append('missing-audio'); continue
-        if hashlib.sha256(file.read_bytes()).hexdigest()!=entry['sha256']: issues.append('audio-hash')
-        with wave.open(str(file),'rb') as sound:
-            if not .15<sound.getnframes()/sound.getframerate()<30: issues.append('audio-duration')
+        audio=file.read_bytes()
+        if hashlib.sha256(audio).hexdigest()!=entry['sha256']: issues.append('audio-hash')
+        try:
+            if round(audio_duration(audio, file.suffix), 3)!=entry.get('seconds'): issues.append('audio-duration')
+        except ValueError:
+            issues.append('audio-format-or-duration')
     if issues: problems.append({'word':base,'issues':issues})
     rows.append([word['id'],base,word['level'],word['topic'],word['scene'],word['concept'],word['family'],review_status(workspace_data,word['id']),' '.join(sorted(candidates.get(base,set()))),';'.join(issues) or 'none'])
 missing=sorted(required-set(app_words))
