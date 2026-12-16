@@ -34,6 +34,6 @@
 
 `../scope/cet2016-records.json`记录每行、每个词形、星号、角色及页码；`scope-comparison.tsv`逐词列出来源、级别、角色和页码。变体展开明细在`../scope/normalization-queue.json`，同形词目在`../scope/homographs.json`。
 
-原PDF中的`Celsius/-cius`与`sober/-re`已查看原页，分别记录在来源观察中；机械展开产生的可疑形式保留待裁定，不擅自改写原文或视为审核通过。其余变体、同形异义、计数口径与现有非目标卡的去留同样需要裁定。
+原PDF中的`Celsius/-cius`与`sober/-re`已查看原页，分别记录在来源观察中；原栏不变，教学用形见[拼写核验](../scope/spelling-findings.json)，正式范围另行署名。其余变体、同形异义、计数口径与现有非目标卡的去留同样需要裁定。
 
 仓库仅保存词形、级别符号和定位事实；原PDF缓存于本机工具目录，不随项目再分发。此词表本身不提供词性、释义或读音，完整词卡仍需独立制作与校审。现有卡数及缺词情况见`scope.md`，正式发行条件见`release.json`。

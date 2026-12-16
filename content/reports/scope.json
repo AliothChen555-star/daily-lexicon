@@ -1,7 +1,7 @@
 {
-  "version": "0.7.1",
+  "version": "0.7.2",
   "catalogVersion": "0.7.0",
-  "contentHash": "62b539e31f31ad9e37cda987f11c43d61ac54a248ac7825e03bb64519aeacf05",
+  "contentHash": "66404b82da60455ba62d8479b067ab2b9ea752d7137b6b272e831af32ef50412",
   "sourceId": "cet2016-basic-scope-v1",
   "sourceRevision": "39cfb9672c0906b63569e0453c2e6abfb9ab182a",
   "sourceRawSha256": "d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc",
@@ -111,6 +111,16 @@
     "扩展": 13,
     "六级": 1606
   },
+  "documentedSourceForms": [
+    "cance",
+    "celcius",
+    "connecxion",
+    "humourous",
+    "instalation",
+    "jewelery",
+    "sobre"
+  ],
+  "unexplainedMissing": [],
   "candidateMatches": 8368,
   "missingCards": 7,
   "outsideCandidateScope": [
@@ -133,10 +143,10 @@
   "concepts": 550,
   "rootGroups": 15,
   "modernFamilies": 2010,
-  "independentGroups": 451,
+  "independentGroups": 452,
   "groupedWords": 8381,
   "audioFiles": 25143,
-  "audioSeconds": 60853.575,
+  "audioSeconds": 60770.156,
   "structuralIssues": [],
   "humanApprovedCards": 0,
   "officialScopeVerification": "pending",

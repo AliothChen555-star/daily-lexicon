@@ -929,7 +929,6 @@ dl-prestige	prestige	六级	col-people-and-life	col-people-and-life-scene-1	col-
 dl-reputation	reputation	基础	col-people-and-life	col-people-and-life-scene-1	col-unit-001	col-unit-001	pending	cet4 cet6 gk	none
 dl-repute	repute	六级	col-people-and-life	col-people-and-life-scene-1	col-unit-001	col-family-0b921ebcc2734544	pending		none
 dl-so-called	so-called	四级	col-people-and-life	col-people-and-life-scene-1	col-unit-001	col-unit-001	pending	cet4 cet6	none
-dl-miss	miss	基础	col-people-and-life	col-people-and-life-scene-1	col-unit-001	col-unit-001	pending	gk zk	none
 dl-alleged	alleged	四级	col-people-and-life	col-people-and-life-scene-1	col-unit-001	col-family-b5c0ec655092f3d0	pending		none
 dl-notoriety	notoriety	六级	col-people-and-life	col-people-and-life-scene-1	col-unit-001	col-family-fa7859fadb201f6b	pending		none
 dl-renown	renown	六级	col-people-and-life	col-people-and-life-scene-1	col-unit-001	col-family-a27d4c91b0366afa	pending		none
@@ -951,7 +950,6 @@ dl-elderly	elderly	四级	col-people-and-life	col-people-and-life-scene-1	col-un
 dl-teen	teen	四级	col-people-and-life	col-people-and-life-scene-1	col-unit-002	col-unit-002	pending		none
 dl-youngster	youngster	四级	col-people-and-life	col-people-and-life-scene-1	col-unit-002	col-family-dbba921ce2051021	pending	cet4 cet6	none
 dl-youthful	youthful	四级	col-people-and-life	col-people-and-life-scene-1	col-unit-002	col-family-b5bdafe95dec0c53	pending	cet4 cet6	none
-dl-substitute	substitute	基础	col-people-and-life	col-people-and-life-scene-1	col-unit-002	col-family-75519932722f6e16	pending	cet4 cet6 gk	none
 dl-female	female	基础	col-people-and-life	col-people-and-life-scene-1	col-unit-003	col-unit-003	pending	cet4 cet6 gk	none
 dl-gentleman	gentleman	基础	col-people-and-life	col-people-and-life-scene-1	col-unit-003	col-unit-003	pending	cet4 cet6 gk zk	none
 dl-human	human	基础	col-people-and-life	col-people-and-life-scene-1	col-unit-003	col-family-79a5478768d24474	pending	cet4 gk zk	none
@@ -1044,7 +1042,7 @@ dl-parental	parental	四级	col-people-and-life	col-people-and-life-scene-2	col-
 dl-widow	widow	四级	col-people-and-life	col-people-and-life-scene-2	col-unit-007	col-family-284590cf0311d4d9	pending	cet4 cet6	none
 dl-widower	widower	四级	col-people-and-life	col-people-and-life-scene-2	col-unit-007	col-family-284590cf0311d4d9	pending		none
 dl-motherly	motherly	四级	col-people-and-life	col-people-and-life-scene-2	col-unit-007	col-family-cf0622ef2a661cd2	pending		none
-dl-subordination	subordination	六级	col-people-and-life	col-people-and-life-scene-2	col-unit-007	col-family-2ee449b9b821e8fa	pending		none
+dl-clan	clan	六级	col-people-and-life	col-people-and-life-scene-2	col-unit-007	col-unit-007	pending		none
 dl-bride	bride	基础	col-people-and-life	col-people-and-life-scene-2	col-unit-008	col-unit-008	pending	gk	none
 dl-bridegroom	bridegroom	基础	col-people-and-life	col-people-and-life-scene-2	col-unit-008	col-unit-008	pending	cet6 gk	none
 dl-couple	couple	基础	col-people-and-life	col-people-and-life-scene-2	col-unit-008	col-unit-008	pending	cet4 gk zk	none
@@ -1087,7 +1085,6 @@ dl-maturity	maturity	四级	col-people-and-life	col-people-and-life-scene-2	col-
 dl-pregnancy	pregnancy	四级	col-people-and-life	col-people-and-life-scene-2	col-unit-009	col-family-376be72e38bba918	pending	cet6	none
 dl-juvenile	juvenile	六级	col-people-and-life	col-people-and-life-scene-2	col-unit-009	col-unit-009	pending		none
 dl-maternity	maternity	六级	col-people-and-life	col-people-and-life-scene-2	col-unit-009	col-family-28f7dfbacd716a8e	pending	cet6	none
-dl-hometown	hometown	基础	col-people-and-life	col-people-and-life-scene-2	col-unit-009	col-family-4ea140588150773c	pending	gk zk	none
 dl-inborn	inborn	六级	col-people-and-life	col-people-and-life-scene-2	col-unit-009	col-unit-009	pending		none
 dl-premature	premature	六级	col-people-and-life	col-people-and-life-scene-2	col-unit-009	col-unit-009	pending	cet6	none
 dl-grow	grow	基础	col-people-and-life	col-people-and-life-scene-2	col-unit-009	col-family-adca5146416ee419	pending	gk zk	none
@@ -1122,6 +1119,7 @@ dl-parenting	parenting	四级	col-people-and-life	col-people-and-life-scene-2	co
 dl-rear	rear	四级	col-people-and-life	col-people-and-life-scene-2	col-unit-011	col-unit-011	pending	cet4 cet6	none
 dl-foster	foster	六级	col-people-and-life	col-people-and-life-scene-2	col-unit-011	col-unit-011	pending	cet6	none
 dl-nurture	nurture	六级	col-people-and-life	col-people-and-life-scene-2	col-unit-011	col-unit-011	pending	cet6	none
+dl-nursery	nursery	基础	col-people-and-life	col-people-and-life-scene-2	col-unit-011	col-unit-011	pending	cet4 cet6 gk	none
 dl-reunion	reunion	四级	col-people-and-life	col-people-and-life-scene-3	col-unit-012	col-family-c5c5c584ce597505	pending	cet6	none
 dl-reunite	reunite	四级	col-people-and-life	col-people-and-life-scene-3	col-unit-012	col-family-c5c5c584ce597505	pending		none
 dl-attend	attend	基础	col-people-and-life	col-people-and-life-scene-3	col-unit-012	col-family-192f9a06d1dd2d24	pending	cet4 gk	none
@@ -1246,14 +1244,14 @@ dl-closet	closet	六级	col-people-and-life	col-people-and-life-scene-4	col-unit
 dl-dwelling	dwelling	六级	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-family-72d8d10863238361	pending	cet4 cet6	none
 dl-tenant	tenant	六级	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-unit-018	pending	cet4 cet6	none
 dl-cell	cell	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-unit-018	pending	cet4 cet6 gk	none
-dl-outdoors	outdoors	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-family-7f472b2f2983102a	pending	cet4 cet6 gk	none
 dl-attic	attic	四级	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-unit-018	pending		none
 dl-indoors	indoors	四级	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-family-0fabe40e86f8364b	pending	cet4 cet6	none
 dl-inhabit	inhabit	四级	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-family-a362454abeb02159	pending	cet4 cet6	none
-dl-outdoor	outdoor	四级	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-family-7f472b2f2983102a	pending	cet4 cet6	none
 dl-residence	residence	四级	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-family-37dd149a2e88db1f	pending	cet4 cet6	none
 dl-dwell	dwell	六级	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-family-72d8d10863238361	pending	cet6	none
-dl-royal	royal	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-019	col-unit-019	pending	cet4 cet6 gk	none
+dl-bathtub	bathtub	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-family-0de8ab6315488d30	pending	gk	none
+dl-tub	tub	六级	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-unit-018	pending	cet4 cet6	none
+dl-backyard	backyard	四级	col-people-and-life	col-people-and-life-scene-4	col-unit-018	col-family-3c482346f3750276	pending		none
 dl-armchair	armchair	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-019	col-unit-019	pending	gk	none
 dl-bedclothes	bedclothes	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-019	col-family-c5052532c2206140	pending	gk	none
 dl-bench	bench	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-019	col-unit-019	pending	cet4 cet6 gk	none
@@ -1323,6 +1321,7 @@ dl-broom	broom	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-0
 dl-brush	brush	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-021	col-unit-021	pending	gk zk	none
 dl-wash	wash	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-021	col-family-476994559e873a62	pending	gk zk	none
 dl-maid	maid	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-021	col-unit-021	pending	cet4 cet6 gk	none
+dl-sponge	sponge	六级	col-people-and-life	col-people-and-life-scene-4	col-unit-021	col-family-46248ac689828800	pending	cet4 cet6	none
 dl-doll	doll	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-022	col-unit-022	pending	gk zk	none
 dl-balloon	balloon	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-022	col-unit-022	pending	cet4 gk zk	none
 dl-card	card	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-022	col-unit-022	pending	gk zk	none
@@ -1362,7 +1361,6 @@ dl-bucket	bucket	基础	col-people-and-life	col-people-and-life-scene-4	col-unit
 dl-kit	kit	四级	col-people-and-life	col-people-and-life-scene-4	col-unit-023	col-unit-023	pending	cet6	none
 dl-vessel	vessel	四级	col-people-and-life	col-people-and-life-scene-4	col-unit-023	col-unit-023	pending	cet4 cet6	none
 dl-basin	basin	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-023	col-unit-023	pending	cet4 cet6 gk	none
-dl-bunch	bunch	基础	col-people-and-life	col-people-and-life-scene-4	col-unit-023	col-unit-023	pending	cet4 cet6 gk	none
 dl-apron	apron	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-024	col-unit-024	pending	gk	none
 dl-bathrobe	bathrobe	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-024	col-family-0de8ab6315488d30	pending	gk	none
 dl-belt	belt	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-024	col-unit-024	pending	cet4 gk	none
@@ -1422,13 +1420,13 @@ dl-zipper	zipper	基础	col-people-and-life	col-people-and-life-scene-5	col-unit
 dl-jewellery	jewellery	四级	col-people-and-life	col-people-and-life-scene-5	col-unit-025	col-family-ddc6af1a32422cb2	pending	cet6	none
 dl-slipper	slipper	四级	col-people-and-life	col-people-and-life-scene-5	col-unit-025	col-family-1c1480e67eee52c1	pending	cet4 cet6	none
 dl-pair	pair	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-025	col-unit-025	pending	gk zk	none
+dl-bead	bead	六级	col-people-and-life	col-people-and-life-scene-5	col-unit-025	col-unit-025	pending	cet6	none
 dl-blanket	blanket	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-unit-026	pending	cet4 gk	none
 dl-cloth	cloth	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-unit-026	pending	cet4 gk	none
 dl-iron	iron	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-unit-026	pending	cet4 cet6 gk zk	none
 dl-pin	pin	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-unit-026	pending	cet4 cet6 gk	none
 dl-sew	sew	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-unit-026	pending	cet4 cet6 gk	none
 dl-silk	silk	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-family-f2c819b6790de306	pending	gk zk	none
-dl-towel	towel	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-unit-026	pending	cet4 cet6 gk zk	none
 dl-knit	knit	四级	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-unit-026	pending	cet4 cet6	none
 dl-patch	patch	四级	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-unit-026	pending	cet4 cet6	none
 dl-ribbon	ribbon	四级	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-unit-026	pending	cet4 cet6	none
@@ -1448,6 +1446,8 @@ dl-string	string	基础	col-people-and-life	col-people-and-life-scene-5	col-unit
 dl-thread	thread	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-unit-026	pending	cet4 cet6 gk zk	none
 dl-nylon	nylon	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-unit-026	pending	cet4 cet6 gk	none
 dl-weave	weave	四级	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-unit-026	pending	cet4 cet6	none
+dl-fiber	fiber	四级	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-family-77c3e615d715acdb	pending	cet6	none
+dl-fibre	fibre	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-026	col-family-77c3e615d715acdb	pending	cet4 cet6 gk	none
 dl-barber	barber	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-027	col-family-b67b8e2e8472a0a8	pending	cet4 gk	none
 dl-makeup	makeup	四级	col-people-and-life	col-people-and-life-scene-5	col-unit-027	col-unit-027	pending	cet6	none
 dl-barbershop	barbershop	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-027	col-family-b67b8e2e8472a0a8	pending	gk	none
@@ -1468,6 +1468,7 @@ dl-graceful	graceful	四级	col-people-and-life	col-people-and-life-scene-5	col-
 dl-showy	showy	四级	col-people-and-life	col-people-and-life-scene-5	col-unit-027	col-family-1c6333509debf060	pending		none
 dl-striking	striking	四级	col-people-and-life	col-people-and-life-scene-5	col-unit-027	col-family-7cd58cdd64a3dcfc	pending	cet6	none
 dl-cosmetic	cosmetic	六级	col-people-and-life	col-people-and-life-scene-5	col-unit-027	col-unit-027	pending		none
+dl-hip	hip	四级	col-people-and-life	col-people-and-life-scene-5	col-unit-027	col-unit-027	pending	cet6	none
 dl-soap	soap	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-028	col-unit-028	pending	cet4 cet6 gk zk	none
 dl-toothbrush	toothbrush	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-028	col-family-9722d4a4b59ce537	pending	gk zk	none
 dl-toothpaste	toothpaste	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-028	col-family-9722d4a4b59ce537	pending	gk zk	none
@@ -1478,6 +1479,7 @@ dl-shaver	shaver	基础	col-people-and-life	col-people-and-life-scene-5	col-unit
 dl-lotion	lotion	六级	col-people-and-life	col-people-and-life-scene-5	col-unit-028	col-unit-028	pending		none
 dl-pure	pure	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-028	col-family-b8ba2ec7e90713c1	pending	cet4 cet6 gk	none
 dl-purity	purity	四级	col-people-and-life	col-people-and-life-scene-5	col-unit-028	col-family-b8ba2ec7e90713c1	pending	cet4 cet6	none
+dl-towel	towel	基础	col-people-and-life	col-people-and-life-scene-5	col-unit-028	col-unit-028	pending	cet4 cet6 gk zk	none
 dl-apple	apple	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-029	col-unit-029	pending	gk zk	none
 dl-banana	banana	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-029	col-unit-029	pending	gk zk	none
 dl-grape	grape	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-029	col-unit-029	pending	cet4 cet6 gk zk	none
@@ -1515,7 +1517,6 @@ dl-cucumber	cucumber	四级	col-people-and-life	col-people-and-life-scene-6	col-
 dl-paddy	paddy	四级	col-people-and-life	col-people-and-life-scene-6	col-unit-030	col-unit-030	pending		none
 dl-cauliflower	cauliflower	六级	col-people-and-life	col-people-and-life-scene-6	col-unit-030	col-unit-030	pending		none
 dl-pumpkin	pumpkin	六级	col-people-and-life	col-people-and-life-scene-6	col-unit-030	col-unit-030	pending	cet6	none
-dl-vanilla	vanilla	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-030	col-unit-030	pending	gk	none
 dl-bacon	bacon	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-031	col-unit-031	pending	cet6 gk	none
 dl-beef	beef	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-031	col-unit-031	pending	gk zk	none
 dl-butter	butter	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-031	col-unit-031	pending	cet4 gk zk	none
@@ -1614,11 +1615,11 @@ dl-tasty	tasty	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-0
 dl-oily	oily	四级	col-people-and-life	col-people-and-life-scene-6	col-unit-034	col-family-ab7902bcbd91137e	pending		none
 dl-greasy	greasy	六级	col-people-and-life	col-people-and-life-scene-6	col-unit-034	col-family-38e3607df174e5f3	pending		none
 dl-spicy	spicy	六级	col-people-and-life	col-people-and-life-scene-6	col-unit-034	col-family-58e989955f4b358f	pending		none
+dl-vanilla	vanilla	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-034	col-unit-034	pending	gk	none
 dl-cuisine	cuisine	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-unit-035	pending	gk	none
 dl-diet	diet	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-family-a36c443337b53097	pending	cet4 cet6 gk	none
 dl-dumpling	dumpling	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-unit-035	pending	gk zk	none
 dl-feed	feed	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-unit-035	pending	cet4 cet6 gk zk	none
-dl-fibre	fibre	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-family-77c3e615d715acdb	pending	cet4 cet6 gk	none
 dl-gruel	gruel	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-unit-035	pending	gk	none
 dl-hotdog	hotdog	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-unit-035	pending	zk	none
 dl-noodle	noodle	基础	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-unit-035	pending	gk zk	none
@@ -1640,7 +1641,6 @@ dl-pasta	pasta	六级	col-people-and-life	col-people-and-life-scene-6	col-unit-0
 dl-spaghetti	spaghetti	六级	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-unit-035	pending		none
 dl-intake	intake	四级	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-unit-035	pending	cet6	none
 dl-digestion	digestion	四级	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-family-0bf474896363505e	pending		none
-dl-fiber	fiber	四级	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-family-77c3e615d715acdb	pending	cet6	none
 dl-nourish	nourish	四级	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-family-a600d6d8b019bc2b	pending	cet6	none
 dl-metabolic	metabolic	六级	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-family-3f2b01597ce0be2d	pending	cet6	none
 dl-cholesterol	cholesterol	四级	col-people-and-life	col-people-and-life-scene-6	col-unit-035	col-unit-035	pending		none
@@ -1666,7 +1666,6 @@ dl-dip	dip	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-036	c
 dl-mix	mix	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-036	col-family-2f907a6de331cc77	pending	cet4 gk	none
 dl-boil	boil	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-036	col-family-9a692cc5ecc3c159	pending	cet4 gk	none
 dl-blend	blend	四级	col-people-and-life	col-people-and-life-scene-7	col-unit-036	col-unit-036	pending	cet4 cet6	none
-dl-bathtub	bathtub	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-037	col-family-0de8ab6315488d30	pending	gk	none
 dl-bowl	bowl	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-037	col-unit-037	pending	cet4 gk zk	none
 dl-china	china	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-037	col-family-50c0152c2952082a	pending	gk zk	none
 dl-chopsticks	chopsticks	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-037	col-family-fd41fe39f59d6c38	pending	gk zk	none
@@ -1682,13 +1681,11 @@ dl-teapot	teapot	基础	col-people-and-life	col-people-and-life-scene-7	col-unit
 dl-chopstick	chopstick	四级	col-people-and-life	col-people-and-life-scene-7	col-unit-037	col-family-fd41fe39f59d6c38	pending		none
 dl-mug	mug	四级	col-people-and-life	col-people-and-life-scene-7	col-unit-037	col-unit-037	pending	cet4 cet6	none
 dl-tray	tray	四级	col-people-and-life	col-people-and-life-scene-7	col-unit-037	col-unit-037	pending	cet4 cet6	none
-dl-tub	tub	六级	col-people-and-life	col-people-and-life-scene-7	col-unit-037	col-unit-037	pending	cet4 cet6	none
 dl-spoonful	spoonful	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-037	col-family-7f480e744a79953e	pending	gk	none
 dl-fork	fork	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-037	col-unit-037	pending	cet4 cet6 gk zk	none
 dl-spoon	spoon	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-037	col-family-7f480e744a79953e	pending	cet4 cet6 gk zk	none
 dl-picnic	picnic	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-038	col-unit-038	pending	cet4 gk zk	none
 dl-pub	pub	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-038	col-unit-038	pending	gk	none
-dl-bar	bar	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-038	col-unit-038	pending	cet4 gk	none
 dl-cafeteria	cafeteria	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-038	col-unit-038	pending	cet4 cet6 gk	none
 dl-canteen	canteen	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-038	col-unit-038	pending	cet4 cet6 gk	none
 dl-convenience	convenience	基础	col-people-and-life	col-people-and-life-scene-7	col-unit-038	col-family-3320956b836c53b7	pending	cet4 cet6 gk	none
@@ -1766,7 +1763,6 @@ dl-cry	cry	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-
 dl-desperate	desperate	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-041	col-family-e7684586cdf72449	pending	cet4 cet6 gk	none
 dl-disappoint	disappoint	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-041	col-family-06ac7c1a6fe38308	pending	cet4 cet6 gk	none
 dl-disappointment	disappointment	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-041	col-family-06ac7c1a6fe38308	pending	gk	none
-dl-extreme	extreme	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-041	col-family-3393b41eeeea1c11	pending	cet4 cet6 gk	none
 dl-hopeless	hopeless	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-041	hope	pending	cet4 cet6 gk	none
 dl-mourn	mourn	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-041	col-family-99507470e0a59d41	pending	cet4 cet6 gk	none
 dl-regret	regret	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-041	col-family-d5259acec0d80c4f	pending	cet4 cet6 gk zk	none
@@ -1834,6 +1830,7 @@ dl-intimidation	intimidation	六级	col-feelings-and-thought	col-feelings-and-th
 dl-bother	bother	四级	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-042	col-unit-042	pending		none
 dl-moldy	moldy	四级	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-042	col-family-fb63d37ea6d30a13	pending		none
 dl-mouldy	mouldy	四级	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-042	col-family-fb63d37ea6d30a13	pending		none
+dl-horror	horror	四级	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-042	col-family-9e96274abcf3df0d	pending	cet4 cet6	none
 dl-fuss	fuss	四级	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-043	col-unit-043	pending	cet6	none
 dl-fuck	fuck	四级	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-043	col-unit-043	pending		none
 dl-mess	mess	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-043	col-family-7d64084076881eb2	pending	cet4 cet6 gk	none
@@ -1918,7 +1915,6 @@ dl-strangle	strangle	六级	col-feelings-and-thought	col-feelings-and-thought-sc
 dl-drastic	drastic	四级	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-045	col-family-150f7f1e560ba8ba	pending	cet6	none
 dl-slack	slack	六级	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-045	col-unit-045	pending	cet6	none
 dl-tight	tight	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-045	col-family-922b53ea837e15ff	pending	cet4 cet6 gk	none
-dl-loose	loose	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-045	col-family-b5e0eee6e28efca6	pending	cet4 cet6 gk	none
 dl-awkward	awkward	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-046	col-unit-046	pending	cet4 cet6 gk	none
 dl-embarrass	embarrass	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-046	col-family-8d97def128a912a0	pending	cet4 cet6 gk	none
 dl-shy	shy	基础	col-feelings-and-thought	col-feelings-and-thought-scene-1	col-unit-046	col-family-9807eb6ec753a517	pending	cet4 cet6 zk	none
@@ -2001,6 +1997,10 @@ dl-quest	quest	六级	col-feelings-and-thought	col-feelings-and-thought-scene-2	
 dl-allure	allure	六级	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-051	col-family-988a9686dd236502	pending		none
 dl-allurement	allurement	六级	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-051	col-family-988a9686dd236502	pending		none
 dl-crush	crush	四级	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-051	col-unit-051	pending	cet4 cet6	none
+dl-tempt	tempt	六级	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-051	col-family-cf6a53ad2352bf50	pending	cet4 cet6	none
+dl-impulse	impulse	四级	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-051	col-family-d490624d0f219289	pending	cet6	none
+dl-seduction	seduction	六级	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-051	col-family-8ac21972b8c1d790	pending		none
+dl-seduce	seduce	六级	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-051	col-family-8ac21972b8c1d790	pending		none
 dl-amateur	amateur	基础	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-052	col-unit-052	pending	cet6 gk	none
 dl-favorite	favorite	四级	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-052	col-family-df2fc6e9c627881a	pending	cet4	none
 dl-hobby	hobby	基础	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-052	col-unit-052	pending	gk zk	none
@@ -2023,7 +2023,6 @@ dl-interested	interested	四级	col-feelings-and-thought	col-feelings-and-though
 dl-favourite	favourite	基础	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-052	col-family-df2fc6e9c627881a	pending	gk zk	none
 dl-like	like	基础	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-052	col-family-cab2644828bcc1f2	pending	gk zk	none
 dl-popular	popular	基础	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-052	col-family-2c810fd03484ce32	pending	cet4 cet6 gk zk	none
-dl-appeal	appeal	基础	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-052	col-family-da7e2d4b40b63f98	pending	cet4 cet6 gk	none
 dl-attractive	attractive	基础	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-052	tract	pending	cet4 gk	none
 dl-seductive	seductive	六级	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-052	col-family-8ac21972b8c1d790	pending		none
 dl-disgusting	disgusting	基础	col-feelings-and-thought	col-feelings-and-thought-scene-2	col-unit-053	col-family-b2dfe878c689fbab	pending	gk	none
@@ -2197,7 +2196,6 @@ dl-endurance	endurance	四级	col-feelings-and-thought	col-feelings-and-thought-
 dl-readily	readily	四级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-063	col-family-b24d6d33736ecd56	pending	cet4 cet6	none
 dl-rigor	rigor	六级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-063	col-family-135cd84753001a8a	pending		none
 dl-rigour	rigour	六级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-063	col-family-135cd84753001a8a	pending		none
-dl-substantial	substantial	四级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-063	col-family-943ae60b331ded4a	pending	cet4 cet6	none
 dl-hardy	hardy	六级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-063	col-unit-063	pending	cet6	none
 dl-lazy	lazy	基础	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-064	col-family-81fd67d02f679b81	pending	cet4 gk zk	none
 dl-laziness	laziness	四级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-064	col-family-81fd67d02f679b81	pending		none
@@ -2228,6 +2226,7 @@ dl-easy-going	easy-going	四级	col-feelings-and-thought	col-feelings-and-though
 dl-impulsive	impulsive	四级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-065	col-family-d490624d0f219289	pending		none
 dl-disposition	disposition	六级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-065	col-unit-065	pending	cet6	none
 dl-temperament	temperament	六级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-065	col-unit-065	pending	cet6	none
+dl-spontaneity	spontaneity	四级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-065	col-family-0fd19d4493362e55	pending		none
 dl-behavioral	behavioral	四级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-066	col-family-e6ac32cfa83f2053	pending		none
 dl-behavioural	behavioural	四级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-066	col-family-e6ac32cfa83f2053	pending		none
 dl-conscience	conscience	基础	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-066	col-unit-066	pending	cet4 cet6 gk	none
@@ -2249,6 +2248,7 @@ dl-malicious	malicious	六级	col-feelings-and-thought	col-feelings-and-thought-
 dl-ruthless	ruthless	六级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-066	col-unit-066	pending	cet6	none
 dl-vulgar	vulgar	六级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-066	col-unit-066	pending	cet6	none
 dl-wicked	wicked	六级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-066	col-unit-066	pending	cet4 cet6	none
+dl-scandal	scandal	四级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-066	col-family-aabf9db5d947f87a	pending	cet4 cet6	none
 dl-loyal	loyal	四级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-067	col-family-cc03f402b0ece4c6	pending	cet4 cet6	none
 dl-liable	liable	四级	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-067	col-family-6001162b99d373ae	pending	cet4 cet6	none
 dl-devotion	devotion	基础	col-feelings-and-thought	col-feelings-and-thought-scene-3	col-unit-067	col-family-2483f281f1555930	pending	cet6 gk	none
@@ -2415,23 +2415,18 @@ dl-blame	blame	基础	col-feelings-and-thought	col-feelings-and-thought-scene-4	
 dl-denunciation	denunciation	六级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-075	col-family-abc8bf03c52961b2	pending		none
 dl-criticism	criticism	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-075	col-family-3bd933a3238b7a98	pending	cet4 cet6	none
 dl-satirical	satirical	六级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-075	col-family-cda3103e7c393841	pending		none
-dl-bizarre	bizarre	六级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-075	col-unit-075	pending	cet6	none
 dl-ironic	ironic	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-075	col-family-e10bb5d3b091d32b	pending		none
 dl-ironical	ironical	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-075	col-family-e10bb5d3b091d32b	pending		none
 dl-fool	fool	基础	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-18679f10e5067880	pending	cet4 gk	none
 dl-liar	liar	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-c8b1a1a3e6bcee86	pending	cet4 cet6	none
 dl-idiot	idiot	六级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-48fab7a56479b7ec	pending	cet6	none
 dl-cheat	cheat	基础	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-unit-076	pending	cet4 cet6 gk zk	none
-dl-bully	bully	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-unit-076	pending		none
 dl-silly	silly	基础	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-unit-076	pending	cet4 cet6 gk zk	none
 dl-deceive	deceive	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-4f2224ca4f0897e6	pending	cet4 cet6	none
 dl-exaggerate	exaggerate	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-7a76d5874ce043d7	pending	cet4 cet6	none
 dl-exaggeration	exaggeration	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-7a76d5874ce043d7	pending		none
 dl-falsehood	falsehood	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-fcbcf165908dd18a	pending		none
 dl-outrageous	outrageous	六级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-713d66baefcd7ea2	pending		none
-dl-seduce	seduce	六级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-8ac21972b8c1d790	pending		none
-dl-seduction	seduction	六级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-8ac21972b8c1d790	pending		none
-dl-tempt	tempt	六级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-cf6a53ad2352bf50	pending	cet4 cet6	none
 dl-foolish	foolish	基础	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-18679f10e5067880	pending	cet4 gk	none
 dl-ridiculous	ridiculous	基础	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-a5d065d277bc7bdd	pending	cet4 cet6 gk	none
 dl-deceit	deceit	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-4f2224ca4f0897e6	pending	cet4 cet6	none
@@ -2441,7 +2436,6 @@ dl-idiotic	idiotic	六级	col-feelings-and-thought	col-feelings-and-thought-scen
 dl-overstate	overstate	六级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-unit-076	pending		none
 dl-absurd	absurd	基础	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-5caab99c7830a1f6	pending	cet6 gk	none
 dl-allege	allege	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-b5c0ec655092f3d0	pending	cet6	none
-dl-evade	evade	六级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-c8e11d434104c3c2	pending		none
 dl-expose	expose	基础	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-f3b96e66bb86f375	pending	cet4 cet6 gk	none
 dl-conceal	conceal	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-7fb137e027d85dc8	pending	cet4 cet6	none
 dl-concealment	concealment	四级	col-feelings-and-thought	col-feelings-and-thought-scene-4	col-unit-076	col-family-7fb137e027d85dc8	pending		none
@@ -2486,6 +2480,7 @@ dl-acquaint	acquaint	四级	col-feelings-and-thought	col-feelings-and-thought-sc
 dl-interpret	interpret	四级	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-078	col-family-e4bbc6c597820b02	pending	cet4 cet6	none
 dl-familiarise	familiarise	四级	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-078	col-family-3a419467866c1174	pending		none
 dl-familiarize	familiarize	四级	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-078	col-family-3a419467866c1174	pending		none
+dl-assimilate	assimilate	六级	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-078	col-family-633c0eb3ec6cf0f6	pending	cet6	none
 dl-eventful	eventful	四级	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-079	col-family-b8e1f80bd70ae078	pending		none
 dl-monument	monument	基础	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-079	col-family-6c58160fe1935610	pending	cet4 cet6 gk	none
 dl-souvenirs	souvenirs	基础	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-079	col-family-15dacf6574831a17	pending	gk	none
@@ -2572,6 +2567,7 @@ dl-deducible	deducible	六级	col-feelings-and-thought	col-feelings-and-thought-
 dl-deduction	deduction	六级	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-083	col-family-dd889c661913abe1	pending		none
 dl-paradoxical	paradoxical	四级	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-083	col-family-45066dd976d8bf0c	pending		none
 dl-logic	logic	四级	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-083	col-family-08e4e1c34e288c71	pending	cet4 cet6	none
+dl-intuition	intuition	六级	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-083	col-family-207dcab2fa481014	pending	cet6	none
 dl-misunderstanding	misunderstanding	四级	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-084	col-family-f9dc689e6d50ad6f	pending		none
 dl-confuse	confuse	基础	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-084	col-family-41364e7a52d1d83f	pending	cet4 cet6 gk	none
 dl-puzzled	puzzled	基础	col-feelings-and-thought	col-feelings-and-thought-scene-5	col-unit-084	col-family-d4fba09b856cc0aa	pending	gk	none
@@ -2713,7 +2709,6 @@ dl-appraisal	appraisal	六级	col-feelings-and-thought	col-feelings-and-thought-
 dl-appraise	appraise	六级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-090	col-family-d42fcf295e9ce53f	pending	cet6	none
 dl-weigh	weigh	基础	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-090	col-family-63b117d528b902ed	pending	cet4 cet6 gk zk	none
 dl-rating	rating	四级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-090	col-family-c549779d79e5c8e9	pending	cet6	none
-dl-casual	casual	基础	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-091	col-unit-091	pending	cet4 cet6 gk	none
 dl-overt	overt	六级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-091	col-unit-091	pending	cet6	none
 dl-direct	direct	基础	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-091	col-family-d15690f08a575024	pending	cet4 cet6 gk zk	none
 dl-mistaken	mistaken	基础	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-091	col-family-1b34ffb5e8ddb2c9	pending	gk	none
@@ -2728,7 +2723,6 @@ dl-corrective	corrective	四级	col-feelings-and-thought	col-feelings-and-though
 dl-obvious	obvious	基础	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-091	col-family-81dcf73d98053ac4	pending	cet4 cet6 gk	none
 dl-specific	specific	基础	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-091	col-family-54b759dba2ded093	pending	cet4 cet6 gk	none
 dl-correction	correction	基础	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-091	col-family-15a596e3c98c407e	pending	cet4 cet6 gk	none
-dl-historic	historic	四级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-092	history	pending	cet6	none
 dl-predominate	predominate	六级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-092	col-family-0a8cb5ae2f5e4301	pending	cet6	none
 dl-deserve	deserve	基础	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-092	col-unit-092	pending	cet4 cet6 gk	none
 dl-precious	precious	基础	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-092	col-unit-092	pending	cet4 cet6 gk	none
@@ -2772,6 +2766,7 @@ dl-noteworthy	noteworthy	六级	col-feelings-and-thought	col-feelings-and-though
 dl-predominance	predominance	六级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-092	col-family-0a8cb5ae2f5e4301	pending		none
 dl-predominant	predominant	六级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-092	col-family-0a8cb5ae2f5e4301	pending	cet6	none
 dl-milestone	milestone	六级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-092	col-unit-092	pending		none
+dl-trivial	trivial	六级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-092	col-unit-092	pending	cet6	none
 dl-pushy	pushy	四级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-093	col-family-d107ea3629c32671	pending		none
 dl-awful	awful	基础	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-093	col-unit-093	pending	cet4 cet6 gk	none
 dl-bad	bad	基础	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-093	col-family-2f05d4b689d270ca	pending	gk zk	none
@@ -2816,6 +2811,7 @@ dl-flaw	flaw	四级	col-feelings-and-thought	col-feelings-and-thought-scene-6	co
 dl-merit	merit	四级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-093	col-family-429bf78dbd9b9535	pending	cet4 cet6	none
 dl-remarkable	remarkable	四级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-093	col-family-1ffcd59e73280037	pending	cet4 cet6	none
 dl-conducive	conducive	六级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-093	col-unit-093	pending		none
+dl-impressive	impressive	四级	col-feelings-and-thought	col-feelings-and-thought-scene-6	col-unit-093	col-family-b87169a483e64f36	pending	cet4 cet6	none
 dl-deliberate	deliberate	四级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-094	col-family-2277d8c05881e3c9	pending	cet4 cet6	none
 dl-aim	aim	基础	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-094	col-unit-094	pending	cet4 cet6 gk	none
 dl-goal	goal	基础	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-094	col-unit-094	pending	cet4 cet6 gk	none
@@ -2843,7 +2839,6 @@ dl-conspire	conspire	六级	col-feelings-and-thought	col-feelings-and-thought-sc
 dl-tactic	tactic	六级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-095	col-unit-095	pending		none
 dl-preparatory	preparatory	四级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-095	prepare	pending		none
 dl-undertaking	undertaking	四级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-095	col-family-884e4523ed453ba5	pending	cet4 cet6	none
-dl-discharge	discharge	四级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-095	col-unit-095	pending	cet4 cet6	none
 dl-timetable	timetable	基础	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-095	col-unit-095	pending	cet4 cet6 gk	none
 dl-choosy	choosy	四级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-096	choose	pending		none
 dl-willingly	willingly	基础	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-096	col-family-bc16f5825a9dafc8	pending	gk	none
@@ -2929,6 +2924,7 @@ dl-outlaw	outlaw	六级	col-feelings-and-thought	col-feelings-and-thought-scene-
 dl-sanction	sanction	六级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-099	col-unit-099	pending	cet6	none
 dl-warrant	warrant	六级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-099	col-unit-099	pending	cet6	none
 dl-hereby	hereby	四级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-099	col-unit-099	pending		none
+dl-censorship	censorship	六级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-099	col-family-b7455c3d632694a7	pending		none
 dl-command	command	基础	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-100	col-family-5d347fd948b66308	pending	cet4 cet6 gk	none
 dl-invitation	invitation	基础	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-100	col-family-5014f9af3a684fdd	pending	cet4 cet6 gk	none
 dl-invite	invite	基础	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-100	col-family-5014f9af3a684fdd	pending	cet4 cet6 gk zk	none
@@ -2951,6 +2947,7 @@ dl-plead	plead	六级	col-feelings-and-thought	col-feelings-and-thought-scene-7	
 dl-request	request	基础	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-100	col-unit-100	pending	cet4 cet6 gk	none
 dl-instruction	instruction	基础	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-100	col-family-c1c58eabfe7be897	pending	cet4 cet6 gk zk	none
 dl-application	application	基础	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-100	col-family-97a5e41b45ddd2b2	pending	cet4 cet6 gk	none
+dl-appeal	appeal	基础	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-100	col-family-da7e2d4b40b63f98	pending	cet4 cet6 gk	none
 dl-reassurance	reassurance	六级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-101	col-family-81c0d8e4cdce1441	pending		none
 dl-acknowledgement	acknowledgement	四级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-101	col-family-085afa73a88616ef	pending		none
 dl-assurance	assurance	四级	col-feelings-and-thought	col-feelings-and-thought-scene-7	col-unit-101	col-family-63be8044d77188f2	pending	cet6	none
@@ -2983,6 +2980,7 @@ dl-trying	trying	四级	col-feelings-and-thought	col-feelings-and-thought-scene-
 dl-venture	venture	四级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-102	col-unit-102	pending	cet4 cet6	none
 dl-endeavor	endeavor	六级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-102	col-family-1cd38b20bf937895	pending	cet6	none
 dl-endeavour	endeavour	六级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-102	col-family-1cd38b20bf937895	pending	cet6	none
+dl-frantically	frantically	六级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-102	col-family-ad25f5a155010d50	pending		none
 dl-famous	famous	基础	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-103	col-family-b4ce4b23fe503302	pending	gk zk	none
 dl-excellent	excellent	基础	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-103	col-family-faba1e00af8e6c89	pending	cet4 cet6 gk zk	none
 dl-glory	glory	基础	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-103	col-family-409a14887e0958f1	pending	cet4 cet6 gk	none
@@ -3016,11 +3014,11 @@ dl-blunder	blunder	六级	col-feelings-and-thought	col-feelings-and-thought-scen
 dl-lose	lose	基础	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-104	col-family-a57cf9eaf908c5ce	pending	cet4 cet6 gk zk	none
 dl-forfeit	forfeit	六级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-104	col-unit-104	pending		none
 dl-discard	discard	四级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-104	col-unit-104	pending	cet4 cet6	none
+dl-miss	miss	基础	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-104	col-unit-104	pending	gk zk	none
 dl-formidable	formidable	六级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-105	col-unit-105	pending	cet6	none
 dl-hardship	hardship	基础	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-105	col-family-ed5465b9220df9ce	pending	cet4 cet6 gk	none
 dl-plight	plight	六级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-105	col-unit-105	pending		none
 dl-poverty	poverty	四级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-105	col-family-4e3795d05d9d3ed2	pending	cet4 cet6	none
-dl-persecution	persecution	六级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-105	col-family-eac7ff79919f0e18	pending		none
 dl-tough	tough	基础	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-105	col-unit-105	pending	cet4 cet6 gk	none
 dl-troublesome	troublesome	基础	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-105	col-family-7130df43355ec25b	pending	cet4 cet6 gk	none
 dl-thorny	thorny	六级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-105	col-family-049aeebec8ebfbf0	pending		none
@@ -3047,6 +3045,7 @@ dl-obstacle	obstacle	四级	col-feelings-and-thought	col-feelings-and-thought-sc
 dl-beset	beset	六级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-105	col-unit-105	pending		none
 dl-obstruct	obstruct	六级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-105	col-family-9a87914949c3569b	pending		none
 dl-tricky	tricky	四级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-105	col-family-f39d5149a46edeaf	pending		none
+dl-handicap	handicap	四级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-105	col-family-49b17b5d1003ee09	pending	cet6	none
 dl-talent	talent	基础	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-106	col-family-50cb3d000873ec97	pending	cet4 cet6 gk	none
 dl-experienced	experienced	四级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-106	col-family-53e5e7c5a8848937	pending		none
 dl-forceful	forceful	四级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-106	col-family-32500d7500ce0755	pending		none
@@ -3101,7 +3100,6 @@ dl-deprivation	deprivation	四级	col-feelings-and-thought	col-feelings-and-thou
 dl-beneficial	beneficial	基础	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-109	col-family-e97469619c0d7aa7	pending	cet4 gk	none
 dl-influential	influential	四级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-110	col-family-22fefa8cf4bda918	pending	cet4 cet6	none
 dl-impress	impress	基础	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-110	col-family-b87169a483e64f36	pending	cet4 cet6 gk	none
-dl-impressive	impressive	四级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-110	col-family-b87169a483e64f36	pending	cet4 cet6	none
 dl-overwhelm	overwhelm	四级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-110	col-family-0e4fe0f9cec42dc7	pending	cet6	none
 dl-reaction	reaction	四级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-110	col-family-275976081ce1abf6	pending	cet4 cet6	none
 dl-detrimental	detrimental	六级	col-feelings-and-thought	col-feelings-and-thought-scene-8	col-unit-110	col-family-928fa11af940f8f3	pending		none
@@ -3150,7 +3148,6 @@ dl-limp	limp	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-111
 dl-stagger	stagger	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-111	col-unit-111	pending	cet6	none
 dl-stroll	stroll	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-111	col-unit-111	pending	cet6	none
 dl-tread	tread	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-111	col-unit-111	pending	cet6	none
-dl-hike	hike	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-111	col-unit-111	pending	cet6	none
 dl-passerby	passerby	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-112	col-unit-112	pending		none
 dl-voyage	voyage	基础	col-motion-and-work	col-motion-and-work-scene-1	col-unit-112	col-unit-112	pending	cet4 cet6 gk	none
 dl-hurriedly	hurriedly	四级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-112	col-family-f6002cbceb8c0327	pending		none
@@ -3160,7 +3157,6 @@ dl-trek	trek	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-112
 dl-errand	errand	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-112	col-unit-112	pending	cet6	none
 dl-landing	landing	四级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-112	col-family-90eae63487cae2df	pending	cet4 cet6	none
 dl-entry	entry	基础	col-motion-and-work	col-motion-and-work-scene-1	col-unit-113	col-family-e08d706b3e4ce964	pending	cet4 cet6 gk	none
-dl-evacuate	evacuate	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-113	col-family-2342909968ca928c	pending	cet4 cet6	none
 dl-intervene	intervene	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-113	col-family-95661f9fc2c369e5	pending	cet6	none
 dl-dive	dive	基础	col-motion-and-work	col-motion-and-work-scene-1	col-unit-113	col-unit-113	pending	cet4 cet6 gk	none
 dl-admission	admission	基础	col-motion-and-work	col-motion-and-work-scene-1	col-unit-113	col-family-358970fc5c749bdd	pending	cet4 cet6 gk	none
@@ -3181,7 +3177,6 @@ dl-withdrawal	withdrawal	四级	col-motion-and-work	col-motion-and-work-scene-1	
 dl-return	return	基础	col-motion-and-work	col-motion-and-work-scene-1	col-unit-114	col-unit-114	pending	gk zk	none
 dl-linger	linger	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-114	col-unit-114	pending	cet6	none
 dl-retreat	retreat	四级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-114	col-unit-114	pending	cet4 cet6	none
-dl-detain	detain	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-114	col-family-d0b5009d200e5024	pending	cet6	none
 dl-rewind	rewind	基础	col-motion-and-work	col-motion-and-work-scene-1	col-unit-114	col-unit-114	pending	gk	none
 dl-tropic	tropic	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-114	col-family-f9d373cbd998b7ac	pending	cet6	none
 dl-deviate	deviate	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-115	col-family-73424c510585c102	pending	cet6	none
@@ -3197,7 +3192,6 @@ dl-astray	astray	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit
 dl-proximate	proximate	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-115	col-family-55ca7858c62989f7	pending		none
 dl-proximity	proximity	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-115	col-family-55ca7858c62989f7	pending	cet6	none
 dl-descent	descent	四级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-116	col-family-e424ec88ff499664	pending	cet6	none
-dl-elevator	elevator	四级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-116	col-family-25508c0d59c3ca44	pending	cet4 cet6	none
 dl-escalate	escalate	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-116	col-family-f965e5fbf98dd531	pending		none
 dl-upgrade	upgrade	四级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-116	col-unit-116	pending	cet6	none
 dl-duck	duck	基础	col-motion-and-work	col-motion-and-work-scene-1	col-unit-116	col-unit-116	pending	cet4 cet6 gk zk	none
@@ -3231,6 +3225,8 @@ dl-sneak	sneak	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-1
 dl-stalk	stalk	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-118	col-unit-118	pending	cet6	none
 dl-dodge	dodge	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-118	col-unit-118	pending		none
 dl-exile	exile	四级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-118	col-unit-118	pending	cet6	none
+dl-hiding	hiding	四级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-118	col-family-1f5bb9791a310e13	pending		none
+dl-evade	evade	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-118	col-family-c8e11d434104c3c2	pending		none
 dl-fly	fly	基础	col-motion-and-work	col-motion-and-work-scene-1	col-unit-119	col-family-f4debdb7ab7dd958	pending	gk zk	none
 dl-drift	drift	四级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-119	col-unit-119	pending	cet4 cet6	none
 dl-hover	hover	六级	col-motion-and-work	col-motion-and-work-scene-1	col-unit-119	col-unit-119	pending	cet6	none
@@ -3271,6 +3267,7 @@ dl-sitting	sitting	四级	col-motion-and-work	col-motion-and-work-scene-2	col-un
 dl-perch	perch	六级	col-motion-and-work	col-motion-and-work-scene-2	col-unit-121	col-unit-121	pending	cet6	none
 dl-wink	wink	六级	col-motion-and-work	col-motion-and-work-scene-2	col-unit-121	col-unit-121	pending	cet6	none
 dl-grace	grace	四级	col-motion-and-work	col-motion-and-work-scene-2	col-unit-121	col-family-e010fd1ce1acc173	pending	cet4 cet6	none
+dl-stand	stand	基础	col-motion-and-work	col-motion-and-work-scene-2	col-unit-121	col-unit-121	pending	gk zk	none
 dl-bend	bend	基础	col-motion-and-work	col-motion-and-work-scene-2	col-unit-122	col-family-36e110819a318ddd	pending	cet4 cet6 gk	none
 dl-spin	spin	基础	col-motion-and-work	col-motion-and-work-scene-2	col-unit-122	col-unit-122	pending	cet4 cet6 gk	none
 dl-turn	turn	基础	col-motion-and-work	col-motion-and-work-scene-2	col-unit-122	col-unit-122	pending	gk zk	none
@@ -3401,7 +3398,7 @@ dl-transmission	transmission	四级	col-motion-and-work	col-motion-and-work-scen
 dl-diffusion	diffusion	六级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-130	col-family-7a216d41189cdcaa	pending		none
 dl-propagate	propagate	六级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-130	col-family-ccbe7480cc75bbca	pending	cet6	none
 dl-propagation	propagation	六级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-130	col-family-ccbe7480cc75bbca	pending	cet6	none
-dl-collective	collective	四级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-131	col-unit-131	pending	cet4 cet6	none
+dl-transference	transference	四级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-130	col-family-27f576cafbb263ed	pending		none
 dl-heap	heap	基础	col-motion-and-work	col-motion-and-work-scene-3	col-unit-131	col-unit-131	pending	cet4 cet6 gk	none
 dl-pile	pile	基础	col-motion-and-work	col-motion-and-work-scene-3	col-unit-131	col-unit-131	pending	cet4 cet6 gk	none
 dl-accumulate	accumulate	基础	col-motion-and-work	col-motion-and-work-scene-3	col-unit-131	col-family-2d1d52c3d18efcfd	pending	cet4 cet6 gk	none
@@ -3413,6 +3410,7 @@ dl-amass	amass	六级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-1
 dl-cumulative	cumulative	六级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-131	col-unit-131	pending	cet6	none
 dl-stack	stack	四级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-131	col-unit-131	pending	cet4 cet6	none
 dl-accumulative	accumulative	四级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-131	col-family-2d1d52c3d18efcfd	pending		none
+dl-bunch	bunch	基础	col-motion-and-work	col-motion-and-work-scene-3	col-unit-131	col-unit-131	pending	cet4 cet6 gk	none
 dl-cast	cast	基础	col-motion-and-work	col-motion-and-work-scene-3	col-unit-132	col-unit-132	pending	cet4 cet6 gk	none
 dl-shoot	shoot	基础	col-motion-and-work	col-motion-and-work-scene-3	col-unit-132	col-family-bd9b8d8e9aa8e2aa	pending	cet4 cet6 gk	none
 dl-shot	shot	基础	col-motion-and-work	col-motion-and-work-scene-3	col-unit-132	col-unit-132	pending	cet4 cet6 gk	none
@@ -3475,6 +3473,7 @@ dl-knot	knot	四级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-136
 dl-inherent	inherent	六级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-136	col-unit-136	pending	cet6	none
 dl-intrinsically	intrinsically	六级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-136	col-family-1f8ff997de8bb917	pending		none
 dl-fixed	fixed	四级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-136	col-family-1c6e6c4c02e55178	pending		none
+dl-loose	loose	基础	col-motion-and-work	col-motion-and-work-scene-3	col-unit-136	col-family-b5e0eee6e28efca6	pending	cet4 cet6 gk	none
 dl-layout	layout	四级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-137	col-unit-137	pending	cet4 cet6	none
 dl-arrange	arrange	基础	col-motion-and-work	col-motion-and-work-scene-3	col-unit-137	col-family-3c1f2776b86f209e	pending	cet4 gk	none
 dl-arrangement	arrangement	基础	col-motion-and-work	col-motion-and-work-scene-3	col-unit-137	col-family-3c1f2776b86f209e	pending	cet4 gk	none
@@ -3488,6 +3487,7 @@ dl-array	array	六级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-1
 dl-cluster	cluster	六级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-137	col-unit-137	pending	cet6	none
 dl-batch	batch	四级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-137	col-unit-137	pending	cet6	none
 dl-placement	placement	四级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-137	col-family-81df63580cc9ff15	pending		none
+dl-reshuffle	reshuffle	六级	col-motion-and-work	col-motion-and-work-scene-3	col-unit-137	col-unit-137	pending		none
 dl-separatist	separatist	四级	col-motion-and-work	col-motion-and-work-scene-4	col-unit-138	col-family-80ed840f94f7d1bd	pending		none
 dl-chop	chop	四级	col-motion-and-work	col-motion-and-work-scene-4	col-unit-138	col-unit-138	pending	cet4 cet6	none
 dl-slice	slice	基础	col-motion-and-work	col-motion-and-work-scene-4	col-unit-138	col-unit-138	pending	cet4 cet6 gk	none
@@ -3642,9 +3642,7 @@ dl-neutralise	neutralise	四级	col-motion-and-work	col-motion-and-work-scene-4	
 dl-neutralize	neutralize	四级	col-motion-and-work	col-motion-and-work-scene-4	col-unit-144	col-family-7e2372f4115c43ba	pending		none
 dl-clearing	clearing	六级	col-motion-and-work	col-motion-and-work-scene-4	col-unit-144	col-family-913a4cb91be20332	pending	cet6	none
 dl-deduct	deduct	六级	col-motion-and-work	col-motion-and-work-scene-4	col-unit-144	col-family-dd889c661913abe1	pending	cet6	none
-dl-deductible	deductible	六级	col-motion-and-work	col-motion-and-work-scene-4	col-unit-144	col-family-dd889c661913abe1	pending		none
 dl-abolish	abolish	基础	col-motion-and-work	col-motion-and-work-scene-4	col-unit-144	col-family-6cae1452b5d0bcb6	pending	cet6 gk	none
-dl-disarmament	disarmament	六级	col-motion-and-work	col-motion-and-work-scene-4	col-unit-144	col-family-1d444b659ed9e464	pending		none
 dl-exemption	exemption	六级	col-motion-and-work	col-motion-and-work-scene-4	col-unit-144	col-family-42d8a7ea9cafaebd	pending		none
 dl-elimination	elimination	四级	col-motion-and-work	col-motion-and-work-scene-4	col-unit-144	col-family-0a60353a3fd8b779	pending	cet4 cet6	none
 dl-entitle	entitle	四级	col-motion-and-work	col-motion-and-work-scene-4	col-unit-145	col-unit-145	pending	cet4 cet6	none
@@ -3653,7 +3651,6 @@ dl-imitate	imitate	四级	col-motion-and-work	col-motion-and-work-scene-4	col-un
 dl-copy	copy	基础	col-motion-and-work	col-motion-and-work-scene-4	col-unit-145	col-unit-145	pending	gk zk	none
 dl-tag	tag	四级	col-motion-and-work	col-motion-and-work-scene-4	col-unit-145	col-unit-145	pending	cet4 cet6	none
 dl-caption	caption	基础	col-motion-and-work	col-motion-and-work-scene-4	col-unit-145	col-unit-145	pending	gk	none
-dl-title	title	基础	col-motion-and-work	col-motion-and-work-scene-4	col-unit-145	col-unit-145	pending	cet4 cet6 gk	none
 dl-notation	notation	四级	col-motion-and-work	col-motion-and-work-scene-4	col-unit-145	col-family-edb465624291e405	pending	cet6	none
 dl-mark	mark	基础	col-motion-and-work	col-motion-and-work-scene-4	col-unit-145	col-unit-145	pending	cet4 gk zk	none
 dl-underline	underline	基础	col-motion-and-work	col-motion-and-work-scene-4	col-unit-145	col-unit-145	pending	cet4 cet6 gk	none
@@ -3737,7 +3734,6 @@ dl-second-hand	second-hand	四级	col-motion-and-work	col-motion-and-work-scene-
 dl-waggon	waggon	四级	col-motion-and-work	col-motion-and-work-scene-5	col-unit-149	col-family-baf6a0b70ab07cf1	pending	cet4 cet6	none
 dl-wagon	wagon	四级	col-motion-and-work	col-motion-and-work-scene-5	col-unit-149	col-family-baf6a0b70ab07cf1	pending	cet4	none
 dl-caravan	caravan	六级	col-motion-and-work	col-motion-and-work-scene-5	col-unit-149	col-unit-149	pending		none
-dl-prototype	prototype	六级	col-motion-and-work	col-motion-and-work-scene-5	col-unit-149	col-unit-149	pending	cet6	none
 dl-hybrid	hybrid	六级	col-motion-and-work	col-motion-and-work-scene-5	col-unit-149	col-unit-149	pending		none
 dl-locomotive	locomotive	六级	col-motion-and-work	col-motion-and-work-scene-5	col-unit-149	col-unit-149	pending	cet4 cet6	none
 dl-pilot	pilot	基础	col-motion-and-work	col-motion-and-work-scene-5	col-unit-150	col-unit-150	pending	cet4 cet6 gk zk	none
@@ -3770,7 +3766,6 @@ dl-aviation	aviation	四级	col-motion-and-work	col-motion-and-work-scene-5	col-
 dl-fleet	fleet	四级	col-motion-and-work	col-motion-and-work-scene-5	col-unit-150	col-unit-150	pending	cet4 cet6	none
 dl-liner	liner	六级	col-motion-and-work	col-motion-and-work-scene-5	col-unit-150	col-unit-150	pending	cet4 cet6	none
 dl-boating	boating	基础	col-motion-and-work	col-motion-and-work-scene-5	col-unit-150	col-family-25cdb46d8d2115a2	pending	gk	none
-dl-arrow	arrow	基础	col-motion-and-work	col-motion-and-work-scene-5	col-unit-150	col-unit-150	pending	cet4 gk	none
 dl-helicopter	helicopter	基础	col-motion-and-work	col-motion-and-work-scene-5	col-unit-150	col-unit-150	pending	cet4 cet6 gk	none
 dl-jet	jet	基础	col-motion-and-work	col-motion-and-work-scene-5	col-unit-150	col-unit-150	pending	cet4 cet6 gk	none
 dl-rocket	rocket	基础	col-motion-and-work	col-motion-and-work-scene-5	col-unit-150	col-unit-150	pending	cet4 cet6 gk	none
@@ -3843,6 +3838,8 @@ dl-contractor	contractor	四级	col-motion-and-work	col-motion-and-work-scene-6	
 dl-architecture	architecture	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-153	col-family-f2e40fc1edb72ee9	pending	cet4 cet6 gk	none
 dl-lofty	lofty	六级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-153	col-unit-153	pending	cet6	none
 dl-design	design	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-153	col-family-a77de8a6daa11295	pending	cet4 cet6 gk	none
+dl-platform	platform	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-153	col-unit-153	pending	cet4 cet6 gk	none
+dl-prop	prop	六级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-153	col-unit-153	pending		none
 dl-pole	pole	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-154	col-unit-154	pending	cet4 cet6 gk	none
 dl-stair	stair	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-154	col-family-c8b40f3f8920b8aa	pending	cet4 cet6 gk	none
 dl-stairs	stairs	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-154	col-family-c8b40f3f8920b8aa	pending	zk	none
@@ -3855,6 +3852,7 @@ dl-lock	lock	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-154
 dl-ladder	ladder	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-154	col-unit-154	pending	cet4 cet6 gk	none
 dl-entrance	entrance	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-154	col-family-e08d706b3e4ce964	pending	cet4 cet6 gk	none
 dl-cavity	cavity	六级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-154	col-unit-154	pending	cet6	none
+dl-bar	bar	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-154	col-unit-154	pending	cet4 gk	none
 dl-traffic	traffic	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-family-075f4ab854e2a33c	pending	cet4 cet6 gk zk	none
 dl-road	road	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-unit-155	pending	gk zk	none
 dl-aisle	aisle	四级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-unit-155	pending		none
@@ -3863,7 +3861,6 @@ dl-pave	pave	四级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155
 dl-pavement	pavement	四级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-family-44e7d4d9cee9156a	pending	cet4 cet6	none
 dl-lap	lap	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-unit-155	pending	cet4 cet6 gk	none
 dl-avenue	avenue	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-unit-155	pending	cet4 gk	none
-dl-choke	choke	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-unit-155	pending	cet4 cet6 gk	none
 dl-bridge	bridge	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-unit-155	pending	gk zk	none
 dl-freeway	freeway	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-unit-155	pending	gk	none
 dl-sideway	sideway	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-unit-155	pending	gk	none
@@ -3883,7 +3880,6 @@ dl-street	street	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit
 dl-wayside	wayside	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-unit-155	pending	gk	none
 dl-trail	trail	四级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-unit-155	pending	cet4 cet6	none
 dl-junction	junction	六级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-155	col-unit-155	pending	cet6	none
-dl-nursery	nursery	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-156	col-unit-156	pending	cet4 cet6 gk	none
 dl-stadium	stadium	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-156	col-unit-156	pending	cet4 cet6 gk	none
 dl-cinema	cinema	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-156	col-unit-156	pending	gk zk	none
 dl-lobby	lobby	四级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-156	col-family-4b5dc076e7b9c122	pending	cet6	none
@@ -3893,7 +3889,6 @@ dl-salon	salon	六级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-1
 dl-openly	openly	四级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-156	col-family-2348f99874421257	pending		none
 dl-studio	studio	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-156	col-unit-156	pending	cet6 gk	none
 dl-palace	palace	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-156	col-unit-156	pending	gk zk	none
-dl-airport	airport	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-156	col-unit-156	pending	gk zk	none
 dl-warehouse	warehouse	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-156	col-unit-156	pending	cet6 gk	none
 dl-museum	museum	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-156	col-unit-156	pending	cet4 cet6 gk zk	none
 dl-casino	casino	六级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-156	col-unit-156	pending		none
@@ -3912,7 +3907,6 @@ dl-urbanize	urbanize	四级	col-motion-and-work	col-motion-and-work-scene-6	col-
 dl-sprawl	sprawl	六级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-157	col-unit-157	pending		none
 dl-municipal	municipal	四级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-157	col-family-908e2636911e8764	pending	cet6	none
 dl-parish	parish	六级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-157	col-unit-157	pending		none
-dl-profile	profile	六级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-157	col-unit-157	pending	cet6	none
 dl-cosmopolitan	cosmopolitan	六级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-157	col-unit-157	pending		none
 dl-park	park	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-157	col-family-4d3971de62245c94	pending	gk zk	none
 dl-city	city	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-157	col-unit-157	pending	gk zk	none
@@ -3924,13 +3918,14 @@ dl-skyline	skyline	四级	col-motion-and-work	col-motion-and-work-scene-6	col-un
 dl-suburb	suburb	四级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-157	col-family-c47a58e12937ba7d	pending	cet4 cet6	none
 dl-suburban	suburban	四级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-157	col-family-c47a58e12937ba7d	pending		none
 dl-township	township	四级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-157	col-family-50ac81f970325a3e	pending		none
+dl-hometown	hometown	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-157	col-family-4ea140588150773c	pending	gk zk	none
 dl-chimney	chimney	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-158	col-unit-158	pending	cet4 cet6 gk	none
 dl-socket	socket	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-158	col-unit-158	pending	gk	none
 dl-tube	tube	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-158	col-unit-158	pending	cet4 cet6 gk	none
 dl-drainage	drainage	四级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-158	col-family-510345478efc1edf	pending	cet6	none
 dl-pipe	pipe	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-158	col-unit-158	pending	cet4 cet6 gk	none
 dl-plug	plug	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-158	col-unit-158	pending	cet4 cet6 gk	none
-dl-electricity	electricity	基础	col-motion-and-work	col-motion-and-work-scene-6	col-unit-158	col-family-ae80c184961f8640	pending	cet4 cet6 gk	none
+dl-elevator	elevator	四级	col-motion-and-work	col-motion-and-work-scene-6	col-unit-158	col-family-25508c0d59c3ca44	pending	cet4 cet6	none
 dl-chew	chew	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-159	col-unit-159	pending	cet4 cet6 gk	none
 dl-cheek	cheek	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-159	col-unit-159	pending	cet4 cet6 gk	none
 dl-forehead	forehead	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-159	col-unit-159	pending	cet4 cet6 gk	none
@@ -3940,7 +3935,6 @@ dl-temple	temple	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-un
 dl-chin	chin	四级	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-159	col-unit-159	pending	cet4 cet6	none
 dl-gum	gum	四级	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-159	col-unit-159	pending	cet4 cet6	none
 dl-skull	skull	六级	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-159	col-unit-159	pending		none
-dl-hip	hip	四级	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-160	col-unit-160	pending	cet6	none
 dl-ankle	ankle	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-160	col-unit-160	pending	cet4 cet6 gk	none
 dl-belly	belly	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-160	col-unit-160	pending	gk	none
 dl-breast	breast	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-160	col-unit-160	pending	cet4 cet6 gk	none
@@ -4006,6 +4000,7 @@ dl-throat	throat	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-un
 dl-gasp	gasp	六级	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-163	col-unit-163	pending	cet4 cet6	none
 dl-urinate	urinate	六级	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-163	col-family-8353bea1729f1e9c	pending		none
 dl-sneeze	sneeze	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-163	col-unit-163	pending	cet6 gk	none
+dl-choke	choke	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-163	col-unit-163	pending	cet4 cet6 gk	none
 dl-viewer	viewer	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-164	col-family-2bcb43cbc8f6b7ef	pending	gk	none
 dl-blind	blind	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-164	col-unit-164	pending	cet4 cet6 gk zk	none
 dl-glance	glance	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-164	col-unit-164	pending	cet4 cet6 gk	none
@@ -4022,7 +4017,6 @@ dl-peep	peep	六级	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-1
 dl-perceptive	perceptive	四级	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-164	perceive	pending		none
 dl-insightful	insightful	四级	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-164	col-family-e43ba08557cbb4f1	pending		none
 dl-vision	vision	四级	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-164	col-family-5944ae849448011c	pending	cet4 cet6	none
-dl-intuition	intuition	六级	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-164	col-family-207dcab2fa481014	pending	cet6	none
 dl-intuitive	intuitive	六级	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-164	col-family-207dcab2fa481014	pending		none
 dl-apparent	apparent	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-164	col-family-0794afd1bc3cdba6	pending	cet4 cet6 gk	none
 dl-monitor	monitor	基础	col-world-and-bodies	col-world-and-bodies-scene-1	col-unit-164	col-unit-164	pending	cet4 cet6 gk zk	none
@@ -4099,7 +4093,6 @@ dl-allergy	allergy	六级	col-world-and-bodies	col-world-and-bodies-scene-2	col-
 dl-hysterical	hysterical	六级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-167	col-family-210f5343a055e354	pending	cet6	none
 dl-serious	serious	基础	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-167	col-unit-167	pending	cet4 cet6 gk zk	none
 dl-feverish	feverish	四级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-167	col-family-1e44a1c45388c81c	pending		none
-dl-handicap	handicap	四级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-167	col-family-49b17b5d1003ee09	pending	cet6	none
 dl-infectious	infectious	四级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-167	col-family-b396bd3ffb8908df	pending	cet6	none
 dl-paralyse	paralyse	六级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-167	col-family-9d8c967453a363df	pending	cet6	none
 dl-paralyze	paralyze	六级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-167	col-family-9d8c967453a363df	pending	cet6	none
@@ -4200,6 +4193,9 @@ dl-therapy	therapy	四级	col-world-and-bodies	col-world-and-bodies-scene-2	col-
 dl-acupuncture	acupuncture	六级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-169	col-unit-169	pending		none
 dl-psychiatric	psychiatric	六级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-169	col-family-a3f0529b322c9d25	pending		none
 dl-malpractice	malpractice	六级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-169	col-unit-169	pending	cet6	none
+dl-abortion	abortion	基础	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-169	col-family-3a53db8a2c8a17ee	pending	gk	none
+dl-transplantation	transplantation	四级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-169	col-family-6167cdc1bef986f0	pending		none
+dl-discharge	discharge	四级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-169	col-unit-169	pending	cet4 cet6	none
 dl-bandage	bandage	基础	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-170	col-unit-170	pending	cet6 gk	none
 dl-stimulant	stimulant	四级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-170	col-family-ab5e345f2c28facc	pending		none
 dl-capsule	capsule	基础	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-170	col-unit-170	pending	cet6 gk	none
@@ -4253,7 +4249,6 @@ dl-sleep	sleep	基础	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit
 dl-rest	rest	基础	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-173	col-unit-173	pending	gk zk	none
 dl-addict	addict	四级	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-174	col-family-d4d6f7752759a758	pending	cet6	none
 dl-habit	habit	基础	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-174	col-family-09aee23b1fd4f638	pending	cet4 cet6 gk zk	none
-dl-firework	firework	基础	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-174	col-family-dc9f28b12dd1818e	pending	cet6 gk	none
 dl-smoker	smoker	基础	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-174	col-family-04d588cb41b8022d	pending	gk	none
 dl-cigar	cigar	基础	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-174	col-unit-174	pending	cet6 gk	none
 dl-smoke	smoke	基础	col-world-and-bodies	col-world-and-bodies-scene-2	col-unit-174	col-family-04d588cb41b8022d	pending	gk zk	none
@@ -4408,10 +4403,10 @@ dl-genetically	genetically	四级	col-world-and-bodies	col-world-and-bodies-scen
 dl-reproductive	reproductive	四级	col-world-and-bodies	col-world-and-bodies-scene-3	col-unit-181	col-family-469fb1948602cdc9	pending		none
 dl-biochemical	biochemical	四级	col-world-and-bodies	col-world-and-bodies-scene-3	col-unit-181	col-family-c290d05ba69dccb5	pending		none
 dl-biotechnology	biotechnology	四级	col-world-and-bodies	col-world-and-bodies-scene-3	col-unit-181	col-unit-181	pending		none
-dl-develop	develop	基础	col-world-and-bodies	col-world-and-bodies-scene-3	col-unit-181	col-family-947726dd63187532	pending	gk zk	none
 dl-evolution	evolution	基础	col-world-and-bodies	col-world-and-bodies-scene-3	col-unit-181	col-family-b200897121bfd401	pending	cet4 cet6 gk	none
 dl-evolutionary	evolutionary	四级	col-world-and-bodies	col-world-and-bodies-scene-3	col-unit-181	col-family-b200897121bfd401	pending	cet6	none
 dl-reproduction	reproduction	四级	col-world-and-bodies	col-world-and-bodies-scene-3	col-unit-181	col-family-469fb1948602cdc9	pending	cet6	none
+dl-colony	colony	四级	col-world-and-bodies	col-world-and-bodies-scene-3	col-unit-181	col-family-f7786e1f40e8a578	pending	cet4 cet6	none
 dl-pine	pine	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-182	col-unit-182	pending	cet4 cet6 gk	none
 dl-stump	stump	六级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-182	col-unit-182	pending		none
 dl-root	root	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-182	col-unit-182	pending	cet4 cet6 gk	none
@@ -4433,7 +4428,6 @@ dl-plant	plant	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit
 dl-bloom	bloom	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-183	col-unit-183	pending	cet4 cet6	none
 dl-blossom	blossom	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-183	col-unit-183	pending	cet4 cet6	none
 dl-wither	wither	六级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-183	col-unit-183	pending	cet6	none
-dl-crown	crown	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-183	col-unit-183	pending	cet4 cet6	none
 dl-bamboo	bamboo	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-183	col-unit-183	pending	cet6 gk zk	none
 dl-botanical	botanical	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-183	col-family-78947234190c98c6	pending	gk	none
 dl-bush	bush	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-183	col-family-749a1a16c343bf7b	pending	cet4 gk	none
@@ -4470,11 +4464,9 @@ dl-seedling	seedling	四级	col-world-and-bodies	col-world-and-bodies-scene-4	co
 dl-farm	farm	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-184	col-family-c8cf701f30ad11d3	pending	gk zk	none
 dl-plantation	plantation	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-184	col-family-96044d9734b60441	pending	cet4 cet6	none
 dl-ranch	ranch	六级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-184	col-unit-184	pending	cet6	none
-dl-transference	transference	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-184	col-family-27f576cafbb263ed	pending		none
 dl-irrigate	irrigate	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-184	col-family-51b06040a012d98c	pending	gk	none
 dl-irrigation	irrigation	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-184	col-family-51b06040a012d98c	pending	cet6 gk	none
 dl-cultivation	cultivation	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-184	col-family-2f1fd9f37ede108f	pending		none
-dl-transplantation	transplantation	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-184	col-family-6167cdc1bef986f0	pending		none
 dl-crop	crop	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-185	col-unit-185	pending	cet4 cet6 gk	none
 dl-harvest	harvest	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-185	col-unit-185	pending	cet4 cet6 gk	none
 dl-fertiliser	fertiliser	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-185	col-family-bcc370ad4e87a561	pending		none
@@ -4488,8 +4480,6 @@ dl-land	land	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-1
 dl-soil	soil	基础	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-185	col-unit-185	pending	cet4 cet6 gk	none
 dl-fertile	fertile	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-185	col-family-bcc370ad4e87a561	pending	cet4 cet6	none
 dl-fertility	fertility	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-185	col-family-bcc370ad4e87a561	pending		none
-dl-marsh	marsh	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-185	col-unit-185	pending	cet6	none
-dl-assimilate	assimilate	六级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-185	col-family-633c0eb3ec6cf0f6	pending	cet6	none
 dl-saturation	saturation	六级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-185	col-family-6f7f69be3fc66248	pending	cet6	none
 dl-environmentalist	environmentalist	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-186	environment	pending		none
 dl-recyclable	recyclable	四级	col-world-and-bodies	col-world-and-bodies-scene-4	col-unit-186	col-family-ef5988103d7b93b7	pending		none
@@ -4552,9 +4542,7 @@ dl-coral	coral	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit
 dl-marine	marine	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-unit-189	pending	cet4 cet6	none
 dl-pirate	pirate	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-family-03bdd14ef87c5b28	pending	cet6	none
 dl-anchorage	anchorage	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-unit-189	pending		none
-dl-sponge	sponge	六级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-family-46248ac689828800	pending	cet4 cet6	none
 dl-seashell	seashell	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-unit-189	pending	gk	none
-dl-depth	depth	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-family-74611c1d6455b534	pending	cet4 cet6 gk	none
 dl-gulf	gulf	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-unit-189	pending	cet4 cet6	none
 dl-seaweed	seaweed	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-unit-189	pending	gk	none
 dl-atlantic	atlantic	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-unit-189	pending	cet4 gk zk	none
@@ -4575,7 +4563,6 @@ dl-isle	isle	六级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-1
 dl-tidal	tidal	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-family-8a28929ac7f9a17e	pending		none
 dl-tide	tide	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-family-8a28929ac7f9a17e	pending	cet4 cet6	none
 dl-piracy	piracy	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-family-03bdd14ef87c5b28	pending		none
-dl-customs	customs	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-unit-189	pending	gk	none
 dl-offshore	offshore	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-unit-189	pending	gk	none
 dl-port	port	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-unit-189	pending	cet4 cet6 gk	none
 dl-seaside	seaside	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-189	col-unit-189	pending	cet6 gk	none
@@ -4591,6 +4578,7 @@ dl-lake	lake	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-1
 dl-pond	pond	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-190	col-unit-190	pending	cet4 cet6 gk zk	none
 dl-stream	stream	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-190	col-unit-190	pending	cet4 cet6 gk zk	none
 dl-flow	flow	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-190	col-unit-190	pending	cet4 gk	none
+dl-marsh	marsh	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-190	col-unit-190	pending	cet6	none
 dl-fossil	fossil	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-191	col-unit-191	pending	cet6	none
 dl-ore	ore	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-191	col-unit-191	pending	cet4 cet6	none
 dl-clay	clay	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-191	col-unit-191	pending	cet4 cet6 gk	none
@@ -4610,6 +4598,7 @@ dl-diamond	diamond	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-
 dl-crystal	crystal	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-191	col-unit-191	pending	cet4 cet6	none
 dl-jewel	jewel	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-191	col-family-ddc6af1a32422cb2	pending	cet4 cet6 gk	none
 dl-pearl	pearl	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-191	col-unit-191	pending	cet4 cet6	none
+dl-stone	stone	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-191	col-family-dc3d50da8dac041f	pending	cet4 cet6 gk zk	none
 dl-europe	europe	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-192	col-family-b11f203e8e6ce90d	pending	zk	none
 dl-africa	africa	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-192	col-family-3f5053b3ae70794b	pending	cet4 gk	none
 dl-antarctic	antarctic	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-192	col-unit-192	pending	cet6 gk	none
@@ -4660,7 +4649,6 @@ dl-japan	japan	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit
 dl-kingdom	kingdom	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-193	col-family-e81dfe69841ad2f7	pending	cet4 cet6 gk	none
 dl-switzerland	switzerland	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-193	col-unit-193	pending	gk	none
 dl-tibet	tibet	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-193	col-unit-193	pending	gk	none
-dl-congressional	congressional	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-193	col-family-3db20e1df89a35ea	pending		none
 dl-motherland	motherland	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-193	col-unit-193	pending	gk	none
 dl-nationwide	nationwide	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-193	col-family-7400ec1250e1475b	pending	gk	none
 dl-london	london	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-193	col-unit-193	pending	gk zk	none
@@ -4684,7 +4672,6 @@ dl-russian	russian	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-
 dl-swiss	swiss	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-194	col-unit-194	pending	cet4 cet6 gk	none
 dl-ancestor	ancestor	基础	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-194	col-family-d490151378f5fc99	pending	cet4 cet6 gk	none
 dl-ancestry	ancestry	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-194	col-family-d490151378f5fc99	pending		none
-dl-clan	clan	六级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-194	col-unit-194	pending		none
 dl-tribal	tribal	六级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-194	col-family-d22f4e0f2779f104	pending		none
 dl-tribe	tribe	六级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-194	col-family-d22f4e0f2779f104	pending	cet4 cet6	none
 dl-colonial	colonial	四级	col-world-and-bodies	col-world-and-bodies-scene-5	col-unit-194	col-family-f7786e1f40e8a578	pending	cet6	none
@@ -4710,7 +4697,6 @@ dl-astronomer	astronomer	基础	col-world-and-bodies	col-world-and-bodies-scene-
 dl-star	star	基础	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-195	col-family-525eca1d5089dbdc	pending	gk zk	none
 dl-lunar	lunar	四级	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-195	col-unit-195	pending	cet4 cet6	none
 dl-planetary	planetary	四级	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-195	col-family-cb5815fe5c3c9d7b	pending		none
-dl-heaven	heaven	基础	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-195	col-unit-195	pending	cet4 cet6 gk zk	none
 dl-orbit	orbit	基础	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-195	col-family-4fa1a13ac468ac49	pending	cet4 cet6 gk	none
 dl-orbital	orbital	四级	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-195	col-family-4fa1a13ac468ac49	pending		none
 dl-observatory	observatory	六级	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-195	col-unit-195	pending		none
@@ -4768,11 +4754,9 @@ dl-misty	misty	四级	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit
 dl-smoggy	smoggy	四级	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-197	col-family-6247a5ccc27edc51	pending		none
 dl-stormy	stormy	四级	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-197	col-family-9a105749cfcbac2e	pending	cet4 cet6	none
 dl-rainbow	rainbow	基础	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-197	col-unit-197	pending	cet4 cet6 gk	none
-dl-kite	kite	基础	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-197	col-unit-197	pending	cet4 cet6 gk zk	none
 dl-wavy	wavy	四级	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-197	col-family-4b125ec99a744705	pending		none
 dl-doom	doom	四级	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-198	col-unit-198	pending	cet6	none
 dl-catastrophe	catastrophe	基础	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-198	col-family-ebb061cadf57628e	pending	cet6 gk	none
-dl-spontaneity	spontaneity	四级	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-198	col-family-0fd19d4493362e55	pending		none
 dl-pop	pop	基础	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-198	col-unit-198	pending	cet4 cet6 zk	none
 dl-catastrophic	catastrophic	六级	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-198	col-family-ebb061cadf57628e	pending		none
 dl-disastrous	disastrous	四级	col-world-and-bodies	col-world-and-bodies-scene-6	col-unit-198	col-family-6af308d5ad701d4b	pending	cet6	none
@@ -4903,7 +4887,7 @@ dl-mechanic	mechanic	四级	col-work-and-society	col-work-and-society-scene-1	co
 dl-specialisation	specialisation	四级	col-work-and-society	col-work-and-society-scene-1	col-unit-204	col-family-7d4c5c8894e016e7	pending		none
 dl-specialization	specialization	四级	col-work-and-society	col-work-and-society-scene-1	col-unit-204	col-family-7d4c5c8894e016e7	pending		none
 dl-hacker	hacker	四级	col-work-and-society	col-work-and-society-scene-1	col-unit-204	col-family-051375546db9782e	pending		none
-dl-tech	tech	四级	col-work-and-society	col-work-and-society-scene-1	col-unit-204	col-family-e91fadf24f78c081	pending		none
+dl-consultant	consultant	基础	col-work-and-society	col-work-and-society-scene-1	col-unit-204	col-family-89fc0f6aa4921aac	pending	cet6 gk	none
 dl-captain	captain	基础	col-work-and-society	col-work-and-society-scene-1	col-unit-205	col-unit-205	pending	cet4 cet6 gk zk	none
 dl-clerk	clerk	基础	col-work-and-society	col-work-and-society-scene-1	col-unit-205	col-family-c40dc72b0228e585	pending	cet4 gk	none
 dl-fisherman	fisherman	基础	col-work-and-society	col-work-and-society-scene-1	col-unit-205	col-family-b474a99a2705e23c	pending	cet4 cet6 gk zk	none
@@ -4974,7 +4958,6 @@ dl-leadership	leadership	四级	col-work-and-society	col-work-and-society-scene-
 dl-supervisor	supervisor	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-afd63cca4f004105	pending		none
 dl-superintendent	superintendent	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-unit-208	pending		none
 dl-dominance	dominance	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-e892aeb42e69a534	pending		none
-dl-sovereign	sovereign	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-21aef37bf4ee4959	pending	cet6	none
 dl-supremacy	supremacy	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-f8f474a55befde8b	pending		none
 dl-mentor	mentor	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-unit-208	pending		none
 dl-appoint	appoint	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-22a44dc676278497	pending	cet4 cet6 gk	none
@@ -4982,8 +4965,6 @@ dl-leading	leading	基础	col-work-and-society	col-work-and-society-scene-2	col-
 dl-ascendance	ascendance	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-2ea802eeb4485cf3	pending		none
 dl-lead	lead	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-e3456bc1f4d270f4	pending	cet4 gk zk	none
 dl-dominate	dominate	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-e892aeb42e69a534	pending	cet4 cet6	none
-dl-regardless	regardless	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-fe099a0620ce9759	pending	cet4 cet6 gk	none
-dl-irrespective	irrespective	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-unit-208	pending	cet6	none
 dl-control	control	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-unit-208	pending	cet4 gk zk	none
 dl-manage	manage	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-181229424893bb65	pending	cet4 cet6 gk zk	none
 dl-oversee	oversee	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-unit-208	pending		none
@@ -5002,6 +4983,7 @@ dl-executive	executive	四级	col-work-and-society	col-work-and-society-scene-2	
 dl-management	management	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-181229424893bb65	pending	cet4 cet6	none
 dl-managerial	managerial	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-181229424893bb65	pending	cet6	none
 dl-trustee	trustee	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	trust	pending		none
+dl-subordination	subordination	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-208	col-family-2ee449b9b821e8fa	pending		none
 dl-crew	crew	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-209	col-unit-209	pending	cet4 cet6 gk	none
 dl-team	team	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-209	col-unit-209	pending	cet4 cet6 gk zk	none
 dl-elite	elite	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-209	col-unit-209	pending	cet6	none
@@ -5054,6 +5036,7 @@ dl-combination	combination	四级	col-work-and-society	col-work-and-society-scen
 dl-convergence	convergence	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-209	col-family-54caafa49296ec47	pending		none
 dl-fusion	fusion	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-209	col-unit-209	pending		none
 dl-joint	joint	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-209	col-unit-209	pending	cet4 cet6	none
+dl-collective	collective	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-209	col-unit-209	pending	cet4 cet6	none
 dl-organiser	organiser	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-210	col-family-b6ad82a52d2b0376	pending	gk	none
 dl-entity	entity	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-210	col-unit-210	pending	cet6	none
 dl-act	act	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-210	col-family-f83f07be16e27018	pending	cet4 gk zk	none
@@ -5107,7 +5090,6 @@ dl-symposium	symposium	六级	col-work-and-society	col-work-and-society-scene-2	
 dl-proceedings	proceedings	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-211	col-family-119792136aa24c12	pending		none
 dl-session	session	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-211	col-unit-211	pending	cet4 cet6 gk	none
 dl-ration	ration	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-212	col-unit-212	pending		none
-dl-match	match	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-212	col-unit-212	pending	gk zk	none
 dl-provide	provide	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-212	col-family-405abc33f5f3b06b	pending	cet4 cet6 gk zk	none
 dl-allotment	allotment	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-212	col-family-e2d52852ae492938	pending		none
 dl-adequately	adequately	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-212	col-family-018fd478959f02a3	pending		none
@@ -5124,7 +5106,6 @@ dl-competitive	competitive	四级	col-work-and-society	col-work-and-society-scen
 dl-opponent	opponent	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-213	col-family-26a0ee5c659ab6a8	pending	cet4 cet6	none
 dl-rivalry	rivalry	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-213	col-family-1db147fa22abae8a	pending		none
 dl-jockey	jockey	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-213	col-unit-213	pending		none
-dl-emulation	emulation	六级	col-work-and-society	col-work-and-society-scene-2	col-unit-213	col-family-a9dcfd67af33d280	pending		none
 dl-compete	compete	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-213	col-family-7e328207c5fd1102	pending	cet4 cet6 gk	none
 dl-contestant	contestant	四级	col-work-and-society	col-work-and-society-scene-2	col-unit-213	col-family-5c59d0c160a320ec	pending		none
 dl-competition	competition	基础	col-work-and-society	col-work-and-society-scene-2	col-unit-213	col-family-7e328207c5fd1102	pending	cet4 cet6 gk zk	none
@@ -5175,7 +5156,6 @@ dl-counter	counter	基础	col-work-and-society	col-work-and-society-scene-3	col-
 dl-ware	ware	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-216	col-unit-216	pending	cet6	none
 dl-commodity	commodity	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-216	col-unit-216	pending	cet6	none
 dl-item	item	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-216	col-unit-216	pending	cet4	none
-dl-consultant	consultant	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-216	col-family-89fc0f6aa4921aac	pending	cet6 gk	none
 dl-grocery	grocery	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-216	col-family-adfa2e566afb919d	pending	cet4 cet6	none
 dl-goods	goods	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-216	col-unit-216	pending	cet4 cet6 gk	none
 dl-supermarket	supermarket	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-216	col-unit-216	pending	gk zk	none
@@ -5192,6 +5172,7 @@ dl-voucher	voucher	六级	col-work-and-society	col-work-and-society-scene-3	col-
 dl-affordability	affordability	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-217	col-family-f901528b18bc7e90	pending		none
 dl-affordable	affordable	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-217	col-family-f901528b18bc7e90	pending		none
 dl-clearance	clearance	六级	col-work-and-society	col-work-and-society-scene-3	col-unit-217	col-family-913a4cb91be20332	pending		none
+dl-hike	hike	六级	col-work-and-society	col-work-and-society-scene-3	col-unit-217	col-unit-217	pending	cet6	none
 dl-product	product	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-218	col-family-1198780b3af7203c	pending	cet4 cet6 gk	none
 dl-advertise	advertise	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-218	col-family-9b08415867cfc8eb	pending	cet4 cet6 gk	none
 dl-brand	brand	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-218	col-unit-218	pending	cet4 cet6 gk	none
@@ -5215,6 +5196,7 @@ dl-import	import	基础	col-work-and-society	col-work-and-society-scene-3	col-un
 dl-commerce	commerce	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-219	col-family-cfb240efa8670bfe	pending	cet4 cet6	none
 dl-exportation	exportation	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-219	col-family-d46aee08cc49f6d1	pending		none
 dl-importation	importation	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-219	col-family-d942f64886578d87	pending		none
+dl-customs	customs	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-219	col-unit-219	pending	gk	none
 dl-agreement	agreement	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-220	col-family-94d5c9d960257160	pending	gk zk	none
 dl-tenure	tenure	六级	col-work-and-society	col-work-and-society-scene-3	col-unit-220	col-unit-220	pending		none
 dl-annexation	annexation	六级	col-work-and-society	col-work-and-society-scene-3	col-unit-220	col-unit-220	pending		none
@@ -5228,7 +5210,6 @@ dl-signature	signature	基础	col-work-and-society	col-work-and-society-scene-3	
 dl-production	production	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-221	col-family-1198780b3af7203c	pending	cet4 cet6 gk	none
 dl-yield	yield	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-221	col-unit-221	pending	cet4 cet6	none
 dl-produce	produce	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-221	col-family-1198780b3af7203c	pending	cet4 cet6 gk zk	none
-dl-abortion	abortion	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-221	col-family-3a53db8a2c8a17ee	pending	gk	none
 dl-factory	factory	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-221	col-unit-221	pending	gk zk	none
 dl-industry	industry	基础	col-work-and-society	col-work-and-society-scene-3	col-unit-221	col-family-14d24f98ae39d299	pending	cet4 cet6 gk zk	none
 dl-industrial	industrial	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-221	col-family-14d24f98ae39d299	pending	cet4 cet6	none
@@ -5258,8 +5239,6 @@ dl-freight	freight	四级	col-work-and-society	col-work-and-society-scene-3	col-
 dl-shipment	shipment	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-222	col-family-e5d5b971139eefeb	pending	cet6	none
 dl-shipping	shipping	四级	col-work-and-society	col-work-and-society-scene-3	col-unit-222	col-family-e5d5b971139eefeb	pending		none
 dl-dispatch	dispatch	六级	col-work-and-society	col-work-and-society-scene-3	col-unit-222	col-family-db8d1b6d64e4ec90	pending	cet6	none
-dl-prop	prop	六级	col-work-and-society	col-work-and-society-scene-4	col-unit-223	col-unit-223	pending		none
-dl-platform	platform	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-223	col-unit-223	pending	cet4 cet6 gk	none
 dl-afford	afford	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-223	col-family-f901528b18bc7e90	pending	cet4 cet6 gk zk	none
 dl-cash	cash	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-223	col-unit-223	pending	cet4 gk	none
 dl-cent	cent	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-223	col-unit-223	pending	cet4 cet6 gk zk	none
@@ -5291,6 +5270,7 @@ dl-toll	toll	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-2
 dl-tuition	tuition	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-224	col-unit-224	pending	cet4 cet6	none
 dl-subsidise	subsidise	六级	col-work-and-society	col-work-and-society-scene-4	col-unit-224	col-family-15fc7418ed949dd6	pending		none
 dl-subsidize	subsidize	六级	col-work-and-society	col-work-and-society-scene-4	col-unit-224	col-family-15fc7418ed949dd6	pending		none
+dl-deductible	deductible	六级	col-work-and-society	col-work-and-society-scene-4	col-unit-224	col-family-dd889c661913abe1	pending		none
 dl-owe	owe	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-225	col-unit-225	pending	cet4 cet6 gk	none
 dl-bankruptcy	bankruptcy	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-225	col-family-8a1298a317a3ba84	pending	cet6	none
 dl-repay	repay	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-225	col-family-66f49a3a27a7e385	pending	cet6	none
@@ -5338,6 +5318,8 @@ dl-middle-class	middle-class	四级	col-work-and-society	col-work-and-society-sc
 dl-abundant	abundant	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-227	col-family-942c4efe53ad5236	pending	cet4 gk	none
 dl-abundance	abundance	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-227	col-family-942c4efe53ad5236	pending	cet6	none
 dl-affluence	affluence	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-227	col-family-69c4968313497926	pending	cet6	none
+dl-possess	possess	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-227	col-family-4db4f7fc05070b09	pending	cet4 cet6 gk	none
+dl-rich	rich	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-227	col-family-7baa68f2418ba82d	pending	gk zk	none
 dl-accountant	accountant	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-228	col-family-9af211329b2fc82e	pending	gk	none
 dl-tax	tax	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-228	col-family-1ffc0406b9891fcd	pending	cet4 cet6 gk	none
 dl-deficit	deficit	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-228	col-unit-228	pending	cet6	none
@@ -5346,6 +5328,7 @@ dl-taxation	taxation	四级	col-work-and-society	col-work-and-society-scene-4	co
 dl-auditor	auditor	六级	col-work-and-society	col-work-and-society-scene-4	col-unit-228	col-family-b81f37a043a6f767	pending		none
 dl-accountancy	accountancy	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-228	col-family-9af211329b2fc82e	pending		none
 dl-accounting	accounting	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-228	col-family-9af211329b2fc82e	pending		none
+dl-auditing	auditing	六级	col-work-and-society	col-work-and-society-scene-4	col-unit-228	col-family-b81f37a043a6f767	pending		none
 dl-capitalist	capitalist	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-229	col-family-7139ff2290a7899c	pending		none
 dl-poor	poor	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-229	col-family-4e3795d05d9d3ed2	pending	gk zk	none
 dl-flourish	flourish	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-229	col-unit-229	pending	cet4 cet6	none
@@ -5363,7 +5346,6 @@ dl-economic	economic	四级	col-work-and-society	col-work-and-society-scene-4	co
 dl-economy	economy	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-229	col-family-6fda2b8252b6d5ea	pending	cet4 cet6	none
 dl-recession	recession	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-229	col-unit-229	pending	cet6	none
 dl-economics	economics	四级	col-work-and-society	col-work-and-society-scene-4	col-unit-229	col-family-6fda2b8252b6d5ea	pending	cet4 cet6	none
-dl-rich	rich	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-229	col-family-7baa68f2418ba82d	pending	gk zk	none
 dl-storage	storage	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-230	col-family-824d80d71985f082	pending	cet4 cet6 gk	none
 dl-thrifty	thrifty	六级	col-work-and-society	col-work-and-society-scene-4	col-unit-230	col-family-b3f8fc412e870f5b	pending	cet6	none
 dl-spare	spare	基础	col-work-and-society	col-work-and-society-scene-4	col-unit-230	col-unit-230	pending	gk zk	none
@@ -5398,7 +5380,6 @@ dl-provision	provision	四级	col-work-and-society	col-work-and-society-scene-5	
 dl-regulatory	regulatory	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-231	col-family-77ede212aeb4c099	pending		none
 dl-decree	decree	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-231	col-unit-231	pending	cet6	none
 dl-statutory	statutory	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-231	col-family-503acf004b50b4f9	pending		none
-dl-pattern	pattern	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-231	col-unit-231	pending	cet4 cet6 gk	none
 dl-attorney	attorney	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-232	col-unit-232	pending	cet6	none
 dl-juror	juror	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-232	col-family-2e79db8f9719a84b	pending		none
 dl-jury	jury	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-232	col-family-2e79db8f9719a84b	pending	cet4 cet6	none
@@ -5490,6 +5471,9 @@ dl-fraud	fraud	六级	col-work-and-society	col-work-and-society-scene-5	col-unit
 dl-infringement	infringement	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-233	col-family-4376b763ecd5324b	pending		none
 dl-forgery	forgery	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-233	col-family-71b41d6dd48dc58e	pending		none
 dl-smuggling	smuggling	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-233	col-family-0ab6217f21e92749	pending		none
+dl-persecution	persecution	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-233	col-family-eac7ff79919f0e18	pending		none
+dl-bully	bully	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-233	col-unit-233	pending		none
+dl-detain	detain	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-233	col-family-d0b5009d200e5024	pending	cet6	none
 dl-detective	detective	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-234	col-family-cfacfd3ec33b9608	pending	cet6 gk	none
 dl-policeman	policeman	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-234	col-family-1366fac71146793a	pending	gk zk	none
 dl-spy	spy	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-234	col-unit-234	pending	cet4 cet6 gk	none
@@ -5518,6 +5502,8 @@ dl-oblige	oblige	四级	col-work-and-society	col-work-and-society-scene-5	col-un
 dl-slavery	slavery	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-235	col-family-183936b010c67d89	pending	cet4 cet6 gk	none
 dl-sovereignty	sovereignty	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-235	col-family-21aef37bf4ee4959	pending		none
 dl-behalf	behalf	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-235	col-unit-235	pending	cet4 cet6 gk	none
+dl-privilege	privilege	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-235	col-family-ffa2b8b37132b8d7	pending	cet4 cet6 gk	none
+dl-privileged	privileged	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-235	col-family-ffa2b8b37132b8d7	pending		none
 dl-controversy	controversy	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-236	col-family-8856504c33a8cafa	pending	cet6	none
 dl-rebel	rebel	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-236	col-family-52a39733bfab90ad	pending	cet4 cet6	none
 dl-riot	riot	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-236	col-family-fccda8faefebb2ec	pending	cet6	none
@@ -5538,6 +5524,7 @@ dl-protest	protest	四级	col-work-and-society	col-work-and-society-scene-5	col-
 dl-petition	petition	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-236	col-family-fe09b7f231ec19d6	pending	cet6	none
 dl-demonstration	demonstration	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-236	col-family-a65dd3628de58bb9	pending		none
 dl-discord	discord	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-236	col-unit-236	pending		none
+dl-movement	movement	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-236	col-family-683a62ce15fbabb1	pending	cet4 cet6 gk	none
 dl-peril	peril	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-237	col-family-3ec976bfe9099b5c	pending	cet6	none
 dl-perilous	perilous	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-237	col-family-3ec976bfe9099b5c	pending		none
 dl-asylum	asylum	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-237	col-unit-237	pending		none
@@ -5582,10 +5569,8 @@ dl-haven	haven	六级	col-work-and-society	col-work-and-society-scene-5	col-unit
 dl-firefighter	firefighter	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-family-dc9f28b12dd1818e	pending	gk	none
 dl-fireman	fireman	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-family-dc9f28b12dd1818e	pending	cet4 cet6	none
 dl-incident	incident	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-family-d4191834714542dc	pending	cet4 cet6 gk	none
-dl-salvation	salvation	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-unit-238	pending	cet6	none
 dl-disaster	disaster	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-family-6af308d5ad701d4b	pending	cet4 cet6 gk	none
 dl-salvage	salvage	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-unit-238	pending		none
-dl-frantically	frantically	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-family-ad25f5a155010d50	pending		none
 dl-rescue	rescue	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-unit-238	pending	cet4 cet6 gk	none
 dl-encounter	encounter	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-unit-238	pending	cet4 cet6	none
 dl-ambulance	ambulance	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-unit-238	pending	cet4 gk	none
@@ -5593,6 +5578,7 @@ dl-emergency	emergency	基础	col-work-and-society	col-work-and-society-scene-5	
 dl-accidental	accidental	四级	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-family-5489eb1d2a028501	pending	cet4 cet6	none
 dl-accident	accident	基础	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-family-5489eb1d2a028501	pending	cet4 gk zk	none
 dl-evacuation	evacuation	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-family-2342909968ca928c	pending		none
+dl-evacuate	evacuate	六级	col-work-and-society	col-work-and-society-scene-5	col-unit-238	col-family-2342909968ca928c	pending	cet4 cet6	none
 dl-minister	minister	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-239	col-family-830b6857946c3dc2	pending	cet4 cet6 gk	none
 dl-premier	premier	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-239	col-unit-239	pending	cet4 cet6 gk	none
 dl-president	president	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-239	col-family-7a47d46e30a5efe7	pending	cet4 cet6 gk zk	none
@@ -5619,6 +5605,9 @@ dl-senate	senate	四级	col-work-and-society	col-work-and-society-scene-6	col-un
 dl-bureaucracy	bureaucracy	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-239	col-family-c576c6ee6eebf884	pending	cet6	none
 dl-legislator	legislator	四级	col-work-and-society	col-work-and-society-scene-6	col-unit-239	legislate	pending		none
 dl-presidency	presidency	四级	col-work-and-society	col-work-and-society-scene-6	col-unit-239	col-family-7a47d46e30a5efe7	pending	cet6	none
+dl-royal	royal	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-239	col-unit-239	pending	cet4 cet6 gk	none
+dl-congressional	congressional	四级	col-work-and-society	col-work-and-society-scene-6	col-unit-239	col-family-3db20e1df89a35ea	pending		none
+dl-crown	crown	四级	col-work-and-society	col-work-and-society-scene-6	col-unit-239	col-unit-239	pending	cet4 cet6	none
 dl-politician	politician	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-240	col-family-1a1d1484d3cbc721	pending	cet4 cet6 gk	none
 dl-monarch	monarch	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-240	col-family-5e540bc7cbbaea78	pending	cet6	none
 dl-partisan	partisan	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-240	col-unit-240	pending		none
@@ -5638,7 +5627,6 @@ dl-candidacy	candidacy	四级	col-work-and-society	col-work-and-society-scene-6	
 dl-election	election	四级	col-work-and-society	col-work-and-society-scene-6	col-unit-240	col-family-a0b92f54e6e7d356	pending	cet4 cet6	none
 dl-nominate	nominate	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-240	col-family-1139859357aeb528	pending	cet6	none
 dl-nominee	nominee	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-240	col-family-1139859357aeb528	pending		none
-dl-reign	reign	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-240	col-unit-240	pending	cet4 cet6	none
 dl-turnout	turnout	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-240	col-unit-240	pending		none
 dl-ruler	ruler	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-240	col-unit-240	pending	cet4 cet6 gk zk	none
 dl-political	political	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-240	col-family-1a1d1484d3cbc721	pending	cet4 cet6 gk	none
@@ -5655,7 +5643,6 @@ dl-diplomat	diplomat	四级	col-work-and-society	col-work-and-society-scene-6	co
 dl-alien	alien	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-241	col-family-a49c1d0380688dd9	pending	cet6	none
 dl-envoy	envoy	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-241	col-unit-241	pending		none
 dl-patriot	patriot	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-241	col-family-1155c23d603d643e	pending	cet6	none
-dl-colony	colony	四级	col-work-and-society	col-work-and-society-scene-6	col-unit-241	col-family-f7786e1f40e8a578	pending	cet4 cet6	none
 dl-international	international	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-241	col-family-7400ec1250e1475b	pending	cet4 cet6 gk zk	none
 dl-diplomacy	diplomacy	四级	col-work-and-society	col-work-and-society-scene-6	col-unit-241	col-family-372c74ea8827080c	pending		none
 dl-imperialist	imperialist	四级	col-work-and-society	col-work-and-society-scene-6	col-unit-241	col-family-3a5b8990e60ffa74	pending		none
@@ -5673,6 +5660,7 @@ dl-republic	republic	基础	col-work-and-society	col-work-and-society-scene-6	co
 dl-abroad	abroad	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-241	col-unit-241	pending	gk zk	none
 dl-foreign	foreign	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-241	col-family-656771905e1ef731	pending	gk zk	none
 dl-overseas	overseas	四级	col-work-and-society	col-work-and-society-scene-6	col-unit-241	col-unit-241	pending	cet4 cet6	none
+dl-sovereign	sovereign	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-241	col-family-21aef37bf4ee4959	pending	cet6	none
 dl-fighter	fighter	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-242	col-family-23b6a8f399dd913a	pending	cet6 gk	none
 dl-conqueror	conqueror	四级	col-work-and-society	col-work-and-society-scene-6	col-unit-242	col-family-2ba89aa561f58111	pending	cet6	none
 dl-warrior	warrior	四级	col-work-and-society	col-work-and-society-scene-6	col-unit-242	col-unit-242	pending		none
@@ -5698,6 +5686,7 @@ dl-besiege	besiege	六级	col-work-and-society	col-work-and-society-scene-6	col-
 dl-loot	loot	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-242	col-unit-242	pending		none
 dl-trench	trench	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-242	col-unit-242	pending	cet6	none
 dl-war	war	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-242	col-unit-242	pending	cet4 cet6 gk zk	none
+dl-disarmament	disarmament	六级	col-work-and-society	col-work-and-society-scene-6	col-unit-242	col-family-1d444b659ed9e464	pending		none
 dl-civilian	civilian	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-243	col-unit-243	pending	cet4 cet6 gk	none
 dl-soldier	soldier	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-243	col-unit-243	pending	gk zk	none
 dl-troop	troop	基础	col-work-and-society	col-work-and-society-scene-6	col-unit-243	col-unit-243	pending	cet4 cet6 gk	none
@@ -5846,6 +5835,7 @@ dl-scholastic	scholastic	四级	col-information-and-culture	col-information-and-
 dl-schooling	schooling	四级	col-information-and-culture	col-information-and-culture-scene-1	col-unit-250	col-family-d64debd942d7dc26	pending		none
 dl-polytechnic	polytechnic	六级	col-information-and-culture	col-information-and-culture-scene-1	col-unit-250	col-unit-250	pending		none
 dl-term	term	基础	col-information-and-culture	col-information-and-culture-scene-1	col-unit-250	col-unit-250	pending	cet4 cet6 gk zk	none
+dl-elementary	elementary	四级	col-information-and-culture	col-information-and-culture-scene-1	col-unit-250	col-family-445929267209c034	pending	cet4 cet6	none
 dl-trainer	trainer	基础	col-information-and-culture	col-information-and-culture-scene-1	col-unit-251	train	pending	gk	none
 dl-apprentice	apprentice	六级	col-information-and-culture	col-information-and-culture-scene-1	col-unit-251	col-unit-251	pending		none
 dl-homework	homework	基础	col-information-and-culture	col-information-and-culture-scene-1	col-unit-251	col-family-4ea140588150773c	pending	gk zk	none
@@ -5871,7 +5861,6 @@ dl-eligibility	eligibility	六级	col-information-and-culture	col-information-an
 dl-eligible	eligible	六级	col-information-and-culture	col-information-and-culture-scene-1	col-unit-253	col-family-fc99c152d84713fe	pending	cet6	none
 dl-eminence	eminence	六级	col-information-and-culture	col-information-and-culture-scene-1	col-unit-253	col-family-17b5ff5d1a8135f0	pending		none
 dl-rigorous	rigorous	六级	col-information-and-culture	col-information-and-culture-scene-1	col-unit-253	col-family-135cd84753001a8a	pending	cet6	none
-dl-possess	possess	基础	col-information-and-culture	col-information-and-culture-scene-1	col-unit-253	col-family-4db4f7fc05070b09	pending	cet4 cet6 gk	none
 dl-admittance	admittance	四级	col-information-and-culture	col-information-and-culture-scene-1	col-unit-253	col-family-358970fc5c749bdd	pending		none
 dl-enrol	enrol	四级	col-information-and-culture	col-information-and-culture-scene-1	col-unit-253	col-family-e4e42840d5d977a8	pending		none
 dl-enrollment	enrollment	四级	col-information-and-culture	col-information-and-culture-scene-1	col-unit-253	col-family-e4e42840d5d977a8	pending		none
@@ -5904,13 +5893,12 @@ dl-finding	finding	四级	col-information-and-culture	col-information-and-cultur
 dl-revelation	revelation	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-254	col-family-419a636ccc2aa55c	pending	cet6	none
 dl-specimen	specimen	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-254	col-unit-254	pending	cet4 cet6	none
 dl-clone	clone	基础	col-information-and-culture	col-information-and-culture-scene-2	col-unit-254	col-unit-254	pending	gk zk	none
-dl-simulate	simulate	六级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-254	col-family-b9efe3955cb8a70c	pending	cet6	none
 dl-census	census	六级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-255	col-unit-255	pending		none
-dl-auditing	auditing	六级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-255	col-family-b81f37a043a6f767	pending		none
 dl-statistics	statistics	基础	col-information-and-culture	col-information-and-culture-scene-2	col-unit-255	col-family-e5930e63213247cc	pending	cet4 cet6 gk	none
 dl-datum	datum	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-255	col-family-3a6eb0790f39ac87	pending	cet6	none
 dl-statistic	statistic	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-255	col-family-e5930e63213247cc	pending		none
 dl-statistical	statistical	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-255	col-family-e5930e63213247cc	pending	cet4 cet6	none
+dl-average	average	基础	col-information-and-culture	col-information-and-culture-scene-2	col-unit-255	col-unit-255	pending	cet4 gk	none
 dl-sample	sample	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-256	col-unit-256	pending	cet4 cet6	none
 dl-review	review	基础	col-information-and-culture	col-information-and-culture-scene-2	col-unit-256	col-family-c97ace4c8fef2cee	pending	cet4 cet6 gk zk	none
 dl-exploration	exploration	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-256	col-family-6f281157ab246f0e	pending	cet6	none
@@ -5924,7 +5912,6 @@ dl-examine	examine	基础	col-information-and-culture	col-information-and-cultur
 dl-tick	tick	基础	col-information-and-culture	col-information-and-culture-scene-2	col-unit-256	col-unit-256	pending	cet4 cet6 gk	none
 dl-rifle	rifle	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-256	col-unit-256	pending	cet4 cet6	none
 dl-censor	censor	六级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-256	col-family-b7455c3d632694a7	pending	cet6	none
-dl-censorship	censorship	六级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-256	col-family-b7455c3d632694a7	pending		none
 dl-discover	discover	基础	col-information-and-culture	col-information-and-culture-scene-2	col-unit-256	col-family-5b90071aea261a5b	pending	cet4 cet6 gk zk	none
 dl-explore	explore	基础	col-information-and-culture	col-information-and-culture-scene-2	col-unit-256	col-family-6f281157ab246f0e	pending	cet4 cet6 gk	none
 dl-analyse	analyse	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-256	analyze	pending	cet4 cet6	none
@@ -5973,6 +5960,7 @@ dl-catalog	catalog	四级	col-information-and-culture	col-information-and-cultur
 dl-index	index	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-258	col-unit-258	pending	cet4 cet6	none
 dl-encyclopaedia	encyclopaedia	六级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-258	col-family-93e42dd48381e964	pending		none
 dl-encyclopedia	encyclopedia	六级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-258	col-family-93e42dd48381e964	pending		none
+dl-title	title	基础	col-information-and-culture	col-information-and-culture-scene-2	col-unit-258	col-unit-258	pending	cet4 cet6 gk	none
 dl-author	author	基础	col-information-and-culture	col-information-and-culture-scene-2	col-unit-259	col-unit-259	pending	cet4 cet6 gk	none
 dl-novelist	novelist	基础	col-information-and-culture	col-information-and-culture-scene-2	col-unit-259	col-family-f2110e6cf92b93ae	pending	gk	none
 dl-biographer	biographer	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-259	col-family-4a2f99869acda1bc	pending		none
@@ -5994,6 +5982,7 @@ dl-transcript	transcript	四级	col-information-and-culture	col-information-and-
 dl-autobiographic	autobiographic	六级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-259	col-family-f425acab181532f9	pending		none
 dl-autobiographical	autobiographical	六级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-259	col-family-f425acab181532f9	pending		none
 dl-edit	edit	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-259	col-family-262121c5372be8af	pending	cet6	none
+dl-preface	preface	四级	col-information-and-culture	col-information-and-culture-scene-2	col-unit-259	col-unit-259	pending	cet4 cet6	none
 dl-f	f	基础	col-information-and-culture	col-information-and-culture-scene-3	col-unit-260	col-unit-260	pending	gk	none
 dl-alphabet	alphabet	基础	col-information-and-culture	col-information-and-culture-scene-3	col-unit-260	col-family-4dd4f3835505cd95	pending	cet4 cet6 gk	none
 dl-semi-colon	semi-colon	四级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-260	col-family-70bdae49483e37d0	pending		none
@@ -6058,7 +6047,6 @@ dl-language	language	基础	col-information-and-culture	col-information-and-cult
 dl-translate	translate	基础	col-information-and-culture	col-information-and-culture-scene-3	col-unit-264	col-family-7fd690e20d081646	pending	cet4 cet6 gk zk	none
 dl-translation	translation	基础	col-information-and-culture	col-information-and-culture-scene-3	col-unit-264	col-family-7fd690e20d081646	pending	cet4 cet6 gk	none
 dl-context	context	四级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-264	col-family-ea7792a26f405e2a	pending	cet6	none
-dl-preface	preface	四级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-264	col-unit-264	pending	cet4 cet6	none
 dl-arabic	arabic	基础	col-information-and-culture	col-information-and-culture-scene-3	col-unit-264	col-unit-264	pending	gk	none
 dl-contextual	contextual	四级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-264	col-family-ea7792a26f405e2a	pending		none
 dl-conversation	conversation	基础	col-information-and-culture	col-information-and-culture-scene-3	col-unit-265	col-family-6a930006ef296ea0	pending	gk zk	none
@@ -6156,7 +6144,6 @@ dl-declarative	declarative	四级	col-information-and-culture	col-information-an
 dl-expressive	expressive	四级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-268	express	pending		none
 dl-narrate	narrate	四级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-268	col-family-3886a8502fbbc810	pending		none
 dl-narration	narration	四级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-268	col-family-3886a8502fbbc810	pending	cet6	none
-dl-narrator	narrator	四级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-268	col-family-3886a8502fbbc810	pending		none
 dl-summarise	summarise	四级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-268	col-family-761b7ad8ad439b28	pending		none
 dl-summarize	summarize	四级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-268	col-family-761b7ad8ad439b28	pending	cet4 cet6	none
 dl-indicate	indicate	基础	col-information-and-culture	col-information-and-culture-scene-3	col-unit-268	col-family-4932c716f725df5e	pending	cet4 cet6 gk	none
@@ -6188,6 +6175,8 @@ dl-manifestation	manifestation	六级	col-information-and-culture	col-informatio
 dl-metaphorical	metaphorical	六级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-268	col-family-065d74f27665fd45	pending		none
 dl-portrayal	portrayal	六级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-268	col-family-89a432222af8f819	pending		none
 dl-elaboration	elaboration	六级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-268	col-family-730375e4de9f5e78	pending		none
+dl-suggestive	suggestive	四级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-268	col-family-dc726d0a525fdaf7	pending		none
+dl-exponent	exponent	六级	col-information-and-culture	col-information-and-culture-scene-3	col-unit-268	col-unit-268	pending		none
 dl-medium	medium	基础	col-information-and-culture	col-information-and-culture-scene-4	col-unit-269	col-family-c082456a7766e23a	pending	cet4 cet6 gk	none
 dl-editorial	editorial	四级	col-information-and-culture	col-information-and-culture-scene-4	col-unit-269	col-family-262121c5372be8af	pending	cet4 cet6	none
 dl-journalist	journalist	基础	col-information-and-culture	col-information-and-culture-scene-4	col-unit-269	col-family-81dd6b775afcccb6	pending	cet4 cet6 gk	none
@@ -6261,6 +6250,7 @@ dl-mail	mail	基础	col-information-and-culture	col-information-and-culture-scen
 dl-fax	fax	基础	col-information-and-culture	col-information-and-culture-scene-4	col-unit-272	col-unit-272	pending	cet4 gk	none
 dl-postbox	postbox	基础	col-information-and-culture	col-information-and-culture-scene-4	col-unit-272	col-unit-272	pending	gk	none
 dl-postcode	postcode	基础	col-information-and-culture	col-information-and-culture-scene-4	col-unit-272	col-unit-272	pending	gk	none
+dl-telegram	telegram	基础	col-information-and-culture	col-information-and-culture-scene-4	col-unit-272	col-unit-272	pending	cet4 cet6 gk	none
 dl-image	image	四级	col-information-and-culture	col-information-and-culture-scene-4	col-unit-273	col-family-6105d6cc76af4003	pending	cet4 cet6	none
 dl-banner	banner	四级	col-information-and-culture	col-information-and-culture-scene-4	col-unit-273	col-unit-273	pending	cet4	none
 dl-diagram	diagram	基础	col-information-and-culture	col-information-and-culture-scene-4	col-unit-273	col-unit-273	pending	cet4 cet6 gk	none
@@ -6277,11 +6267,11 @@ dl-symbol	symbol	基础	col-information-and-culture	col-information-and-culture-
 dl-graphically	graphically	四级	col-information-and-culture	col-information-and-culture-scene-4	col-unit-273	col-family-eef93e1d14482804	pending		none
 dl-illustration	illustration	四级	col-information-and-culture	col-information-and-culture-scene-4	col-unit-273	col-family-f2ec3e85b72ddfae	pending	cet4 cet6	none
 dl-indicator	indicator	四级	col-information-and-culture	col-information-and-culture-scene-4	col-unit-273	col-family-4932c716f725df5e	pending		none
+dl-arrow	arrow	基础	col-information-and-culture	col-information-and-culture-scene-4	col-unit-273	col-unit-273	pending	cet4 gk	none
 dl-informant	informant	四级	col-information-and-culture	col-information-and-culture-scene-4	col-unit-274	col-family-ea07dcc807ffe0d6	pending		none
 dl-secrecy	secrecy	四级	col-information-and-culture	col-information-and-culture-scene-4	col-unit-274	col-family-2bb80d537b1da3e3	pending		none
 dl-synthesise	synthesise	六级	col-information-and-culture	col-information-and-culture-scene-4	col-unit-274	col-family-a23f3e1e3ab47f3a	pending		none
 dl-synthesize	synthesize	六级	col-information-and-culture	col-information-and-culture-scene-4	col-unit-274	col-family-a23f3e1e3ab47f3a	pending	cet6	none
-dl-hiding	hiding	四级	col-information-and-culture	col-information-and-culture-scene-4	col-unit-274	col-family-1f5bb9791a310e13	pending		none
 dl-source	source	四级	col-information-and-culture	col-information-and-culture-scene-4	col-unit-274	col-unit-274	pending	cet4 cet6	none
 dl-identification	identification	基础	col-information-and-culture	col-information-and-culture-scene-4	col-unit-274	col-family-0f780b5c735e7025	pending	cet4 cet6 gk	none
 dl-confidential	confidential	基础	col-information-and-culture	col-information-and-culture-scene-4	col-unit-274	col-unit-274	pending	cet6 gk	none
@@ -6318,11 +6308,11 @@ dl-bass	bass	六级	col-information-and-culture	col-information-and-culture-scen
 dl-rhythm	rhythm	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-275	col-family-add8bed82dd53765	pending	cet4 cet6	none
 dl-rhythmic	rhythmic	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-275	col-family-add8bed82dd53765	pending		none
 dl-tune	tune	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-275	col-unit-275	pending	cet4 cet6 gk	none
+dl-concert	concert	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-275	col-unit-275	pending	cet4 cet6 gk zk	none
 dl-fairy	fairy	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-276	col-unit-276	pending		none
 dl-satirist	satirist	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-276	col-family-cda3103e7c393841	pending		none
 dl-witch	witch	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-276	col-unit-276	pending		none
 dl-biography	biography	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-276	col-family-4a2f99869acda1bc	pending	gk	none
-dl-horror	horror	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-276	col-family-9e96274abcf3df0d	pending	cet4 cet6	none
 dl-irony	irony	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-276	col-family-e10bb5d3b091d32b	pending	cet6	none
 dl-tragedy	tragedy	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-276	col-family-0bf68c8f585383bc	pending	cet4 cet6	none
 dl-comic	comic	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-276	col-unit-276	pending		none
@@ -6349,6 +6339,7 @@ dl-biographical	biographical	四级	col-information-and-culture	col-information-
 dl-legendary	legendary	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-276	col-family-ba29297b6c4f8486	pending		none
 dl-mythical	mythical	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-276	col-family-b50b9b3a45059ef4	pending		none
 dl-plot	plot	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-276	col-unit-276	pending	cet4 cet6 gk	none
+dl-narrator	narrator	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-276	col-family-3886a8502fbbc810	pending		none
 dl-actor	actor	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-277	col-family-f83f07be16e27018	pending	cet4 gk	none
 dl-actress	actress	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-277	col-family-f83f07be16e27018	pending	cet4 gk	none
 dl-heroine	heroine	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-277	col-family-ae6c79d10f1fd410	pending	cet4 cet6 gk	none
@@ -6395,7 +6386,6 @@ dl-photographic	photographic	四级	col-information-and-culture	col-information-
 dl-photography	photography	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-278	col-family-55c64d0fcd6f9d5f	pending	cet6	none
 dl-carving	carving	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-278	col-family-d4ab04449fe1544e	pending		none
 dl-mainstream	mainstream	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-279	col-unit-279	pending		none
-dl-concert	concert	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-279	col-unit-279	pending	cet4 cet6 gk zk	none
 dl-civilise	civilise	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-279	col-family-1272dcc42dbfeb2a	pending		none
 dl-civilize	civilize	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-279	col-family-1272dcc42dbfeb2a	pending	cet4 cet6	none
 dl-formal	formal	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-279	col-family-b92231fc15698337	pending	cet4 cet6	none
@@ -6411,6 +6401,7 @@ dl-cultural	cultural	四级	col-information-and-culture	col-information-and-cult
 dl-thanksgiving	thanksgiving	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-279	col-unit-279	pending	cet6	none
 dl-renaissance	renaissance	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-279	col-unit-279	pending	cet6	none
 dl-assimilation	assimilation	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-279	col-family-633c0eb3ec6cf0f6	pending	cet6	none
+dl-casual	casual	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-279	col-unit-279	pending	cet4 cet6 gk	none
 dl-emperor	emperor	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-280	col-family-5846d60018319b9e	pending	cet4 cet6 gk	none
 dl-empress	empress	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-280	col-family-5846d60018319b9e	pending		none
 dl-lifetime	lifetime	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-280	live	pending	cet4 cet6 gk	none
@@ -6427,6 +6418,8 @@ dl-contemporary	contemporary	基础	col-information-and-culture	col-information-
 dl-era	era	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-280	col-unit-280	pending	cet4 cet6	none
 dl-epoch	epoch	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-280	col-unit-280	pending	cet6	none
 dl-medieval	medieval	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-280	col-unit-280	pending	cet6	none
+dl-historic	historic	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-280	history	pending	cet6	none
+dl-reign	reign	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-280	col-unit-280	pending	cet4 cet6	none
 dl-bishop	bishop	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-281	col-unit-281	pending	cet6 gk	none
 dl-god	god	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-281	col-unit-281	pending	cet4 gk zk	none
 dl-moslem	moslem	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-281	col-unit-281	pending	cet6 gk	none
@@ -6478,6 +6471,8 @@ dl-christianity	christianity	四级	col-information-and-culture	col-information-
 dl-scripture	scripture	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-281	col-family-21a0270b7f66a1e4	pending	cet6	none
 dl-cult	cult	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-281	col-unit-281	pending		none
 dl-paradise	paradise	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-281	col-unit-281	pending	cet4 cet6	none
+dl-salvation	salvation	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-281	col-unit-281	pending	cet6	none
+dl-heaven	heaven	基础	col-information-and-culture	col-information-and-culture-scene-5	col-unit-281	col-unit-281	pending	cet4 cet6 gk zk	none
 dl-materialist	materialist	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-282	col-family-40b30b4e8f0d1370	pending		none
 dl-philosopher	philosopher	四级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-282	col-family-2331eb33ce2c3766	pending	cet4 cet6	none
 dl-humanist	humanist	六级	col-information-and-culture	col-information-and-culture-scene-5	col-unit-282	col-family-b4d8008847a05749	pending		none
@@ -6505,7 +6500,6 @@ dl-swimmer	swimmer	四级	col-information-and-culture	col-information-and-cultur
 dl-skateboard	skateboard	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-283	col-unit-283	pending	gk	none
 dl-football	football	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-283	col-unit-283	pending	gk zk	none
 dl-marathon	marathon	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-283	col-unit-283	pending	cet6 gk	none
-dl-movement	movement	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-283	col-family-683a62ce15fbabb1	pending	cet4 cet6 gk	none
 dl-swim	swim	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-283	col-family-d493f8869139bac7	pending	gk zk	none
 dl-skating	skating	四级	col-information-and-culture	col-information-and-culture-scene-6	col-unit-283	col-family-0b22fca0ad0a2ff8	pending		none
 dl-skiing	skiing	四级	col-information-and-culture	col-information-and-culture-scene-6	col-unit-283	col-family-cf659bd3fba074e3	pending		none
@@ -6576,6 +6570,8 @@ dl-lottery	lottery	六级	col-information-and-culture	col-information-and-cultur
 dl-chess	chess	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-285	col-unit-285	pending	cet4 cet6 gk zk	none
 dl-entertainment	entertainment	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-285	col-family-fbfc486980bc22fd	pending	cet4 cet6 gk	none
 dl-game	game	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-285	col-unit-285	pending	gk zk	none
+dl-firework	firework	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-285	col-family-dc9f28b12dd1818e	pending	cet6 gk	none
+dl-kite	kite	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-285	col-unit-285	pending	cet4 cet6 gk zk	none
 dl-explorer	explorer	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-286	col-family-6f281157ab246f0e	pending	gk	none
 dl-tourist	tourist	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-286	col-family-d7b44809a0359169	pending	gk zk	none
 dl-traveler	traveler	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-286	col-family-0209442e115ad7bc	pending	gk	none
@@ -6619,7 +6615,6 @@ dl-rail	rail	基础	col-information-and-culture	col-information-and-culture-scen
 dl-station	station	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-288	col-unit-288	pending	gk zk	none
 dl-tram	tram	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-288	col-unit-288	pending	cet4 cet6 gk	none
 dl-shuttle	shuttle	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-288	col-unit-288	pending	cet4 cet6 gk	none
-dl-stand	stand	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-288	col-unit-288	pending	gk zk	none
 dl-commute	commute	四级	col-information-and-culture	col-information-and-culture-scene-6	col-unit-288	col-family-1a6674898edecd10	pending	cet6	none
 dl-transit	transit	四级	col-information-and-culture	col-information-and-culture-scene-6	col-unit-288	col-unit-288	pending	cet6	none
 dl-cab	cab	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-288	col-unit-288	pending	gk	none
@@ -6632,6 +6627,7 @@ dl-metro	metro	四级	col-information-and-culture	col-information-and-culture-sc
 dl-subway	subway	四级	col-information-and-culture	col-information-and-culture-scene-6	col-unit-288	col-unit-288	pending	cet4 cet6	none
 dl-dock	dock	四级	col-information-and-culture	col-information-and-culture-scene-6	col-unit-288	col-unit-288	pending	cet4 cet6	none
 dl-wharf	wharf	六级	col-information-and-culture	col-information-and-culture-scene-6	col-unit-288	col-unit-288	pending	cet6	none
+dl-airport	airport	基础	col-information-and-culture	col-information-and-culture-scene-6	col-unit-288	col-unit-288	pending	gk zk	none
 dl-yellow	yellow	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-unit-289	pending	gk zk	none
 dl-dye	dye	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-unit-289	pending	cet4 cet6	none
 dl-blue	blue	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-unit-289	pending	gk	none
@@ -6655,7 +6651,6 @@ dl-tan	tan	六级	col-properties-and-systems	col-properties-and-systems-scene-1	
 dl-darken	darken	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-family-e6bb5689beec52c4	pending		none
 dl-gold	gold	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-family-24d7f03d8dc3c366	pending	cet4 gk zk	none
 dl-illumination	illumination	六级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-family-f63a8387f34cb135	pending		none
-dl-glamour	glamour	六级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-family-27c065b7ae5035ac	pending	cet6	none
 dl-glamourous	glamourous	六级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-family-27c065b7ae5035ac	pending		none
 dl-black	black	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-unit-289	pending	gk zk	none
 dl-colour	colour	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-family-74284d9dcbcc0992	pending	gk zk	none
@@ -6673,8 +6668,6 @@ dl-golden	golden	基础	col-properties-and-systems	col-properties-and-systems-sc
 dl-shallow	shallow	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-unit-289	pending	cet4 cet6 gk	none
 dl-demonstrative	demonstrative	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-family-a65dd3628de58bb9	pending		none
 dl-prominent	prominent	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-family-e0cd61d0340f5b41	pending	cet4 cet6	none
-dl-suggestive	suggestive	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-family-dc726d0a525fdaf7	pending		none
-dl-superficial	superficial	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-unit-289	pending	cet4 cet6	none
 dl-telling	telling	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-family-879915cfdc2cb485	pending		none
 dl-trace	trace	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-unit-289	pending	cet4 cet6	none
 dl-conspicuous	conspicuous	六级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-289	col-unit-289	pending	cet6	none
@@ -6718,11 +6711,11 @@ dl-diameter	diameter	四级	col-properties-and-systems	col-properties-and-system
 dl-expansive	expansive	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-291	col-family-d78de925a8786731	pending		none
 dl-high	high	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-291	col-family-6ef7c9b15ecdd690	pending	gk zk	none
 dl-altitude	altitude	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-291	col-unit-291	pending	cet4 cet6 gk	none
+dl-depth	depth	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-291	col-family-74611c1d6455b534	pending	cet4 cet6 gk	none
 dl-giant	giant	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	col-family-0b132ea2f6cd37dd	pending	cet4 cet6	none
 dl-considerable	considerable	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	consider	pending	cet4 cet6	none
 dl-size	size	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	col-family-ccdcbe846f3da4eb	pending	gk zk	none
 dl-chunk	chunk	六级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	col-unit-292	pending		none
-dl-trivial	trivial	六级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	col-unit-292	pending	cet6	none
 dl-trifle	trifle	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	col-unit-292	pending	cet4 cet6	none
 dl-strength	strength	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	col-family-eda15ce4834ac303	pending	cet4 cet6 gk	none
 dl-mass	mass	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	col-family-4084a32b9bba4b4a	pending	cet4 cet6 gk	none
@@ -6757,7 +6750,6 @@ dl-monumental	monumental	四级	col-properties-and-systems	col-properties-and-sy
 dl-sizable	sizable	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	col-family-ccdcbe846f3da4eb	pending		none
 dl-tremendous	tremendous	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	col-unit-292	pending	cet4 cet6	none
 dl-big	big	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	col-unit-292	pending	gk zk	none
-dl-particle	particle	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	col-unit-292	pending	cet4 cet6	none
 dl-voluminous	voluminous	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-292	col-family-62d7a6b1211d6276	pending		none
 dl-durable	durable	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-293	col-family-54dab9eb6d3204a0	pending	cet4 cet6	none
 dl-soft	soft	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-293	col-family-f5f445528f4a0134	pending	cet4 cet6 gk zk	none
@@ -6773,6 +6765,8 @@ dl-stiff	stiff	四级	col-properties-and-systems	col-properties-and-systems-scen
 dl-rough	rough	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-293	col-family-f811eb5c56eeb90a	pending	cet4 cet6 gk	none
 dl-firm	firm	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-293	col-family-3f62550731d942f8	pending	cet4 cet6 gk	none
 dl-durability	durability	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-293	col-family-54dab9eb6d3204a0	pending		none
+dl-soften	soften	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-293	col-family-f5f445528f4a0134	pending	cet6	none
+dl-superficial	superficial	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-293	col-unit-293	pending	cet4 cet6	none
 dl-glass	glass	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-294	col-unit-294	pending	gk zk	none
 dl-material	material	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-294	col-family-40b30b4e8f0d1370	pending	cet4 cet6 gk	none
 dl-wood	wood	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-294	col-family-99f7855eb789dfec	pending	cet4 cet6 gk zk	none
@@ -6793,7 +6787,6 @@ dl-brass	brass	四级	col-properties-and-systems	col-properties-and-systems-scen
 dl-nickel	nickel	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-294	col-unit-294	pending	cet6	none
 dl-copper	copper	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-294	col-unit-294	pending	cet4 cet6	none
 dl-ivory	ivory	六级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-294	col-unit-294	pending	cet6	none
-dl-stone	stone	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-294	col-family-dc3d50da8dac041f	pending	cet4 cet6 gk zk	none
 dl-plastic	plastic	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-294	col-unit-294	pending	cet4 cet6 gk zk	none
 dl-silver	silver	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-294	col-family-78cde64c3e47f2cb	pending	cet4 cet6 gk zk	none
 dl-wooden	wooden	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-294	col-family-99f7855eb789dfec	pending	cet4 cet6 gk	none
@@ -6804,7 +6797,6 @@ dl-steel	steel	基础	col-properties-and-systems	col-properties-and-systems-scen
 dl-silicon	silicon	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-294	col-unit-294	pending	cet6	none
 dl-synthetic	synthetic	六级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-294	col-family-a23f3e1e3ab47f3a	pending	cet4 cet6	none
 dl-grand	grand	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-295	col-unit-295	pending	cet4 cet6 gk	none
-dl-scandal	scandal	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-295	col-family-aabf9db5d947f87a	pending	cet4 cet6	none
 dl-lovely	lovely	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-295	col-family-686f746a95b6f836	pending	gk zk	none
 dl-seem	seem	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-295	col-family-d26b980930289c59	pending	gk zk	none
 dl-ugly	ugly	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-295	col-family-72de275ac0b40947	pending	cet4 cet6 gk zk	none
@@ -6827,6 +6819,8 @@ dl-slender	slender	四级	col-properties-and-systems	col-properties-and-systems-
 dl-beauty	beauty	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-295	col-family-b5610de1f6ffecc8	pending	cet4 gk	none
 dl-gorgeous	gorgeous	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-295	col-unit-295	pending	cet6	none
 dl-magnificent	magnificent	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-295	col-family-beb942513440d063	pending	cet4 cet6	none
+dl-profile	profile	六级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-295	col-unit-295	pending	cet6	none
+dl-glamour	glamour	六级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-295	col-family-27c065b7ae5035ac	pending	cet6	none
 dl-cold	cold	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-unit-296	pending	cet4 gk zk	none
 dl-cool	cool	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-unit-296	pending	gk zk	none
 dl-damp	damp	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-family-1b0cf192c14f7e5c	pending	cet4 cet6 gk	none
@@ -6841,10 +6835,8 @@ dl-chilly	chilly	四级	col-properties-and-systems	col-properties-and-systems-sc
 dl-icy	icy	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-family-4cb0b250c6250d52	pending	cet6	none
 dl-moist	moist	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-family-69c7a3b8ce22ce1f	pending	cet4 cet6	none
 dl-moisture	moisture	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-family-69c7a3b8ce22ce1f	pending	cet4 cet6	none
-dl-soften	soften	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-family-f5f445528f4a0134	pending	cet6	none
 dl-stuffy	stuffy	四级	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-family-35bafb1ce99aef3a	pending	cet6	none
 dl-normal	normal	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-family-317b32c143692b99	pending	cet4 cet6 gk zk	none
-dl-average	average	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-unit-296	pending	cet4 gk	none
 dl-freeze	freeze	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-family-12dd9774cc96e18b	pending	cet4 cet6 gk zk	none
 dl-ice	ice	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-family-4cb0b250c6250d52	pending	gk zk	none
 dl-temperature	temperature	基础	col-properties-and-systems	col-properties-and-systems-scene-1	col-unit-296	col-unit-296	pending	cet4 cet6 gk zk	none
@@ -6880,6 +6872,7 @@ dl-embody	embody	六级	col-properties-and-systems	col-properties-and-systems-sc
 dl-facet	facet	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-297	col-unit-297	pending	cet6	none
 dl-subtlety	subtlety	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-297	col-family-2298c2ae6c6faae4	pending		none
 dl-trait	trait	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-297	col-unit-297	pending	cet6	none
+dl-pattern	pattern	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-297	col-unit-297	pending	cet4 cet6 gk	none
 dl-thing	thing	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-298	col-unit-298	pending	gk zk	none
 dl-classification	classification	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-298	col-family-fc1f263d32b8ed4a	pending	cet4 cet6	none
 dl-classify	classify	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-298	col-family-fc1f263d32b8ed4a	pending	cet4 cet6 gk	none
@@ -6896,6 +6889,7 @@ dl-multiple	multiple	四级	col-properties-and-systems	col-properties-and-system
 dl-analogue	analogue	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-298	col-family-45314b7e39d4b07b	pending	cet6	none
 dl-assorted	assorted	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-298	col-unit-298	pending		none
 dl-assortment	assortment	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-298	col-unit-298	pending		none
+dl-substitute	substitute	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-298	col-family-75519932722f6e16	pending	cet4 cet6 gk	none
 dl-twin	twin	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-unit-299	pending	cet4 cet6 gk	none
 dl-likewise	likewise	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-unit-299	pending	cet4 cet6	none
 dl-seeming	seeming	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-family-d26b980930289c59	pending		none
@@ -6910,7 +6904,6 @@ dl-conformity	conformity	四级	col-properties-and-systems	col-properties-and-sy
 dl-equivalence	equivalence	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-family-cc73c906e945aa99	pending		none
 dl-equivalent	equivalent	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-family-cc73c906e945aa99	pending	cet4 cet6	none
 dl-identical	identical	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-family-689f6a627384c7dc	pending	cet4 cet6	none
-dl-relativity	relativity	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-unit-299	pending	cet4 cet6	none
 dl-resemblance	resemblance	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-family-d5393b48316f7414	pending	cet6	none
 dl-seemingly	seemingly	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-family-d26b980930289c59	pending	cet6	none
 dl-homogeneous	homogeneous	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-unit-299	pending	cet6	none
@@ -6923,6 +6916,7 @@ dl-akin	akin	六级	col-properties-and-systems	col-properties-and-systems-scene-
 dl-analogous	analogous	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-family-45314b7e39d4b07b	pending	cet6	none
 dl-correlative	correlative	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	correlate	pending		none
 dl-reciprocal	reciprocal	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-unit-299	pending	cet6	none
+dl-match	match	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-299	col-unit-299	pending	gk zk	none
 dl-differentiate	differentiate	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-300	col-family-4d53caf87c9ac4e7	pending		none
 dl-compare	compare	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-300	col-family-1241626eb8ca5429	pending	cet4 cet6 gk zk	none
 dl-distinguish	distinguish	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-300	col-family-39d5ef92ac20ece1	pending	cet4 cet6 gk	none
@@ -6938,18 +6932,18 @@ dl-comparative	comparative	四级	col-properties-and-systems	col-properties-and-
 dl-distinct	distinct	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-300	col-family-54c9e847ed79c5c2	pending	cet4 cet6	none
 dl-comparison	comparison	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-300	col-family-1241626eb8ca5429	pending	cet4	none
 dl-contrast	contrast	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-300	col-unit-300	pending	cet4 cet6	none
+dl-versus	versus	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-300	col-unit-300	pending	cet6	none
+dl-unlike	unlike	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-300	col-unit-300	pending	cet4 cet6 gk	none
 dl-special	special	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-7d4c5c8894e016e7	pending	cet4 cet6 gk zk	none
 dl-eccentric	eccentric	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-unit-301	pending	cet6	none
 dl-usual	usual	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-905301bf736f9b79	pending	cet4 cet6 gk zk	none
 dl-usually	usually	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-905301bf736f9b79	pending	gk	none
 dl-commonplace	commonplace	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-unit-301	pending	cet6	none
 dl-customary	customary	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-6cdfd271da635d49	pending	cet6	none
-dl-privileged	privileged	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-ffa2b8b37132b8d7	pending		none
 dl-strange	strange	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-41b3ab146fd06719	pending	gk zk	none
 dl-odd	odd	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-990cb8ebd0afb715	pending	cet4 cet6	none
 dl-weird	weird	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-unit-301	pending		none
 dl-general	general	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-0feae16d55365acf	pending	cet4 cet6 gk zk	none
-dl-privilege	privilege	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-ffa2b8b37132b8d7	pending	cet4 cet6 gk	none
 dl-peculiar	peculiar	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-9f7439aa4e2b5d34	pending	cet4 cet6	none
 dl-preferential	preferential	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	prefer	pending		none
 dl-specifically	specifically	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-54b759dba2ded093	pending	cet6	none
@@ -6975,6 +6969,7 @@ dl-especially	especially	基础	col-properties-and-systems	col-properties-and-sy
 dl-generally	generally	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-0feae16d55365acf	pending	cet4 cet6	none
 dl-normally	normally	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-317b32c143692b99	pending	cet4 cet6	none
 dl-rarity	rarity	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-family-50270c12c086cb36	pending		none
+dl-bizarre	bizarre	六级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-301	col-unit-301	pending	cet6	none
 dl-reunification	reunification	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-302	col-family-c5c5c584ce597505	pending		none
 dl-fresh	fresh	基础	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-302	col-unit-302	pending	cet4 cet6 gk zk	none
 dl-stale	stale	四级	col-properties-and-systems	col-properties-and-systems-scene-2	col-unit-302	col-unit-302	pending	cet4 cet6	none
@@ -7175,6 +7170,7 @@ dl-percent	percent	基础	col-properties-and-systems	col-properties-and-systems-
 dl-percentage	percentage	基础	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-308	col-family-fd86717aca41c558	pending	cet4 cet6 gk	none
 dl-proportional	proportional	四级	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-308	col-family-40b149bf4da1c2ad	pending	cet4 cet6	none
 dl-ratio	ratio	四级	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-308	col-unit-308	pending	cet4 cet6	none
+dl-fraction	fraction	四级	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-308	col-unit-308	pending	cet4 cet6	none
 dl-gallon	gallon	基础	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-309	col-unit-309	pending	cet4 cet6 gk	none
 dl-litre	litre	基础	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-309	col-family-03d92a6e2b45e2cf	pending	gk	none
 dl-calorie	calorie	四级	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-309	col-unit-309	pending		none
@@ -7216,7 +7212,6 @@ dl-calculate	calculate	基础	col-properties-and-systems	col-properties-and-syst
 dl-count	count	基础	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-310	col-family-6c35493a2b937829	pending	cet4 cet6 gk zk	none
 dl-multiply	multiply	基础	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-310	col-family-3f8a7e66329a6d6c	pending	cet4 cet6 gk	none
 dl-subtract	subtract	四级	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-310	col-family-1cc624bbe4bb93f3	pending	cet4 cet6	none
-dl-fraction	fraction	四级	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-310	col-unit-310	pending	cet4 cet6	none
 dl-aggregate	aggregate	六级	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-310	col-unit-310	pending		none
 dl-calculator	calculator	四级	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-310	col-family-edca249d8d1f9a5b	pending	cet4	none
 dl-algebra	algebra	基础	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-310	col-unit-310	pending	cet4 cet6 gk	none
@@ -7358,7 +7353,6 @@ dl-dilute	dilute	六级	col-properties-and-systems	col-properties-and-systems-sc
 dl-dilution	dilution	六级	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-314	col-family-20084f3e0b9111e3	pending		none
 dl-mounting	mounting	四级	col-properties-and-systems	col-properties-and-systems-scene-3	col-unit-314	col-family-d4536f2555836b0b	pending		none
 dl-physicist	physicist	基础	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-315	col-family-742b27454919b5e1	pending	cet4 cet6 gk	none
-dl-impulse	impulse	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-315	col-family-d490624d0f219289	pending	cet6	none
 dl-magnetic	magnetic	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-315	col-family-ed05dd4d068fc00d	pending	cet4 cet6	none
 dl-inertia	inertia	六级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-315	col-unit-315	pending	cet6	none
 dl-momentum	momentum	六级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-315	col-unit-315	pending	cet6	none
@@ -7376,6 +7370,7 @@ dl-mechanics	mechanics	四级	col-properties-and-systems	col-properties-and-syst
 dl-optical	optical	六级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-315	col-family-36de516cc97cb4f6	pending	cet4 cet6	none
 dl-force	force	基础	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-315	col-family-32500d7500ce0755	pending	cet4 cet6 gk zk	none
 dl-dynamics	dynamics	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-315	col-family-73c76d56fd404200	pending		none
+dl-relativity	relativity	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-315	col-unit-315	pending	cet4 cet6	none
 dl-chemist	chemist	基础	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-316	col-family-de0152f952776f09	pending	cet4 cet6 gk	none
 dl-soluble	soluble	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-316	col-family-b86c3099a561ffe0	pending	cet4 cet6	none
 dl-solvent	solvent	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-316	col-family-b86c3099a561ffe0	pending		none
@@ -7396,7 +7391,6 @@ dl-radium	radium	基础	col-properties-and-systems	col-properties-and-systems-sc
 dl-molecule	molecule	六级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-317	col-family-cd282cd375dcc40a	pending	cet4 cet6	none
 dl-nucleus	nucleus	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-317	col-family-901ad244ed23ebc2	pending	cet4 cet6	none
 dl-atomic	atomic	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-317	col-family-1bf521836de96e75	pending	cet4	none
-dl-bead	bead	六级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-317	col-unit-317	pending	cet6	none
 dl-molecular	molecular	六级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-317	col-family-cd282cd375dcc40a	pending	cet6	none
 dl-element	element	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-317	col-family-445929267209c034	pending	cet4 cet6	none
 dl-atom	atom	基础	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-317	col-family-1bf521836de96e75	pending	cet4 cet6 gk	none
@@ -7410,6 +7404,7 @@ dl-sodium	sodium	六级	col-properties-and-systems	col-properties-and-systems-sc
 dl-sulfur	sulfur	六级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-317	col-family-7e6da33aec6669e9	pending		none
 dl-sulphur	sulphur	六级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-317	col-family-7e6da33aec6669e9	pending	cet4 cet6	none
 dl-uranium	uranium	六级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-317	col-unit-317	pending	cet6	none
+dl-particle	particle	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-317	col-unit-317	pending	cet4 cet6	none
 dl-fountain	fountain	基础	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-318	col-unit-318	pending	cet4 cet6 gk	none
 dl-watertight	watertight	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-318	col-unit-318	pending	cet6	none
 dl-foam	foam	六级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-318	col-unit-318	pending	cet6	none
@@ -7452,12 +7447,12 @@ dl-generator	generator	四级	col-properties-and-systems	col-properties-and-syst
 dl-insulator	insulator	六级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-320	col-family-62045c90ca1b0855	pending	cet6	none
 dl-electric	electric	基础	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-320	col-family-ae80c184961f8640	pending	cet4 cet6 gk zk	none
 dl-electrical	electrical	基础	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-320	col-family-ae80c184961f8640	pending	cet4 cet6 gk	none
-dl-telegram	telegram	基础	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-320	col-unit-320	pending	cet4 cet6 gk	none
 dl-telegraph	telegraph	基础	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-320	col-unit-320	pending	cet4 cet6 gk	none
 dl-cable	cable	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-320	col-unit-320	pending	cet4 cet6	none
 dl-volt	volt	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-320	col-family-6aafbd2b3f430155	pending	cet4 cet6	none
 dl-voltage	voltage	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-320	col-family-6aafbd2b3f430155	pending	cet4 cet6	none
 dl-circuit	circuit	基础	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-320	col-unit-320	pending	cet4 cet6 gk	none
+dl-electricity	electricity	基础	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-320	col-family-ae80c184961f8640	pending	cet4 cet6 gk	none
 dl-firewood	firewood	基础	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-321	col-family-dc9f28b12dd1818e	pending	gk	none
 dl-boiler	boiler	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-321	col-family-9a692cc5ecc3c159	pending	cet6	none
 dl-furnace	furnace	四级	col-properties-and-systems	col-properties-and-systems-scene-4	col-unit-321	col-unit-321	pending	cet4 cet6	none
@@ -7496,6 +7491,8 @@ dl-automation	automation	四级	col-properties-and-systems	col-properties-and-sy
 dl-query	query	六级	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-323	col-unit-323	pending		none
 dl-output	output	基础	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-323	col-unit-323	pending	cet4 cet6 gk	none
 dl-process	process	基础	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-323	col-family-19ed40bf62c399b8	pending	cet4 cet6 gk	none
+dl-emulation	emulation	六级	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-323	col-family-a9dcfd67af33d280	pending		none
+dl-simulate	simulate	六级	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-323	col-family-b9efe3955cb8a70c	pending	cet6	none
 dl-channel	channel	基础	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-324	col-unit-324	pending	cet4 cet6 gk	none
 dl-phone	phone	基础	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-324	col-family-7339725159893c57	pending	cet4 zk	none
 dl-telecommunications	telecommunications	四级	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-324	col-unit-324	pending		none
@@ -7529,6 +7526,8 @@ dl-technical	technical	基础	col-properties-and-systems	col-properties-and-syst
 dl-advanced	advanced	四级	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-326	col-family-e40dfff1a71eb7ba	pending	cet4	none
 dl-high-tech	high-tech	四级	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-326	col-unit-326	pending		none
 dl-technological	technological	四级	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-326	col-family-e91fadf24f78c081	pending		none
+dl-prototype	prototype	六级	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-326	col-unit-326	pending	cet6	none
+dl-tech	tech	四级	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-326	col-family-e91fadf24f78c081	pending		none
 dl-primitive	primitive	基础	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-327	col-unit-327	pending	cet4 cet6 gk	none
 dl-systematic	systematic	基础	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-327	col-family-bbc5e661e106c6dc	pending	cet4 cet6 gk	none
 dl-underlie	underlie	六级	col-properties-and-systems	col-properties-and-systems-scene-5	col-unit-327	col-family-dc602477f692b688	pending		none
@@ -7692,6 +7691,7 @@ dl-fluctuate	fluctuate	四级	col-properties-and-systems	col-properties-and-syst
 dl-fluctuation	fluctuation	四级	col-properties-and-systems	col-properties-and-systems-scene-6	col-unit-332	col-family-7830d5121c5f37fb	pending	cet6	none
 dl-phase	phase	四级	col-properties-and-systems	col-properties-and-systems-scene-6	col-unit-332	col-unit-332	pending	cet4 cet6	none
 dl-increasingly	increasingly	四级	col-properties-and-systems	col-properties-and-systems-scene-6	col-unit-332	col-family-e20a548f23fa36bc	pending	cet4 cet6	none
+dl-develop	develop	基础	col-properties-and-systems	col-properties-and-systems-scene-6	col-unit-332	col-family-947726dd63187532	pending	gk zk	none
 dl-preservation	preservation	四级	col-properties-and-systems	col-properties-and-systems-scene-6	col-unit-333	col-family-1daf82f62247f3a1	pending	cet6	none
 dl-defend	defend	基础	col-properties-and-systems	col-properties-and-systems-scene-6	col-unit-333	col-family-ff1f017072ccd92f	pending	cet4 cet6 gk	none
 dl-maintenance	maintenance	四级	col-properties-and-systems	col-properties-and-systems-scene-6	col-unit-333	col-family-91bb720d0df35005	pending	cet4 cet6	none
@@ -7790,10 +7790,8 @@ dl-october	october	基础	col-connecting-language	col-connecting-language-scene-
 dl-september	september	基础	col-connecting-language	col-connecting-language-scene-1	col-unit-337	col-unit-337	pending	gk zk	none
 dl-calendar	calendar	四级	col-connecting-language	col-connecting-language-scene-1	col-unit-337	col-unit-337	pending	cet4 cet6	none
 dl-monthly	monthly	四级	col-connecting-language	col-connecting-language-scene-1	col-unit-337	col-family-a5c7d1719e284f2c	pending	cet4	none
-dl-periodic	periodic	四级	col-connecting-language	col-connecting-language-scene-1	col-unit-337	col-family-514cb13f603464f9	pending	cet6	none
 dl-quarterly	quarterly	四级	col-connecting-language	col-connecting-language-scene-1	col-unit-337	col-family-16b60e9de6072d0e	pending	cet4 cet6	none
 dl-annual	annual	基础	col-connecting-language	col-connecting-language-scene-1	col-unit-337	col-unit-337	pending	cet4 gk	none
-dl-weekly	weekly	基础	col-connecting-language	col-connecting-language-scene-1	col-unit-337	col-family-6df37daaa46ce714	pending	cet4 cet6 gk	none
 dl-weekend	weekend	基础	col-connecting-language	col-connecting-language-scene-1	col-unit-338	col-family-6df37daaa46ce714	pending	gk zk	none
 dl-autumn	autumn	基础	col-connecting-language	col-connecting-language-scene-1	col-unit-338	col-unit-338	pending	gk zk	none
 dl-seasonal	seasonal	四级	col-connecting-language	col-connecting-language-scene-1	col-unit-338	col-family-8f8e24f65c57e9d5	pending		none
@@ -7886,7 +7884,6 @@ dl-henceforth	henceforth	六级	col-connecting-language	col-connecting-language-
 dl-everyday	everyday	基础	col-connecting-language	col-connecting-language-scene-1	col-unit-342	col-family-66a424a9a958b152	pending	cet4 gk zk	none
 dl-occasional	occasional	四级	col-connecting-language	col-connecting-language-scene-1	col-unit-342	col-family-99fd0b148570ac97	pending	cet4 cet6	none
 dl-habitual	habitual	四级	col-connecting-language	col-connecting-language-scene-1	col-unit-342	col-family-09aee23b1fd4f638	pending	cet4 cet6	none
-dl-reshuffle	reshuffle	六级	col-connecting-language	col-connecting-language-scene-1	col-unit-342	col-unit-342	pending		none
 dl-reuse	reuse	基础	col-connecting-language	col-connecting-language-scene-1	col-unit-342	col-family-a3b142af6e97cfc3	pending	gk	none
 dl-repeat	repeat	基础	col-connecting-language	col-connecting-language-scene-1	col-unit-342	col-family-25e2b6b106523880	pending	cet4 cet6 gk zk	none
 dl-incidentally	incidentally	四级	col-connecting-language	col-connecting-language-scene-1	col-unit-342	col-family-d4191834714542dc	pending	cet6	none
@@ -7913,6 +7910,8 @@ dl-occasionally	occasionally	四级	col-connecting-language	col-connecting-langu
 dl-oftentimes	oftentimes	四级	col-connecting-language	col-connecting-language-scene-1	col-unit-342	col-family-93c68148f4acfe0d	pending		none
 dl-rarely	rarely	四级	col-connecting-language	col-connecting-language-scene-1	col-unit-342	col-family-50270c12c086cb36	pending	cet4 cet6	none
 dl-repeatedly	repeatedly	四级	col-connecting-language	col-connecting-language-scene-1	col-unit-342	col-family-25e2b6b106523880	pending	cet4 cet6	none
+dl-periodic	periodic	四级	col-connecting-language	col-connecting-language-scene-1	col-unit-342	col-family-514cb13f603464f9	pending	cet6	none
+dl-weekly	weekly	基础	col-connecting-language	col-connecting-language-scene-1	col-unit-342	col-family-6df37daaa46ce714	pending	cet4 cet6 gk	none
 dl-retarded	retarded	六级	col-connecting-language	col-connecting-language-scene-1	col-unit-343	col-unit-343	pending		none
 dl-transient	transient	六级	col-connecting-language	col-connecting-language-scene-1	col-unit-343	col-unit-343	pending	cet6	none
 dl-alarm	alarm	基础	col-connecting-language	col-connecting-language-scene-1	col-unit-343	col-unit-343	pending	cet4 gk	none
@@ -8031,7 +8030,8 @@ dl-upper	upper	基础	col-connecting-language	col-connecting-language-scene-2	co
 dl-upstairs	upstairs	基础	col-connecting-language	col-connecting-language-scene-2	col-unit-347	col-unit-347	pending	cet4 cet6 gk zk	none
 dl-within	within	基础	col-connecting-language	col-connecting-language-scene-2	col-unit-347	col-unit-347	pending	cet4 cet6 gk	none
 dl-atop	atop	四级	col-connecting-language	col-connecting-language-scene-2	col-unit-347	col-unit-347	pending		none
-dl-backyard	backyard	四级	col-connecting-language	col-connecting-language-scene-2	col-unit-348	col-family-3c482346f3750276	pending		none
+dl-outdoor	outdoor	四级	col-connecting-language	col-connecting-language-scene-2	col-unit-347	col-family-7f472b2f2983102a	pending	cet4 cet6	none
+dl-outdoors	outdoors	基础	col-connecting-language	col-connecting-language-scene-2	col-unit-347	col-family-7f472b2f2983102a	pending	cet4 cet6 gk	none
 dl-advance	advance	基础	col-connecting-language	col-connecting-language-scene-2	col-unit-348	col-family-e40dfff1a71eb7ba	pending	cet4 cet6 gk	none
 dl-back	back	基础	col-connecting-language	col-connecting-language-scene-2	col-unit-348	col-family-3c482346f3750276	pending	gk zk	none
 dl-backward	backward	基础	col-connecting-language	col-connecting-language-scene-2	col-unit-348	col-family-47823b565d4a696e	pending	cet4 gk	none
@@ -8165,6 +8165,8 @@ dl-mostly	mostly	四级	col-connecting-language	col-connecting-language-scene-3	
 dl-scarcely	scarcely	四级	col-connecting-language	col-connecting-language-scene-3	col-unit-352	col-family-c8ee5930e84539c7	pending	cet4 cet6	none
 dl-range	range	基础	col-connecting-language	col-connecting-language-scene-3	col-unit-352	col-unit-352	pending	cet4 cet6 gk	none
 dl-domain	domain	六级	col-connecting-language	col-connecting-language-scene-3	col-unit-352	col-unit-352	pending	cet6	none
+dl-extreme	extreme	基础	col-connecting-language	col-connecting-language-scene-3	col-unit-352	col-family-3393b41eeeea1c11	pending	cet4 cet6 gk	none
+dl-substantial	substantial	四级	col-connecting-language	col-connecting-language-scene-3	col-unit-352	col-family-943ae60b331ded4a	pending	cet4 cet6	none
 dl-indeed	indeed	基础	col-connecting-language	col-connecting-language-scene-3	col-unit-353	col-unit-353	pending	cet4 cet6 gk	none
 dl-barely	barely	四级	col-connecting-language	col-connecting-language-scene-3	col-unit-353	col-family-9b828d53402d6e33	pending	cet4 cet6	none
 dl-spontaneous	spontaneous	四级	col-connecting-language	col-connecting-language-scene-3	col-unit-353	col-family-0fd19d4493362e55	pending	cet4 cet6	none
@@ -8190,7 +8192,6 @@ dl-consequently	consequently	四级	col-connecting-language	col-connecting-langu
 dl-owing to	owing to	四级	col-connecting-language	col-connecting-language-scene-3	col-unit-354	col-unit-354	pending		none
 dl-thereby	thereby	四级	col-connecting-language	col-connecting-language-scene-3	col-unit-354	col-unit-354	pending	cet4 cet6	none
 dl-since	since	基础	col-connecting-language	col-connecting-language-scene-3	col-unit-354	col-unit-354	pending	gk zk	none
-dl-unlike	unlike	基础	col-connecting-language	col-connecting-language-scene-3	col-unit-355	col-unit-355	pending	cet4 cet6 gk	none
 dl-although	although	基础	col-connecting-language	col-connecting-language-scene-3	col-unit-355	col-unit-355	pending	cet4 gk zk	none
 dl-yet	yet	基础	col-connecting-language	col-connecting-language-scene-3	col-unit-355	col-unit-355	pending	gk zk	none
 dl-concession	concession	六级	col-connecting-language	col-connecting-language-scene-3	col-unit-355	cede-withdraw	pending	cet6	none
@@ -8198,7 +8199,6 @@ dl-overturn	overturn	六级	col-connecting-language	col-connecting-language-scen
 dl-roundabout	roundabout	基础	col-connecting-language	col-connecting-language-scene-3	col-unit-355	col-unit-355	pending	cet6 gk	none
 dl-redirect	redirect	基础	col-connecting-language	col-connecting-language-scene-3	col-unit-355	col-unit-355	pending	gk	none
 dl-despite	despite	四级	col-connecting-language	col-connecting-language-scene-3	col-unit-355	col-unit-355	pending	cet4 cet6	none
-dl-versus	versus	四级	col-connecting-language	col-connecting-language-scene-3	col-unit-355	col-unit-355	pending	cet6	none
 dl-convertible	convertible	四级	col-connecting-language	col-connecting-language-scene-3	col-unit-355	col-family-c47579671ec3e9f3	pending		none
 dl-inversion	inversion	六级	col-connecting-language	col-connecting-language-scene-3	col-unit-355	col-family-6e77e1227ec256cf	pending		none
 dl-invert	invert	六级	col-connecting-language	col-connecting-language-scene-3	col-unit-355	col-family-6e77e1227ec256cf	pending	cet6	none
@@ -8281,7 +8281,6 @@ dl-whom	whom	基础	col-connecting-language	col-connecting-language-scene-4	col-
 dl-cue	cue	四级	col-connecting-language	col-connecting-language-scene-4	col-unit-359	col-unit-359	pending	cet4 cet6	none
 dl-whoever	whoever	四级	col-connecting-language	col-connecting-language-scene-4	col-unit-359	col-family-6ed0337140bd32b4	pending	cet4 cet6	none
 dl-imply	imply	四级	col-connecting-language	col-connecting-language-scene-4	col-unit-359	col-family-c3b290f1c5ba865d	pending	cet4 cet6	none
-dl-exponent	exponent	六级	col-connecting-language	col-connecting-language-scene-4	col-unit-359	col-unit-359	pending		none
 dl-anybody	anybody	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-359	col-family-d6a7cd2a7371b1a1	pending	gk zk	none
 dl-anyone	anyone	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-359	col-family-d6a7cd2a7371b1a1	pending	cet4 gk zk	none
 dl-anything	anything	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-359	col-family-d6a7cd2a7371b1a1	pending	gk zk	none
@@ -8320,7 +8319,6 @@ dl-thirteen	thirteen	基础	col-connecting-language	col-connecting-language-scen
 dl-thirty	thirty	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-362	col-family-8b5b9db0c13db242	pending	gk zk	none
 dl-sixty	sixty	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-362	col-family-44778d82365e4af6	pending	cet4 cet6 gk zk	none
 dl-trillion	trillion	六级	col-connecting-language	col-connecting-language-scene-4	col-unit-362	col-unit-362	pending		none
-dl-elementary	elementary	四级	col-connecting-language	col-connecting-language-scene-4	col-unit-362	col-family-445929267209c034	pending	cet4 cet6	none
 dl-eight	eight	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-362	col-family-c195d2d875623436	pending	gk zk	none
 dl-eighth	eighth	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-362	col-family-c195d2d875623436	pending	gk zk	none
 dl-eighty	eighty	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-362	col-family-c195d2d875623436	pending	cet4 gk zk	none
@@ -8368,6 +8366,8 @@ dl-aboard	aboard	基础	col-connecting-language	col-connecting-language-scene-4	
 dl-off	off	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-363	col-unit-363	pending	gk zk	none
 dl-against	against	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-363	col-unit-363	pending	cet4 gk zk	none
 dl-considering	considering	四级	col-connecting-language	col-connecting-language-scene-4	col-unit-363	consider	pending		none
+dl-irrespective	irrespective	六级	col-connecting-language	col-connecting-language-scene-4	col-unit-363	col-unit-363	pending	cet6	none
+dl-regardless	regardless	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-363	col-family-fe099a0620ce9759	pending	cet4 cet6 gk	none
 dl-cheers	cheers	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-364	col-unit-364	pending	gk	none
 dl-hooray	hooray	基础	col-connecting-language	col-connecting-language-scene-4	col-unit-364	col-unit-364	pending	gk	none
 dl-yeah	yeah	四级	col-connecting-language	col-connecting-language-scene-4	col-unit-364	col-family-8a798890fe938171	pending		none

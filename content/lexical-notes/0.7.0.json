@@ -52,10 +52,10 @@
   },
   "die": {
     "forms": [
-      "dying",
-      "dies",
-      "died",
-      "dice（骰子义复数）"
+      "过去式和过去分词 died",
+      "现在分词 dying",
+      "第三人称单数 dies",
+      "复数 dice（骰子义）"
     ]
   },
   "ageing": {
@@ -187,7 +187,7 @@
   },
   "fight": {
     "forms": [
-      "过去式和过去分词都是 fought。"
+      "过去式和过去分词 fought"
     ]
   },
   "honour": {
@@ -200,7 +200,7 @@
   },
   "meet": {
     "forms": [
-      "过去式和过去分词都是 met。"
+      "过去式和过去分词 met"
     ]
   },
   "programme": {
@@ -383,7 +383,8 @@
   },
   "jar": {
     "forms": [
-      "动词过去式和过去分词 jarred，现在分词 jarring。"
+      "过去式和过去分词 jarred",
+      "现在分词 jarring"
     ],
     "additionalSenses": [
       {
@@ -409,7 +410,8 @@
         "form": "jewellery",
         "note": "对应的英式拼写。"
       }
-    ]
+    ],
+    "usageNote": "在美式英语中通常用作不可数名词。说一件首饰可用 a piece of jewelry。"
   },
   "polish": {
     "additionalSenses": [
@@ -434,8 +436,8 @@
   },
   "sew": {
     "forms": [
-      "sewed",
-      "sewn"
+      "过去式 sewed",
+      "过去分词 sewn 或 sewed"
     ]
   },
   "stocking": {
@@ -468,7 +470,7 @@
   },
   "sweep": {
     "forms": [
-      "swept"
+      "过去式和过去分词 swept"
     ]
   },
   "t-shirt": {
@@ -533,9 +535,8 @@
   },
   "knit": {
     "forms": [
-      "knit",
-      "knitted",
-      "knitting"
+      "过去式和过去分词 knitted 或 knit",
+      "现在分词 knitting"
     ]
   },
   "landlady": {
@@ -654,6 +655,10 @@
       {
         "pos": "v.",
         "meaning": "使卡住；一起即兴演奏"
+      },
+      {
+        "pos": "v.",
+        "meaning": "挤进；塞满"
       }
     ],
     "audioPhonemes": [
@@ -727,6 +732,10 @@
         "pos": "n.",
         "meaning": "订书钉",
         "ipa": "/ˈsteɪpəl/"
+      },
+      {
+        "pos": "adj.",
+        "meaning": "主要的；基本的"
       }
     ]
   },
@@ -740,14 +749,13 @@
   },
   "hear": {
     "forms": [
-      "过去式和过去分词都是 heard。"
+      "过去式和过去分词 heard"
     ]
   },
   "shine": {
     "forms": [
-      "shone",
-      "shined",
-      "shining"
+      "过去式和过去分词 shone 或 shined",
+      "现在分词 shining"
     ]
   },
   "smile": {
@@ -773,6 +781,10 @@
         "pos": "adj.",
         "meaning": "健全的；可靠的",
         "ipa": "/saʊnd/"
+      },
+      {
+        "pos": "v.",
+        "meaning": "（让警报等）响起"
       }
     ],
     "audioPhonemes": [
@@ -789,6 +801,10 @@
       {
         "pos": "n.",
         "meaning": "（语法）时态"
+      },
+      {
+        "pos": "v.",
+        "meaning": "（使肌肉）绷紧"
       }
     ],
     "audioPhonemes": [
@@ -801,8 +817,8 @@
   },
   "upset": {
     "forms": [
-      "upset（过去式和过去分词）",
-      "upsetting"
+      "过去式和过去分词 upset",
+      "现在分词 upsetting"
     ],
     "additionalSenses": [
       {
@@ -824,7 +840,7 @@
   },
   "weep": {
     "forms": [
-      "wept"
+      "过去式和过去分词 wept"
     ],
     "usageNote": "weep 比 cry 更常见于书面叙述。"
   },
@@ -884,7 +900,7 @@
   },
   "overhear": {
     "forms": [
-      "过去式和过去分词都是 overheard。"
+      "过去式和过去分词 overheard"
     ]
   },
   "strain": {
@@ -892,6 +908,15 @@
       {
         "pos": "n.",
         "meaning": "（生物、病原体的）品系、株"
+      },
+      {
+        "pos": "v.",
+        "meaning": "拉伤；竭力；过滤"
+      },
+      {
+        "pos": "n.",
+        "meaning": "曲调；一段旋律",
+        "note": "常用复数 strains。"
       }
     ],
     "audioPhonemes": [
@@ -928,8 +953,8 @@
       }
     ],
     "forms": [
-      "appalled",
-      "appalling"
+      "过去式和过去分词 appalled",
+      "现在分词 appalling"
     ]
   },
   "appall": {
@@ -940,8 +965,8 @@
       }
     ],
     "forms": [
-      "appalled",
-      "appalling"
+      "过去式和过去分词 appalled",
+      "现在分词 appalling"
     ]
   },
   "frown": {
@@ -977,6 +1002,11 @@
       {
         "pos": "prep.",
         "meaning": "像；如同"
+      },
+      {
+        "pos": "n.",
+        "meaning": "喜欢；爱好",
+        "note": "如 likes and dislikes。"
       }
     ],
     "audioPhonemes": [
@@ -1078,8 +1108,8 @@
       }
     ],
     "forms": [
-      "fulfilled",
-      "fulfilling"
+      "过去式和过去分词 fulfilled",
+      "现在分词 fulfilling"
     ]
   },
   "homo": {
@@ -1137,7 +1167,7 @@
   },
   "mean": {
     "forms": [
-      "meant（过去式和过去分词）"
+      "过去式和过去分词 meant"
     ],
     "additionalSenses": [
       {
@@ -1149,6 +1179,18 @@
         "meaning": "打算；意欲",
         "ipa": "/miːn/",
         "note": "mean to do 常用于表示打算做某事。"
+      },
+      {
+        "pos": "n.",
+        "meaning": "平均数；平均值",
+        "ipa": "/miːn/",
+        "note": "the arithmetic mean 指算术平均数。"
+      },
+      {
+        "pos": "adj.",
+        "meaning": "平均的",
+        "ipa": "/miːn/",
+        "note": "如 mean temperature。"
       }
     ],
     "audioPhonemes": [
@@ -1173,12 +1215,12 @@
   },
   "misunderstand": {
     "forms": [
-      "过去式和过去分词都是 misunderstood。"
+      "过去式和过去分词 misunderstood"
     ]
   },
   "self": {
     "forms": [
-      "selves"
+      "复数 selves"
     ]
   },
   "analytic": {
@@ -1386,6 +1428,11 @@
         "pos": "n.",
         "meaning": "界限；范围",
         "note": "界限义常见复数 bounds。"
+      },
+      {
+        "pos": "adj.",
+        "meaning": "受约束的；有义务的",
+        "note": "be bound by the rules 指受规则约束。"
       }
     ],
     "audioPhonemes": [
@@ -1406,6 +1453,11 @@
       {
         "pos": "adj.",
         "meaning": "尚可的；浅色的"
+      },
+      {
+        "pos": "adv.",
+        "meaning": "公平地",
+        "note": "常用 play fair。"
       }
     ],
     "audioPhonemes": [
@@ -1428,6 +1480,14 @@
       {
         "pos": "v.",
         "meaning": "对……处以罚金"
+      },
+      {
+        "pos": "adj.",
+        "meaning": "（天气）晴朗的"
+      },
+      {
+        "pos": "v.",
+        "meaning": "对……处以罚款"
       }
     ],
     "audioPhonemes": [
@@ -1440,8 +1500,8 @@
   },
   "prove": {
     "forms": [
-      "proved",
-      "proven"
+      "过去式 proved",
+      "过去分词 proved 或 proven"
     ]
   },
   "criticize": {
@@ -1708,7 +1768,8 @@
       "ɪ",
       "s",
       "."
-    ]
+    ],
+    "usageNote": "动词 miss 可接名词、代词或动名词，如 miss seeing a friend。作称呼时首字母大写。"
   },
   "practise": {
     "variants": [
@@ -1741,8 +1802,8 @@
   },
   "sow": {
     "forms": [
-      "sowed",
-      "sown（过去分词，也可用 sowed）"
+      "过去式 sowed",
+      "过去分词 sown 或 sowed"
     ],
     "additionalSenses": [
       {
@@ -1760,7 +1821,7 @@
   },
   "win": {
     "forms": [
-      "won",
+      "过去式和过去分词 won",
       "现在分词 winning"
     ]
   },
@@ -1888,18 +1949,24 @@
   },
   "flee": {
     "forms": [
-      "过去式和过去分词都是 fled。"
+      "过去式和过去分词 fled"
     ]
   },
   "fly": {
     "forms": [
-      "动词过去式 flew，过去分词 flown。",
-      "flies 是动词第三人称单数，也是名词苍蝇的复数。"
+      "过去式 flew",
+      "过去分词 flown",
+      "第三人称单数 flies",
+      "复数 flies"
     ],
     "additionalSenses": [
       {
         "pos": "n.",
         "meaning": "苍蝇"
+      },
+      {
+        "pos": "v.",
+        "meaning": "乘飞机旅行；驾驶飞机"
       }
     ],
     "audioPhonemes": [
@@ -1912,7 +1979,7 @@
   },
   "lead": {
     "forms": [
-      "动词过去式和过去分词 led /led/。"
+      "过去式和过去分词 led /led/"
     ],
     "additionalSenses": [
       {
@@ -1937,8 +2004,8 @@
   },
   "sink": {
     "forms": [
-      "sank",
-      "sunk"
+      "过去式 sank",
+      "过去分词 sunk"
     ],
     "additionalSenses": [
       {
@@ -1949,42 +2016,53 @@
   },
   "sit": {
     "forms": [
-      "sat",
+      "过去式和过去分词 sat",
       "现在分词 sitting"
     ]
   },
   "speed": {
     "forms": [
-      "sped",
-      "speeded"
+      "过去式和过去分词 sped 或 speeded"
     ]
   },
   "spin": {
     "forms": [
-      "spun"
+      "过去式和过去分词 spun",
+      "现在分词 spinning"
     ]
   },
   "spring": {
     "forms": [
-      "sprang",
-      "sprung"
+      "过去式 sprang",
+      "过去分词 sprung"
+    ],
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "春天；弹簧；泉水"
+      }
     ]
   },
   "stand": {
     "forms": [
-      "stood"
+      "过去式和过去分词 stood"
     ],
     "additionalSenses": [
       {
         "pos": "v.",
-        "meaning": "忍受，容忍，如 can't stand the noise"
+        "meaning": "容忍；经受",
+        "note": "常用 can’t stand 表示难以忍受。"
+      },
+      {
+        "pos": "n.",
+        "meaning": "摊位；立场；支架"
       }
     ]
   },
   "throw": {
     "forms": [
-      "threw",
-      "thrown"
+      "过去式 threw",
+      "过去分词 thrown"
     ]
   },
   "dart": {
@@ -2065,8 +2143,8 @@
   },
   "broadcast": {
     "forms": [
-      "broadcast（过去式、过去分词）",
-      "broadcasting"
+      "过去式和过去分词 broadcast",
+      "现在分词 broadcasting"
     ]
   },
   "present": {
@@ -2097,12 +2175,13 @@
   },
   "send": {
     "forms": [
-      "sent"
+      "过去式和过去分词 sent"
     ]
   },
   "strike": {
     "forms": [
-      "struck"
+      "过去式 struck",
+      "过去分词 struck 或 stricken"
     ],
     "additionalSenses": [
       {
@@ -2140,7 +2219,7 @@
   },
   "catch": {
     "forms": [
-      "过去式和过去分词都是 caught。"
+      "过去式和过去分词 caught"
     ]
   },
   "check": {
@@ -2148,6 +2227,10 @@
       {
         "pos": "n.",
         "meaning": "支票（美式）；餐馆账单（美式）"
+      },
+      {
+        "pos": "n.",
+        "meaning": "检查；核对"
       }
     ],
     "variants": [
@@ -2199,29 +2282,30 @@
   },
   "dig": {
     "forms": [
-      "过去式和过去分词都是 dug。"
+      "过去式和过去分词 dug"
     ]
   },
   "hang": {
     "forms": [
-      "hung（悬挂义过去式、过去分词）",
-      "hanged（绞刑义过去式、过去分词）"
+      "过去式和过去分词 hung 或 hanged",
+      "悬挂义用 hung，绞刑义用 hanged。"
     ]
   },
   "hide": {
     "forms": [
-      "过去式是 hid，过去分词是 hidden。"
+      "过去式 hid",
+      "过去分词 hidden"
     ]
   },
   "hold": {
     "forms": [
-      "过去式和过去分词都是 held。"
+      "过去式和过去分词 held"
     ]
   },
   "lay": {
     "forms": [
-      "laid（放置义过去式、过去分词）",
-      "laying"
+      "过去式和过去分词 laid",
+      "现在分词 laying"
     ],
     "additionalSenses": [
       {
@@ -2233,7 +2317,7 @@
   },
   "lose": {
     "forms": [
-      "过去式和过去分词都是 lost。"
+      "过去式和过去分词 lost"
     ]
   },
   "press": {
@@ -2241,6 +2325,10 @@
       {
         "pos": "n.",
         "meaning": "新闻媒体；印刷机；压机"
+      },
+      {
+        "pos": "v.",
+        "meaning": "催促；敦促"
       }
     ],
     "audioPhonemes": [
@@ -2253,13 +2341,13 @@
   },
   "shake": {
     "forms": [
-      "shook",
-      "shaken"
+      "过去式 shook",
+      "过去分词 shaken"
     ]
   },
   "stick": {
     "forms": [
-      "stuck（过去式和过去分词）"
+      "过去式和过去分词 stuck"
     ],
     "additionalSenses": [
       {
@@ -2287,6 +2375,10 @@
         "pos": "n.",
         "meaning": "商店（尤指美式用法）；储备",
         "ipa": "/stɔːr/"
+      },
+      {
+        "pos": "n.",
+        "meaning": "储藏处；仓库"
       }
     ],
     "audioPhonemes": [
@@ -2300,7 +2392,7 @@
   },
   "bind": {
     "forms": [
-      "过去式和过去分词都是 bound。"
+      "过去式和过去分词 bound"
     ]
   },
   "hack": {
@@ -2383,7 +2475,7 @@
   },
   "fling": {
     "forms": [
-      "过去式和过去分词都是 flung。"
+      "过去式和过去分词 flung"
     ]
   },
   "become": {
@@ -2398,7 +2490,7 @@
   },
   "burst": {
     "forms": [
-      "过去式和过去分词都是 burst。"
+      "过去式和过去分词 burst"
     ],
     "audioPhonemes": [
       "b",
@@ -2467,14 +2559,14 @@
   },
   "split": {
     "forms": [
-      "split（过去式、过去分词）",
-      "splitting"
+      "过去式和过去分词 split",
+      "现在分词 splitting"
     ]
   },
   "tear": {
     "forms": [
-      "tore",
-      "torn"
+      "过去式 tore",
+      "过去分词 torn"
     ],
     "additionalSenses": [
       {
@@ -2547,8 +2639,8 @@
   },
   "shed": {
     "forms": [
-      "shed（过去式、过去分词）",
-      "shedding"
+      "过去式和过去分词 shed",
+      "现在分词 shedding"
     ],
     "additionalSenses": [
       {
@@ -2558,26 +2650,30 @@
       {
         "pos": "v.",
         "meaning": "流出（眼泪等），去除（负担等）"
+      },
+      {
+        "pos": "n.",
+        "meaning": "棚屋；小屋"
       }
     ]
   },
   "transplant": {
     "additionalSenses": [
       {
-        "pos": "v.",
-        "meaning": "移植；移栽",
-        "ipa": "/trænsˈplænt/"
+        "pos": "n.",
+        "meaning": "移植物；移植手术",
+        "ipa": "/ˈtrænsplænt/"
       }
     ],
     "audioPhonemes": [
       "t",
       "ɹ",
-      "ˈ",
       "æ",
       "n",
       "s",
       "p",
       "l",
+      "ˈ",
       "æ",
       "n",
       "t",
@@ -2624,7 +2720,7 @@
   },
   "rewind": {
     "forms": [
-      "过去式和过去分词都是 rewound。"
+      "过去式和过去分词 rewound"
     ]
   },
   "tire": {
@@ -2744,8 +2840,8 @@
   },
   "instal": {
     "forms": [
-      "installed",
-      "installing"
+      "过去式和过去分词 installed",
+      "现在分词 installing"
     ],
     "variants": [
       {
@@ -2764,7 +2860,7 @@
     ]
   },
   "installation": {
-    "usageNote": "名词拼写保留两个 l。"
+    "usageNote": "表示安装过程或安装费时，名词 installation 都保留两个 l。"
   },
   "mount": {
     "additionalSenses": [
@@ -2790,7 +2886,7 @@
   },
   "storey": {
     "forms": [
-      "storeys"
+      "复数 storeys"
     ],
     "variants": [
       {
@@ -2801,17 +2897,25 @@
   },
   "lie": {
     "forms": [
-      "躺、位于义的过去式 lay，过去分词 lain，现在分词 lying。",
-      "说谎义的过去式和过去分词 lied，现在分词 lying。"
+      "过去式 lay 或 lied",
+      "过去分词 lain 或 lied",
+      "现在分词 lying",
+      "躺、位于义用 lay 和 lain。说谎义的过去式和过去分词均为 lied。"
     ],
     "additionalSenses": [
       {
         "pos": "v.",
-        "meaning": "说谎；位于"
+        "meaning": "说谎",
+        "note": "过去式和过去分词都是 lied。"
       },
       {
         "pos": "n.",
         "meaning": "谎话"
+      },
+      {
+        "pos": "v.",
+        "meaning": "位于；在于",
+        "note": "与躺卧义的词形相同，过去式 lay，过去分词 lain。"
       }
     ],
     "audioPhonemes": [
@@ -2823,7 +2927,7 @@
   },
   "spit": {
     "forms": [
-      "spat"
+      "过去式和过去分词 spat 或 spit"
     ],
     "usageNote": "过去式和过去分词常用 spat，美式英语也可用 spit。"
   },
@@ -2864,8 +2968,7 @@
   },
   "nucleus": {
     "forms": [
-      "nuclei",
-      "nucleuses"
+      "复数 nuclei 或 nucleuses"
     ],
     "additionalSenses": [
       {
@@ -2917,6 +3020,10 @@
       {
         "pos": "n.",
         "meaning": "其余的部分或人，通常写 the rest"
+      },
+      {
+        "pos": "v.",
+        "meaning": "休息；倚靠"
       }
     ],
     "audioPhonemes": [
@@ -2982,7 +3089,8 @@
       "2": {
         "synthesisText": "[[sˌɪɡəɹˈɛt]] smoke drifted into the stairwell through an open door."
       }
-    }
+    },
+    "usageNote": "这种拼写较少见，通常写作 cigarette。"
   },
   "complication": {
     "additionalSenses": [
@@ -3114,12 +3222,12 @@
   },
   "goose": {
     "forms": [
-      "geese"
+      "复数 geese"
     ]
   },
   "ox": {
     "forms": [
-      "oxen"
+      "复数 oxen"
     ]
   },
   "dove": {
@@ -3140,8 +3248,8 @@
   },
   "stem": {
     "forms": [
-      "stemmed",
-      "stemming"
+      "过去式和过去分词 stemmed",
+      "现在分词 stemming"
     ],
     "additionalSenses": [
       {
@@ -3188,6 +3296,14 @@
       {
         "pos": "pron.",
         "meaning": "我的（东西）"
+      },
+      {
+        "pos": "n.",
+        "meaning": "地雷；水雷"
+      },
+      {
+        "pos": "v.",
+        "meaning": "开采（矿物）；挖掘（数据）"
       }
     ],
     "audioPhonemes": [
@@ -3279,9 +3395,9 @@
   },
   "tropic": {
     "forms": [
-      "tropics"
+      "复数 tropics"
     ],
-    "usageNote": "the tropics 指南、北回归线之间的热带地区。"
+    "usageNote": "the tropics 指热带地区。the Tropic of Cancer 指北回归线，the Tropic of Capricorn 指南回归线。"
   },
   "snow": {
     "additionalSenses": [
@@ -3293,7 +3409,7 @@
   },
   "wind": {
     "forms": [
-      "wound（缠绕等动词义）"
+      "过去式和过去分词 wound /waʊnd/（缠绕等动词义）"
     ],
     "additionalSenses": [
       {
@@ -3404,13 +3520,13 @@
   "spokesman": {
     "usageNote": "不特指性别时常用 spokesperson，指女性可用 spokeswoman。",
     "forms": [
-      "spokesmen"
+      "复数 spokesmen"
     ]
   },
   "spokeswoman": {
     "usageNote": "不特指性别时常用 spokesperson，指男性可用 spokesman。",
     "forms": [
-      "spokeswomen"
+      "复数 spokeswomen"
     ]
   },
   "speciality": {
@@ -3434,7 +3550,7 @@
   },
   "found": {
     "forms": [
-      "founded（创立义过去式、过去分词）"
+      "过去式和过去分词 founded（创立义）"
     ],
     "additionalSenses": [
       {
@@ -3497,7 +3613,7 @@
   },
   "memorandum": {
     "forms": [
-      "复数可写作 memoranda 或 memorandums。"
+      "复数 memoranda 或 memorandums"
     ],
     "usageNote": "单位内部备忘录也可简称 memo。"
   },
@@ -3601,6 +3717,16 @@
         "pos": "v.",
         "meaning": "发牌；经营交易",
         "note": "deal with 常表示处理或应对。"
+      },
+      {
+        "pos": "v.",
+        "meaning": "处理；应对",
+        "note": "常与 with 连用。"
+      },
+      {
+        "pos": "n.",
+        "meaning": "大量；许多",
+        "note": "a great deal of 后接不可数名词。"
       }
     ],
     "audioPhonemes": [
@@ -3828,8 +3954,8 @@
   },
   "withdraw": {
     "forms": [
-      "withdrew",
-      "withdrawn"
+      "过去式 withdrew",
+      "过去分词 withdrawn"
     ],
     "additionalSenses": [
       {
@@ -3899,8 +4025,17 @@
       {
         "pos": "v.",
         "meaning": "徒步远足，提高（价格等）"
+      },
+      {
+        "pos": "n.",
+        "meaning": "远足；徒步旅行"
+      },
+      {
+        "pos": "v.",
+        "meaning": "徒步旅行；大幅提高（价格等）"
       }
-    ]
+    ],
+    "usageNote": "价格或工资的上涨常说 a hike in prices 或 a pay hike。徒步义可说 go for a hike。"
   },
   "subsidise": {
     "variants": [
@@ -3960,8 +4095,8 @@
   },
   "steal": {
     "forms": [
-      "stole",
-      "stolen"
+      "过去式 stole",
+      "过去分词 stolen"
     ]
   },
   "authorisation": {
@@ -4374,7 +4509,7 @@
   },
   "datum": {
     "forms": [
-      "data"
+      "复数 data"
     ],
     "additionalSenses": [
       {
@@ -4465,13 +4600,13 @@
   },
   "retell": {
     "forms": [
-      "过去式和过去分词都是 retold。"
+      "过去式和过去分词 retold"
     ]
   },
   "swear": {
     "forms": [
-      "swore",
-      "sworn"
+      "过去式 swore",
+      "过去分词 sworn"
     ],
     "additionalSenses": [
       {
@@ -4482,7 +4617,7 @@
   },
   "tell": {
     "forms": [
-      "told"
+      "过去式和过去分词 told"
     ]
   },
   "colon": {
@@ -4626,8 +4761,7 @@
   },
   "appendix": {
     "forms": [
-      "appendixes",
-      "appendices"
+      "复数 appendices 或 appendixes"
     ]
   },
   "catalogue": {
@@ -4707,6 +4841,11 @@
       {
         "pos": "v.",
         "meaning": "主办；接待"
+      },
+      {
+        "pos": "n.",
+        "meaning": "大量；许多",
+        "note": "a host of 后接复数名词。"
       }
     ],
     "audioPhonemes": [
@@ -4806,6 +4945,18 @@
       {
         "pos": "v.",
         "meaning": "发布；寄出；派驻"
+      },
+      {
+        "pos": "n.",
+        "meaning": "职位；岗位"
+      },
+      {
+        "pos": "n.",
+        "meaning": "柱；桩"
+      },
+      {
+        "pos": "n.",
+        "meaning": "（英式）邮件；邮政"
       }
     ],
     "audioPhonemes": [
@@ -4868,8 +5019,7 @@
   },
   "index": {
     "forms": [
-      "indexes",
-      "indices"
+      "复数 indexes 或 indices"
     ],
     "usageNote": "书刊索引的复数一般用 indexes。数学或技术语境也常见 indices。"
   },
@@ -5078,7 +5228,17 @@
           "."
         ]
       }
-    }
+    },
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "拉；吸引；得出（结论）；打成平手"
+      },
+      {
+        "pos": "n.",
+        "meaning": "平局；抽签"
+      }
+    ]
   },
   "fantasy": {
     "additionalSenses": [
@@ -5098,8 +5258,8 @@
   },
   "sing": {
     "forms": [
-      "sang",
-      "sung"
+      "过去式 sang",
+      "过去分词 sung"
     ]
   },
   "story": {
@@ -5473,6 +5633,14 @@
       {
         "pos": "n.",
         "meaning": "种族，通常指社会分类概念"
+      },
+      {
+        "pos": "v.",
+        "meaning": "赛跑；快速移动"
+      },
+      {
+        "pos": "n.",
+        "meaning": "竞争；角逐"
       }
     ],
     "audioPhonemes": [
@@ -5567,13 +5735,13 @@
   "sportsman": {
     "usageNote": "男女通用的运动员称呼是 athlete。",
     "forms": [
-      "sportsmen"
+      "复数 sportsmen"
     ]
   },
   "sportswoman": {
     "usageNote": "男女通用的运动员称呼是 athlete。",
     "forms": [
-      "sportswomen"
+      "复数 sportswomen"
     ]
   },
   "colour": {
@@ -5593,6 +5761,10 @@
       {
         "pos": "n.",
         "meaning": "公寓（英式英语）"
+      },
+      {
+        "pos": "adj.",
+        "meaning": "平淡的；（价格等）固定的"
       }
     ],
     "audioPhonemes": [
@@ -5610,6 +5782,10 @@
         "meaning": "反对；提出异议",
         "ipa": "/əbˈdʒekt/",
         "note": "常接 object to + 名词或动名词。"
+      },
+      {
+        "pos": "n.",
+        "meaning": "目标；（语法）宾语"
       }
     ],
     "audioPhonemes": [
@@ -5653,6 +5829,12 @@
         "meaning": "争吵；闹剧",
         "ipa": "/raʊ/",
         "note": "偏英式用法。"
+      },
+      {
+        "pos": "v.",
+        "meaning": "划船",
+        "ipa": "/roʊ/",
+        "note": "如 row a boat。"
       }
     ],
     "audioPhonemes": [
@@ -5664,7 +5846,7 @@
   },
   "string": {
     "forms": [
-      "strung（动词过去式、过去分词）"
+      "过去式和过去分词 strung"
     ]
   },
   "color": {
@@ -5754,6 +5936,10 @@
       {
         "pos": "n.",
         "meaning": "公司，尤指专业服务公司"
+      },
+      {
+        "pos": "v.",
+        "meaning": "使坚实；使稳固"
       }
     ],
     "audioPhonemes": [
@@ -5783,6 +5969,11 @@
         "pos": "adj.",
         "meaning": "身体健康的，感觉良好的",
         "ipa": "/wel/"
+      },
+      {
+        "pos": "interj.",
+        "meaning": "嗯；这个",
+        "note": "常在回答问题前用来稍作停顿。"
       }
     ],
     "audioPhonemes": [
@@ -5957,7 +6148,7 @@
   },
   "light": {
     "forms": [
-      "点亮、点燃义的过去式和过去分词为 lit 或 lighted。"
+      "过去式和过去分词 lit 或 lighted（点亮义）"
     ],
     "additionalSenses": [
       {
@@ -5971,6 +6162,10 @@
       {
         "pos": "v.",
         "meaning": "点亮；点燃"
+      },
+      {
+        "pos": "adj.",
+        "meaning": "（食物等）清淡的；（工作量）小的"
       }
     ],
     "audioPhonemes": [
@@ -6081,6 +6276,12 @@
         "pos": "v.",
         "meaning": "使问题加重；混合配制",
         "ipa": "/kəmˈpaʊnd/"
+      },
+      {
+        "pos": "adj.",
+        "meaning": "复合的；由多部分组成的",
+        "ipa": "/ˈkɑːmpaʊnd/",
+        "note": "如 a compound word。"
       }
     ]
   },
@@ -6162,8 +6363,8 @@
       }
     ],
     "forms": [
-      "distilled",
-      "distilling"
+      "过去式和过去分词 distilled",
+      "现在分词 distilling"
     ]
   },
   "distill": {
@@ -6174,8 +6375,8 @@
       }
     ],
     "forms": [
-      "distilled",
-      "distilling"
+      "过去式和过去分词 distilled",
+      "现在分词 distilling"
     ]
   },
   "sulfur": {
@@ -6310,7 +6511,7 @@
   "spacecraft": {
     "usageNote": "单数和复数都可写作 spacecraft。这个词可指载人或无人航天器。",
     "forms": [
-      "spacecraft"
+      "复数 spacecraft"
     ]
   },
   "tech": {
@@ -6318,8 +6519,7 @@
   },
   "antenna": {
     "forms": [
-      "antennas",
-      "antennae"
+      "复数 antennas 或 antennae"
     ],
     "additionalSenses": [
       {
@@ -6544,6 +6744,11 @@
         "pos": "v.",
         "meaning": "把事项记入会议纪要",
         "ipa": "/ˈmɪnɪt/"
+      },
+      {
+        "pos": "n.",
+        "meaning": "会议记录",
+        "note": "通常用复数 minutes。"
       }
     ]
   },
@@ -6557,6 +6762,10 @@
         "pos": "num.",
         "meaning": "第二（的）",
         "ipa": "/ˈsekənd/"
+      },
+      {
+        "pos": "adj.",
+        "meaning": "次要的；居第二位的"
       }
     ],
     "audioPhonemes": [
@@ -7002,6 +7211,10 @@
         "pos": "n.",
         "meaning": "拥抱"
       }
+    ],
+    "forms": [
+      "过去式和过去分词 hugged",
+      "现在分词 hugging"
     ]
   },
   "curse": {
@@ -7126,6 +7339,16 @@
     "forms": [
       "过去式 drove",
       "过去分词 driven"
+    ],
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "驾车出行；动力；驱动器"
+      },
+      {
+        "pos": "v.",
+        "meaning": "驱使；推动"
+      }
     ]
   },
   "feed": {
@@ -7175,6 +7398,12 @@
   "lean": {
     "forms": [
       "过去式与过去分词 leaned"
+    ],
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "瘦的；脂肪少的"
+      }
     ]
   },
   "lend": {
@@ -7198,6 +7427,12 @@
     "forms": [
       "过去式 rang",
       "过去分词 rung"
+    ],
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "戒指；环状物；铃声"
+      }
     ]
   },
   "rise": {
@@ -7223,6 +7458,12 @@
     "forms": [
       "过去式 showed",
       "过去分词 shown"
+    ],
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "展览；演出；节目"
+      }
     ]
   },
   "shut": {
@@ -7316,6 +7557,12 @@
   "cast": {
     "forms": [
       "过去式与过去分词 cast"
+    ],
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "全体演员；石膏固定模"
+      }
     ]
   },
   "swell": {
@@ -11352,7 +11599,14 @@
           "."
         ]
       }
-    }
+    },
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "冠词；物品",
+        "note": "英语中 a、an 和 the 都是冠词。"
+      }
+    ]
   },
   "media": {
     "exampleAudio": {
@@ -11631,7 +11885,13 @@
           "."
         ]
       }
-    }
+    },
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "社交圈；圈子"
+      }
+    ]
   },
   "comparative": {
     "exampleAudio": {
@@ -13017,6 +13277,11 @@
       {
         "pos": "v.",
         "meaning": "醒来；唤醒"
+      },
+      {
+        "pos": "v.",
+        "meaning": "醒来；叫醒",
+        "note": "过去式 woke，过去分词 woken。常与 up 连用。"
       }
     ],
     "forms": [
@@ -13029,6 +13294,14 @@
       {
         "pos": "v.",
         "meaning": "拼写；拼读"
+      },
+      {
+        "pos": "v.",
+        "meaning": "拼写；意味着"
+      },
+      {
+        "pos": "n.",
+        "meaning": "咒语；魔法"
       }
     ],
     "forms": [

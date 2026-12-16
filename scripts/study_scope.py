@@ -38,6 +38,42 @@ def load_scope(root=ROOT):
         raise ValueError('学习范围计数不一致。')
     return {'source':source,'reference':reference,'entries':entries,'official':official,'study':study}
 
+def spelling_findings(scope, cards, root=ROOT):
+    """Resolve teaching spellings without treating literature checks as signed reviews."""
+    report = read_json(Path(root)/'content/scope/spelling-findings.json')
+    if (report['studySha256'] != scope['study']['adoptedSha256']
+            or report['pdfSha256'] != scope['official']['rawSha256']):
+        raise ValueError('拼写核验所依据的范围或原始 PDF 已变化。')
+    result = {}
+    for finding in report['entries']:
+        key = finding['word']
+        entry = scope['entries'][key]
+        rows = [f"{item['recordId']}:{item['slot']}" for item in entry['evidence']]
+        heads = finding['headwords']
+        if (key in result or key in cards or not entry['required']
+                or entry['display'] != finding['sourceSpelling'] or rows != finding['sourceRows']
+                or not finding['reason'].strip() or not finding['reference'].startswith('https://')):
+            raise ValueError(f'拼写核验与当前来源不符或重复：{key}')
+        if finding['action'] == 'retain-source-only':
+            if heads or finding['variant'] or rows or not entry['tags']:
+                raise ValueError(f'保留参考原键的依据不符：{key}')
+        elif finding['action'] == 'use-existing':
+            if not heads or len(set(heads)) != len(heads) or not rows:
+                raise ValueError(f'缺少对应词目或原行：{key}')
+            for head in heads:
+                card = cards.get(head.casefold())
+                if not card or card['word'] != head:
+                    raise ValueError(f'找不到已核对的词卡：{head}')
+            alias = finding['variant']
+            if alias and not any(v['form'] == alias for head in heads
+                                 for v in cards[head.casefold()].get('variants', [])):
+                raise ValueError(f'词卡未收录已核实的异拼：{alias}')
+        else:
+            raise ValueError(f'不支持的拼写处理方式：{key}')
+        result[key] = finding
+    return result
+
+
 def build_scope(root=ROOT):
     root=Path(root);base=root/'content/scope'
     source=read_json(base/'source.json');official=read_json(base/'cet2016-source.json')
@@ -124,7 +160,7 @@ def build_scope(root=ROOT):
 
 `../scope/cet2016-records.json`记录每行、每个词形、星号、角色及页码；`scope-comparison.tsv`逐词列出来源、级别、角色和页码。变体展开明细在`../scope/normalization-queue.json`，同形词目在`../scope/homographs.json`。
 
-原PDF中的`Celsius/-cius`与`sober/-re`已查看原页，分别记录在来源观察中；机械展开产生的可疑形式保留待裁定，不擅自改写原文或视为审核通过。其余变体、同形异义、计数口径与现有非目标卡的去留同样需要裁定。
+原PDF中的`Celsius/-cius`与`sober/-re`已查看原页，分别记录在来源观察中；原栏不变，教学用形见[拼写核验](../scope/spelling-findings.json)，正式范围另行署名。其余变体、同形异义、计数口径与现有非目标卡的去留同样需要裁定。
 
 仓库仅保存词形、级别符号和定位事实；原PDF缓存于本机工具目录，不随项目再分发。此词表本身不提供词性、释义或读音，完整词卡仍需独立制作与校审。现有卡数及缺词情况见`scope.md`，正式发行条件见`release.json`。
 '''

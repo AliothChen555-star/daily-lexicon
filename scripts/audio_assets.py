@@ -53,6 +53,17 @@ def matching_opus_synthesis(entry: dict, text: str, override: list[str] | None) 
     )
 
 
+def matching_wav_synthesis(entry: dict, text: str, override: list[str] | None,
+                           phonemizer: str = 'en-us') -> bool:
+    # Early WAV rows stored actual phonemes but no dialect or explicit override field.
+    return (
+        entry.get('synthesisText') == text
+        and entry.get('phonemizer', phonemizer) == phonemizer
+        and entry.get('phonemeOverride', override) == override
+        and (override is None or entry.get('phonemes') == [override])
+    )
+
+
 def _ogg_crc_table():
     # Ogg uses the non-reflected CRC-32 polynomial 0x04c11db7.
     table = []

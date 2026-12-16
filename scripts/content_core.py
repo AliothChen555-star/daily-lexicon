@@ -4,7 +4,7 @@ import hashlib, json, re, sqlite3, tempfile, os, threading
 from datetime import datetime, timezone
 from contextlib import closing
 from functools import lru_cache
-from audio_assets import audio_duration, audio_filename, matching_opus_synthesis
+from audio_assets import audio_duration, audio_filename, matching_opus_synthesis, matching_wav_synthesis
 from delivery_artifacts import approved_artifact
 from study_scope import load_scope
 
@@ -113,6 +113,8 @@ def _inspect_card(inputs, word):
         entry = inputs['manifest'].get(name, {})
         if (not sha or sha != entry.get('sha256') or text != entry.get('text')
                 or (path.suffix == '.ogg' and not matching_opus_synthesis(
+                    entry, clip.get('synthesisText', text), clip.get('audioPhonemes')))
+                or (path.suffix == '.wav' and not matching_wav_synthesis(
                     entry, clip.get('synthesisText', text), clip.get('audioPhonemes')))):
             issues.append({'word':word['word'],'asset':asset,'issue':'audio-missing-or-changed'})
         if audio is not None:

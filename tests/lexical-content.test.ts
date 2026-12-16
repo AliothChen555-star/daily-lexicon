@@ -63,3 +63,16 @@ it('finds a verb by either explicitly listed past form',async()=>{
   expect(matchesWord(words.find(w=>w.word==='say')!,'sed')).toBe(false);
   expect(matchesWord(words.find(w=>w.word==='be')!,'were')).toBe(true);
 });
+
+it('finds confirmed spellings and inflections without indexing the source typo', async () => {
+  const { matchesWord } = await import('../src/content');
+  const get = (term: string) => words.find(w => w.word === term)!;
+  for (const [head, form] of [
+    ['connection', 'connexion'], ['throw', 'thrown'], ['lie', 'lain'], ['lie', 'lied'],
+    ['mouse', 'mice'], ['pay', 'paid'], ['be', 'are'], ['get', 'gotten'], ['compel', 'compelled'],
+  ]) {
+    expect(matchesWord(get(head), form), head).toBe(true);
+  }
+  expect(matchesWord(get('connection'), 'connecxion')).toBe(false);
+  expect(matchesWord(get('pay'), 'payed')).toBe(false);
+});

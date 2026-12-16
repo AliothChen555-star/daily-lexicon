@@ -1,0 +1,1765 @@
+{
+  "connection": {
+    "variants": [
+      {
+        "form": "connexion",
+        "note": "connection 的另一种拼写，含义相同。"
+      }
+    ]
+  },
+  "humorous": {
+    "usageNote": "名词有 humor 和 humour 两种拼写。形容词统一写作 humorous。"
+  },
+  "suspect": {
+    "audioPhonemes": [
+      "s",
+      "ə",
+      "s",
+      "p",
+      "ˈ",
+      "ɛ",
+      "k",
+      "t",
+      "."
+    ]
+  },
+  "transport": {
+    "audioPhonemes": [
+      "t",
+      "ɹ",
+      "ˈ",
+      "æ",
+      "n",
+      "s",
+      "p",
+      "ɔ",
+      "ː",
+      "ɹ",
+      "t",
+      "."
+    ]
+  },
+  "dictate": {
+    "audioPhonemes": [
+      "d",
+      "ˈ",
+      "ɪ",
+      "k",
+      "t",
+      "e",
+      "ɪ",
+      "t",
+      "."
+    ]
+  },
+  "live": {
+    "audioPhonemes": [
+      "l",
+      "ˈ",
+      "ɪ",
+      "v",
+      "."
+    ],
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "活的；现场的；正在直播的",
+        "ipa": "/laɪv/",
+        "note": "如 live music 表示现场演奏的音乐。"
+      },
+      {
+        "pos": "adv.",
+        "meaning": "在现场；以直播方式",
+        "ipa": "/laɪv/",
+        "note": "如 broadcast live。"
+      }
+    ]
+  },
+  "use": {
+    "audioPhonemes": [
+      "j",
+      "ˈ",
+      "u",
+      "ː",
+      "z",
+      "."
+    ]
+  },
+  "house": {
+    "audioPhonemes": [
+      "h",
+      "ˈ",
+      "a",
+      "ʊ",
+      "s",
+      "."
+    ]
+  },
+  "frequent": {
+    "audioPhonemes": [
+      "f",
+      "ɹ",
+      "ˈ",
+      "i",
+      "ː",
+      "k",
+      "w",
+      "ə",
+      "n",
+      "t",
+      "."
+    ]
+  },
+  "coordinate": {
+    "audioPhonemes": [
+      "k",
+      "o",
+      "ʊ",
+      "ˈ",
+      "ɔ",
+      "ː",
+      "ɹ",
+      "d",
+      "ɪ",
+      "n",
+      "e",
+      "ɪ",
+      "t",
+      "."
+    ]
+  },
+  "legitimate": {
+    "audioPhonemes": [
+      "l",
+      "ɪ",
+      "d",
+      "ʒ",
+      "ˈ",
+      "ɪ",
+      "t",
+      "ə",
+      "m",
+      "ə",
+      "t",
+      "."
+    ]
+  },
+  "replicate": {
+    "audioPhonemes": [
+      "ɹ",
+      "ˈ",
+      "ɛ",
+      "p",
+      "l",
+      "ɪ",
+      "k",
+      "e",
+      "ɪ",
+      "t",
+      "."
+    ]
+  },
+  "graduate": {
+    "audioPhonemes": [
+      "ɡ",
+      "ɹ",
+      "ˈ",
+      "æ",
+      "d",
+      "ʒ",
+      "u",
+      "ˌ",
+      "e",
+      "ɪ",
+      "t",
+      "."
+    ]
+  },
+  "route": {
+    "audioPhonemes": [
+      "ɹ",
+      "ˈ",
+      "u",
+      "ː",
+      "t",
+      "."
+    ]
+  },
+  "download": {
+    "audioPhonemes": [
+      "d",
+      "ˈ",
+      "a",
+      "ʊ",
+      "n",
+      "l",
+      "o",
+      "ʊ",
+      "d",
+      "."
+    ]
+  },
+  "upload": {
+    "audioPhonemes": [
+      "ʌ",
+      "p",
+      "l",
+      "ˈ",
+      "o",
+      "ʊ",
+      "d",
+      "."
+    ]
+  },
+  "update": {
+    "audioPhonemes": [
+      "ʌ",
+      "p",
+      "d",
+      "ˈ",
+      "e",
+      "ɪ",
+      "t",
+      "."
+    ]
+  },
+  "online": {
+    "audioPhonemes": [
+      "ˌ",
+      "ɑ",
+      "ː",
+      "n",
+      "l",
+      "ˈ",
+      "a",
+      "ɪ",
+      "n",
+      "."
+    ]
+  },
+  "excerpt": {
+    "audioPhonemes": [
+      "ˈ",
+      "ɛ",
+      "k",
+      "s",
+      "ɜ",
+      "ː",
+      "ɹ",
+      "p",
+      "t",
+      "."
+    ]
+  },
+  "convict": {
+    "audioPhonemes": [
+      "k",
+      "ə",
+      "n",
+      "v",
+      "ˈ",
+      "ɪ",
+      "k",
+      "t",
+      "."
+    ]
+  },
+  "affiliate": {
+    "audioPhonemes": [
+      "ɐ",
+      "f",
+      "ˈ",
+      "ɪ",
+      "l",
+      "ɪ",
+      "ʲ",
+      "ə",
+      "t",
+      "."
+    ]
+  },
+  "refund": {
+    "audioPhonemes": [
+      "ɹ",
+      "ˈ",
+      "i",
+      "ː",
+      "f",
+      "ʌ",
+      "n",
+      "d",
+      "."
+    ]
+  },
+  "glossary": {
+    "audioPhonemes": [
+      "ɡ",
+      "l",
+      "ˈ",
+      "ɑ",
+      "ː",
+      "s",
+      "ɚ",
+      "ɹ",
+      "i",
+      "."
+    ]
+  },
+  "longitude": {
+    "audioPhonemes": [
+      "l",
+      "ˈ",
+      "ɑ",
+      "ː",
+      "n",
+      "d",
+      "ʒ",
+      "ə",
+      "t",
+      "u",
+      "ː",
+      "d",
+      "."
+    ]
+  },
+  "peninsula": {
+    "audioPhonemes": [
+      "p",
+      "ə",
+      "n",
+      "ˈ",
+      "ɪ",
+      "n",
+      "s",
+      "ə",
+      "l",
+      "ə",
+      "."
+    ]
+  },
+  "console": {
+    "audioPhonemes": [
+      "k",
+      "ə",
+      "n",
+      "s",
+      "ˈ",
+      "o",
+      "ʊ",
+      "l",
+      "."
+    ]
+  },
+  "read": {
+    "synthesisText": "reed."
+  },
+  "homogeneous": {
+    "audioPhonemes": [
+      "h",
+      "ˌ",
+      "o",
+      "ʊ",
+      "m",
+      "o",
+      "ʊ",
+      "d",
+      "ʒ",
+      "ˈ",
+      "i",
+      "ː",
+      "n",
+      "i",
+      "ə",
+      "s",
+      "."
+    ]
+  },
+  "auxiliary": {
+    "audioPhonemes": [
+      "ɑ",
+      "ː",
+      "ɡ",
+      "z",
+      "ˈ",
+      "ɪ",
+      "l",
+      "i",
+      "ɛ",
+      "ɹ",
+      "i",
+      "."
+    ]
+  },
+  "familiar": {
+    "audioPhonemes": [
+      "f",
+      "ə",
+      "m",
+      "ˈ",
+      "ɪ",
+      "l",
+      "i",
+      "ɚ",
+      "."
+    ]
+  },
+  "characteristic": {
+    "audioPhonemes": [
+      "k",
+      "ˌ",
+      "ɛ",
+      "ɹ",
+      "ə",
+      "k",
+      "t",
+      "ə",
+      "ɹ",
+      "ˈ",
+      "ɪ",
+      "s",
+      "t",
+      "ɪ",
+      "k",
+      "."
+    ]
+  },
+  "copyright": {
+    "audioPhonemes": [
+      "k",
+      "ˈ",
+      "ɑ",
+      "ː",
+      "p",
+      "i",
+      "ɹ",
+      "a",
+      "ɪ",
+      "t",
+      "."
+    ]
+  },
+  "comfortable": {
+    "audioPhonemes": [
+      "k",
+      "ˈ",
+      "ʌ",
+      "m",
+      "f",
+      "ɚ",
+      "ɾ",
+      "ə",
+      "b",
+      "ə",
+      "l",
+      "."
+    ]
+  },
+  "uncomfortable": {
+    "audioPhonemes": [
+      "ʌ",
+      "n",
+      "k",
+      "ˈ",
+      "ʌ",
+      "m",
+      "f",
+      "ɚ",
+      "ɾ",
+      "ə",
+      "b",
+      "ə",
+      "l",
+      "."
+    ]
+  },
+  "curriculum": {
+    "audioPhonemes": [
+      "k",
+      "ə",
+      "ɹ",
+      "ˈ",
+      "ɪ",
+      "k",
+      "j",
+      "ə",
+      "l",
+      "ə",
+      "m",
+      "."
+    ]
+  },
+  "hierarchical": {
+    "audioPhonemes": [
+      "h",
+      "ˌ",
+      "a",
+      "ɪ",
+      "ɹ",
+      "ˈ",
+      "ɑ",
+      "ː",
+      "ɹ",
+      "k",
+      "ɪ",
+      "k",
+      "ə",
+      "l",
+      "."
+    ]
+  },
+  "luxury": {
+    "audioPhonemes": [
+      "l",
+      "ˈ",
+      "ʌ",
+      "k",
+      "ʃ",
+      "ə",
+      "ɹ",
+      "i",
+      "."
+    ]
+  },
+  "resource": {
+    "audioPhonemes": [
+      "ɹ",
+      "ˈ",
+      "i",
+      "ː",
+      "s",
+      "ɔ",
+      "ː",
+      "ɹ",
+      "s",
+      "."
+    ]
+  },
+  "multiple": {
+    "audioPhonemes": [
+      "m",
+      "ˈ",
+      "ʌ",
+      "l",
+      "t",
+      "ə",
+      "p",
+      "ə",
+      "l",
+      "."
+    ]
+  },
+  "enquiry": {
+    "audioPhonemes": [
+      "ˈ",
+      "ɪ",
+      "n",
+      "k",
+      "w",
+      "ɚ",
+      "i",
+      "."
+    ]
+  },
+  "squirrel": {
+    "audioPhonemes": [
+      "s",
+      "k",
+      "w",
+      "ˈ",
+      "ɜ",
+      "ː",
+      "ɹ",
+      "ə",
+      "l",
+      "."
+    ]
+  },
+  "threaten": {
+    "audioPhonemes": [
+      "θ",
+      "ɹ",
+      "ˈ",
+      "ɛ",
+      "t",
+      "ə",
+      "n",
+      "."
+    ]
+  },
+  "oversight": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "监督；监管",
+        "note": "如 independent oversight 指独立监督。"
+      }
+    ]
+  },
+  "salty": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "（口语）因失望而恼火或不服气的",
+        "note": "常说 be salty about something。"
+      }
+    ]
+  },
+  "charge": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "费用；指控；主管权；电荷",
+        "note": "in charge of 表示负责。"
+      },
+      {
+        "pos": "v.",
+        "meaning": "给电池充电",
+        "note": "如 charge a phone。"
+      }
+    ]
+  },
+  "walkman": {
+    "usageNote": "Walkman 原为商标名，常指用耳机收听的便携式音乐播放器。"
+  },
+  "flap": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "垂片；盖片",
+        "note": "如 the flap of an envelope 指信封的封口。"
+      }
+    ]
+  },
+  "vanilla": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "香草；香草精"
+      }
+    ]
+  },
+  "violinist": {
+    "audioPhonemes": [
+      "v",
+      "ˌ",
+      "a",
+      "ɪ",
+      "ə",
+      "l",
+      "ˈ",
+      "ɪ",
+      "n",
+      "ɪ",
+      "s",
+      "t",
+      "."
+    ]
+  },
+  "courageous": {
+    "audioPhonemes": [
+      "k",
+      "ə",
+      "ɹ",
+      "ˈ",
+      "e",
+      "ɪ",
+      "d",
+      "ʒ",
+      "ə",
+      "s",
+      "."
+    ]
+  },
+  "subject": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "使遭受；使经受",
+        "ipa": "/səbˈdʒekt/",
+        "note": "subject someone to something 常用于不愉快的经历。"
+      },
+      {
+        "pos": "adj.",
+        "meaning": "受……支配的；可能受……影响的",
+        "ipa": "/ˈsʌbdʒekt/",
+        "note": "subject to change 表示可能有变动。"
+      },
+      {
+        "pos": "n.",
+        "meaning": "（语法）主语"
+      }
+    ]
+  },
+  "letter": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "字母"
+      }
+    ]
+  },
+  "seal": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "印章；封条"
+      },
+      {
+        "pos": "v.",
+        "meaning": "封住；密封"
+      }
+    ]
+  },
+  "nail": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "钉子"
+      },
+      {
+        "pos": "v.",
+        "meaning": "钉牢；固定"
+      }
+    ]
+  },
+  "coach": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "长途客车；火车车厢"
+      },
+      {
+        "pos": "v.",
+        "meaning": "训练；辅导"
+      }
+    ]
+  },
+  "duck": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "鸭；鸭肉"
+      }
+    ]
+  },
+  "iron": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "铁；熨斗"
+      }
+    ]
+  },
+  "bar": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "酒吧；吧台"
+      },
+      {
+        "pos": "n.",
+        "meaning": "条状物",
+        "note": "如 a bar of soap 指一块肥皂。"
+      },
+      {
+        "pos": "v.",
+        "meaning": "阻拦；禁止"
+      }
+    ]
+  },
+  "adopt": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "收养"
+      }
+    ]
+  },
+  "adoption": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "收养"
+      }
+    ]
+  },
+  "advance": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "进步；进展；预付款"
+      },
+      {
+        "pos": "v.",
+        "meaning": "推动；提前；预付"
+      }
+    ]
+  },
+  "back": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "背部；后面"
+      },
+      {
+        "pos": "v.",
+        "meaning": "支持；后退"
+      },
+      {
+        "pos": "adj.",
+        "meaning": "后面的"
+      }
+    ]
+  },
+  "part": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "角色；作用；零部件"
+      },
+      {
+        "pos": "v.",
+        "meaning": "分开；分别"
+      }
+    ]
+  },
+  "organ": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "组织的机关刊物"
+      }
+    ]
+  },
+  "curtain": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "（舞台的）幕布"
+      }
+    ]
+  },
+  "average": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "平均数；平均水平"
+      },
+      {
+        "pos": "v.",
+        "meaning": "平均为"
+      }
+    ]
+  },
+  "time": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "计时；安排时间"
+      },
+      {
+        "pos": "n.",
+        "meaning": "次数；倍数"
+      }
+    ]
+  },
+  "bright": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "聪明的；前景光明的"
+      }
+    ]
+  },
+  "left": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "leave 的过去式和过去分词"
+      }
+    ]
+  },
+  "root": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "根源；（词的）词根"
+      }
+    ]
+  },
+  "match": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "比赛；火柴；相配的人或物"
+      }
+    ]
+  },
+  "branch": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "树枝；支流"
+      },
+      {
+        "pos": "v.",
+        "meaning": "分岔；分支"
+      }
+    ]
+  },
+  "watch": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "手表；值班"
+      }
+    ]
+  },
+  "wave": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "波浪；一阵；挥手"
+      }
+    ]
+  },
+  "change": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "零钱；变化"
+      }
+    ]
+  },
+  "figure": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "人物；身材；图表"
+      },
+      {
+        "pos": "v.",
+        "meaning": "认为；计算",
+        "note": "figure out 表示弄懂或想出。"
+      }
+    ]
+  },
+  "issue": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "（报纸或杂志的）一期"
+      },
+      {
+        "pos": "v.",
+        "meaning": "发布；发行"
+      }
+    ]
+  },
+  "scale": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "秤；鳞片"
+      }
+    ]
+  },
+  "hectare": {
+    "usageNote": "1 公顷等于 10,000 平方米，也就是 100 公亩。"
+  },
+  "gallon": {
+    "usageNote": "美制液体加仑约为 3.785 升，英制加仑约为 4.546 升。"
+  },
+  "quart": {
+    "usageNote": "一美制液体夸脱约为 0.946 升，一英制夸脱约为 1.137 升。"
+  },
+  "ton": {
+    "usageNote": "美制短吨是 2,000 磅，英制长吨是 2,240 磅。公吨为 1,000 千克，常写作 metric ton 或 tonne。"
+  },
+  "centigrade": {
+    "usageNote": "日常也说 degrees Celsius，单位符号为 °C。"
+  },
+  "nursery": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "苗圃"
+      }
+    ]
+  },
+  "deductible": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "可扣除的",
+        "note": "如 tax-deductible expenses 指可抵税的开支。"
+      }
+    ]
+  },
+  "gum": {
+    "usageNote": "表示牙龈时常用复数 gums。表示口香糖时通常用作不可数名词。"
+  },
+  "pacific": {
+    "usageNote": "形容词 pacific 较正式。首字母大写的 the Pacific 指太平洋。",
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "太平洋（the Pacific）"
+      }
+    ]
+  },
+  "apt": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "易于……的；有……倾向的",
+        "note": "常用 be apt to do something。"
+      }
+    ]
+  },
+  "trumpet": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "小号（铜管乐器）"
+      }
+    ]
+  },
+  "stage": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "上演；举办"
+      }
+    ]
+  },
+  "draft": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "起草；草拟"
+      },
+      {
+        "pos": "n.",
+        "meaning": "穿堂风（美式拼写）；征召入伍"
+      }
+    ]
+  },
+  "volume": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "（书的）卷；册"
+      }
+    ]
+  },
+  "generation": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "产生；发电"
+      }
+    ]
+  },
+  "duty": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "税；关税"
+      }
+    ]
+  },
+  "odd": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "奇数的；零散的"
+      }
+    ]
+  },
+  "complete": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "完整的；彻底的"
+      }
+    ]
+  },
+  "rose": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "rise 的过去式"
+      }
+    ]
+  },
+  "book": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "预订；预约"
+      }
+    ]
+  },
+  "order": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "订购；点餐；命令"
+      }
+    ]
+  },
+  "tie": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "领带；联系；平局"
+      }
+    ]
+  },
+  "count": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "重要；有影响；算作"
+      },
+      {
+        "pos": "n.",
+        "meaning": "计数；总数"
+      }
+    ]
+  },
+  "tip": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "尖端；末端"
+      },
+      {
+        "pos": "v.",
+        "meaning": "给小费；（使）倾斜"
+      }
+    ]
+  },
+  "fan": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "风扇；扇子"
+      }
+    ]
+  },
+  "sign": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "签字；签署"
+      }
+    ]
+  },
+  "shop": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "购物"
+      }
+    ]
+  },
+  "institute": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "研究所；学院"
+      }
+    ]
+  },
+  "capital": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "资本；资金；大写字母"
+      },
+      {
+        "pos": "adj.",
+        "meaning": "大写的；首都的"
+      }
+    ]
+  },
+  "sentence": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "判处刑罚"
+      }
+    ]
+  },
+  "focus": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "焦点；中心"
+      }
+    ]
+  },
+  "equivalent": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "相等的事物；对应物"
+      }
+    ]
+  },
+  "brush": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "刷子；画笔"
+      }
+    ]
+  },
+  "gold": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "金色的；金制的"
+      }
+    ]
+  },
+  "hip": {
+    "usageNote": "表示时髦时属非正式用法。名词 hip 可指髋部。",
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "髋部；臀部"
+      }
+    ]
+  },
+  "calorie": {
+    "usageNote": "食物热量标示中的 Calorie 通常指千卡（kcal）。"
+  },
+  "plant": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "植物；工厂"
+      },
+      {
+        "pos": "v.",
+        "meaning": "安放；使扎根"
+      }
+    ]
+  },
+  "state": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "国家；州"
+      },
+      {
+        "pos": "v.",
+        "meaning": "陈述；说明"
+      }
+    ]
+  },
+  "line": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "行；队列；线路；台词"
+      },
+      {
+        "pos": "v.",
+        "meaning": "排成一行；给……加衬里"
+      }
+    ]
+  },
+  "dish": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "菜肴；一道菜"
+      },
+      {
+        "pos": "v.",
+        "meaning": "把食物盛到盘子里",
+        "note": "常说 dish up。"
+      }
+    ]
+  },
+  "key": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "关键的；极重要的"
+      },
+      {
+        "pos": "n.",
+        "meaning": "（键盘上的）键；（音乐的）调"
+      }
+    ]
+  },
+  "club": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "球杆；（扑克牌的）梅花"
+      }
+    ]
+  },
+  "mass": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "质量，物体所含物质的量度"
+      }
+    ]
+  },
+  "youth": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "年轻人；青年群体"
+      }
+    ]
+  },
+  "rock": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "摇动；摇晃"
+      },
+      {
+        "pos": "n.",
+        "meaning": "摇滚乐"
+      }
+    ]
+  },
+  "joint": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "关节；接合处"
+      }
+    ]
+  },
+  "play": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "戏剧；玩耍"
+      },
+      {
+        "pos": "v.",
+        "meaning": "演奏；扮演；参加体育活动"
+      }
+    ]
+  },
+  "round": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "圆的"
+      },
+      {
+        "pos": "n.",
+        "meaning": "轮；回合"
+      }
+    ]
+  },
+  "cap": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "瓶盖；上限"
+      }
+    ]
+  },
+  "type": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "打字；键入"
+      }
+    ]
+  },
+  "degree": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "学位；（温度或角度）度"
+      }
+    ]
+  },
+  "positive": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "阳性的；正数的"
+      }
+    ]
+  },
+  "negative": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "否定的；阴性的；负数的"
+      }
+    ]
+  },
+  "bill": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "（美式）纸币；鸟喙"
+      }
+    ]
+  },
+  "depression": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "萧条；洼地"
+      }
+    ]
+  },
+  "ground": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "理由；根据"
+      },
+      {
+        "pos": "v.",
+        "meaning": "使停飞"
+      }
+    ]
+  },
+  "appeal": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "吸引力；上诉"
+      },
+      {
+        "pos": "v.",
+        "meaning": "呼吁；吸引；上诉"
+      }
+    ]
+  },
+  "will": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "遗嘱"
+      }
+    ]
+  },
+  "class": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "社会阶层"
+      }
+    ]
+  },
+  "shade": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "色调"
+      }
+    ]
+  },
+  "age": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "变老；使老化"
+      }
+    ]
+  },
+  "lift": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "（英式）电梯；搭便车"
+      }
+    ]
+  },
+  "chance": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "偶然；机遇"
+      }
+    ]
+  },
+  "note": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "音符；（英式）纸币"
+      }
+    ]
+  },
+  "party": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "政党；（协议或诉讼的）一方"
+      }
+    ]
+  },
+  "monitor": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "显示器；监视器；班长"
+      }
+    ]
+  },
+  "judge": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "法官；裁判；评委"
+      }
+    ]
+  },
+  "exchange": {
+    "additionalSenses": [
+      {
+        "pos": "v.",
+        "meaning": "交换；兑换；互换"
+      }
+    ]
+  },
+  "colony": {
+    "additionalSenses": [
+      {
+        "pos": "n.",
+        "meaning": "殖民地"
+      }
+    ]
+  },
+  "compel": {
+    "usageNote": "常用 compel somebody to do something，表示迫使某人做某事。",
+    "forms": [
+      "过去式和过去分词 compelled",
+      "现在分词 compelling"
+    ]
+  },
+  "admit": {
+    "forms": [
+      "过去式和过去分词 admitted",
+      "现在分词 admitting"
+    ]
+  },
+  "commit": {
+    "forms": [
+      "过去式和过去分词 committed",
+      "现在分词 committing"
+    ]
+  },
+  "occur": {
+    "forms": [
+      "过去式和过去分词 occurred",
+      "现在分词 occurring"
+    ]
+  },
+  "refer": {
+    "forms": [
+      "过去式和过去分词 referred",
+      "现在分词 referring"
+    ]
+  },
+  "prefer": {
+    "forms": [
+      "过去式和过去分词 preferred",
+      "现在分词 preferring"
+    ]
+  },
+  "submit": {
+    "forms": [
+      "过去式和过去分词 submitted",
+      "现在分词 submitting"
+    ]
+  },
+  "infer": {
+    "forms": [
+      "过去式和过去分词 inferred",
+      "现在分词 inferring"
+    ]
+  },
+  "regret": {
+    "forms": [
+      "过去式和过去分词 regretted",
+      "现在分词 regretting"
+    ]
+  },
+  "equip": {
+    "forms": [
+      "过去式和过去分词 equipped",
+      "现在分词 equipping"
+    ]
+  },
+  "plan": {
+    "forms": [
+      "过去式和过去分词 planned",
+      "现在分词 planning"
+    ]
+  },
+  "stop": {
+    "forms": [
+      "过去式和过去分词 stopped",
+      "现在分词 stopping"
+    ]
+  },
+  "wrap": {
+    "forms": [
+      "过去式和过去分词 wrapped",
+      "现在分词 wrapping"
+    ]
+  },
+  "clap": {
+    "forms": [
+      "过去式和过去分词 clapped",
+      "现在分词 clapping"
+    ]
+  },
+  "drop": {
+    "forms": [
+      "过去式和过去分词 dropped",
+      "现在分词 dropping"
+    ]
+  },
+  "rub": {
+    "forms": [
+      "过去式和过去分词 rubbed",
+      "现在分词 rubbing"
+    ]
+  },
+  "grab": {
+    "forms": [
+      "过去式和过去分词 grabbed",
+      "现在分词 grabbing"
+    ]
+  },
+  "skip": {
+    "forms": [
+      "过去式和过去分词 skipped",
+      "现在分词 skipping"
+    ]
+  },
+  "slip": {
+    "forms": [
+      "过去式和过去分词 slipped",
+      "现在分词 slipping"
+    ]
+  },
+  "ban": {
+    "forms": [
+      "过去式和过去分词 banned",
+      "现在分词 banning"
+    ]
+  },
+  "nod": {
+    "forms": [
+      "过去式和过去分词 nodded",
+      "现在分词 nodding"
+    ]
+  },
+  "rob": {
+    "forms": [
+      "过去式和过去分词 robbed",
+      "现在分词 robbing"
+    ]
+  },
+  "tap": {
+    "forms": [
+      "过去式和过去分词 tapped",
+      "现在分词 tapping"
+    ]
+  },
+  "beg": {
+    "forms": [
+      "过去式和过去分词 begged",
+      "现在分词 begging"
+    ]
+  },
+  "stir": {
+    "forms": [
+      "过去式和过去分词 stirred",
+      "现在分词 stirring"
+    ]
+  },
+  "step": {
+    "forms": [
+      "过去式和过去分词 stepped",
+      "现在分词 stepping"
+    ]
+  },
+  "drag": {
+    "forms": [
+      "过去式和过去分词 dragged",
+      "现在分词 dragging"
+    ]
+  },
+  "overcome": {
+    "forms": [
+      "过去式 overcame",
+      "过去分词 overcome"
+    ]
+  },
+  "weave": {
+    "forms": [
+      "过去式 wove",
+      "过去分词 woven"
+    ]
+  },
+  "cost": {
+    "forms": [
+      "过去式和过去分词 cost（表示花费）"
+    ]
+  },
+  "enrol": {
+    "forms": [
+      "过去式和过去分词 enrolled",
+      "现在分词 enrolling"
+    ]
+  },
+  "mow": {
+    "forms": [
+      "过去式 mowed",
+      "过去分词 mown 或 mowed"
+    ]
+  },
+  "shoot": {
+    "forms": [
+      "过去式和过去分词 shot"
+    ]
+  },
+  "be": {
+    "usageNote": "现在时 I 后用 am，第三人称单数后用 is，you 和复数主语后用 are。"
+  },
+  "star": {
+    "usageNote": "名词既可指星体，也可指明星。作动词时常表示主演。"
+  },
+  "twin": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "成对的；双胞胎的"
+      }
+    ],
+    "usageNote": "twin beds 指两张配套的单人床。a double bed 指一张双人床。"
+  },
+  "feverish": {
+    "additionalSenses": [
+      {
+        "pos": "adj.",
+        "meaning": "发烧的；发热的"
+      }
+    ]
+  }
+}

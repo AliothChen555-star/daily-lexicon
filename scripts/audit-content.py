@@ -4,7 +4,7 @@ from collections import Counter
 import csv, hashlib, json, re
 from audio_assets import audio_duration, audio_filename
 from content_core import workspace, review_status, release_report
-from study_scope import load_scope
+from study_scope import load_scope, spelling_findings
 from lexical_forms import mentions_card_word, usage_issues
 
 ROOT=Path(__file__).resolve().parents[1]
@@ -55,12 +55,15 @@ for word in data['words']:
     rows.append([word['id'],base,word['level'],word['topic'],word['scene'],word['concept'],word['family'],review_status(workspace_data,word['id']),' '.join(sorted(candidates.get(base,set()))),';'.join(issues) or 'none'])
 missing=sorted(required-set(app_words))
 extra=sorted(set(app_words)-required)
+findings=spelling_findings(scope,app_words)
+unexplained=sorted(set(missing)-findings.keys())
 report={
  'version':data['version'],'catalogVersion':data['catalogVersion'],'contentHash':data['hash'],'sourceId':scope['study']['id'] if scope['study'] else source['id'],'sourceRevision':source['revision'],'sourceRawSha256':source['rawSha256'],
  'candidateWords':len(candidates),'targetWords':len(required),'referenceWords':len(reference_candidates),
  'officialScope':scope['official'],'studyScope':scope['study'],'sourceTagCounts':dict(tags),'targetLevelCounts':dict(stages),
  'multiTagWords':sum(len(group)>1 for group in candidates.values()),'deferredEntries':len(source['deferredEntries']),
  'cards':len(app_words),'levels':dict(Counter(w['level'] for w in data['words'])),
+ 'documentedSourceForms':sorted(findings),'unexplainedMissing':unexplained,
  'candidateMatches':len(set(app_words)&required),'missingCards':len(missing),'outsideCandidateScope':extra,
  'topics':len(data['topics']),'scenes':len(data['scenes']),'concepts':len(data['concepts']),
  'rootGroups':sum(f['kind']=='root' for f in data['families']),'modernFamilies':sum(f['kind']=='family' for f in data['families']),
@@ -79,8 +82,11 @@ with (out/'card-audit.tsv').open('w',encoding='utf-8',newline='') as f:
     writer.writerows(rows)
 with (out/'missing-cards.tsv').open('w',encoding='utf-8',newline='') as f:
     writer=csv.writer(f,delimiter='\t',lineterminator='\n')
-    writer.writerow(['word','sourceSpellings','sourceTags','status'])
-    writer.writerows([w,scope['entries'][w]['display'],' '.join(sorted(candidates[w])),'target-card-needed'] for w in missing)
+    writer.writerow(['word','sourceSpellings','sourceTags','status','headwords','variant'])
+    for w in missing:
+        item=findings.get(w,{})
+        writer.writerow([w,scope['entries'][w]['display'],' '.join(sorted(candidates[w])),
+                         item.get('action','target-card-needed'),' '.join(item.get('headwords',[])),item.get('variant')])
 text=f'''# 词库范围与词卡清点
 
 内容版本：{data['version']}。范围采用[官方词表](https://cet.neea.edu.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf)与[ECDICT基础及参考标签]({source['repository']})。ECDICT固定提交 `{source['revision']}`。保留的字段仅为拼写和级别标签；未复制释义、例句、音标或音频。原始文件SHA-256：`{source['rawSha256']}`。MIT许可见 `../scope/ECDICT-LICENSE`。
@@ -94,7 +100,9 @@ text=f'''# 词库范围与词卡清点
 | 需另行裁定的短语或特殊拼写 | {report['deferredEntries']} |
 | 本版可学习词卡 | {len(app_words)} |
 | 已制卡与候选名单相交 | {report['candidateMatches']} |
-| 候选名单中尚未制作的词卡 | {len(missing)} |
+| 未单列卡片的原始候选键 | {len(missing)} |
+| 其中已核查的来源字形 | {len(findings)} |
+| 尚无说明的缺卡键 | {len(unexplained)} |
 | 主题 / 场景 / 概念 | {report['topics']} / {report['scenes']} / {report['concepts']} |
 | 构词归组覆盖 | {report['groupedWords']} |
 | 古典词根 / 现代词族 / 独立词组 | {report['rootGroups']} / {report['modernFamilies']} / {report['independentGroups']} |
@@ -119,7 +127,7 @@ text=f'''# 词库范围与词卡清点
 
 完整提取与当前卡片义项覆盖是两回事；{len(app_words)}张卡不能据拼写相交就视为覆盖所有官方义项。详见`scope-comparison.tsv`、`../scope/normalization-queue.json`与`../scope/homographs.json`。
 
-{len(app_words)}张卡片为原创辅助编写草稿，不能自动标为人工审核通过。`card-audit.tsv`逐卡记录分组、标签与缺项；`missing-cards.tsv`列出全部待制作目标词。音标、词义、搭配、词根证据与每段音频仍需要完整校审。
+{len(app_words)}张卡片为原创辅助编写草稿，不能自动标为人工审核通过。`card-audit.tsv`逐卡记录分组、标签与缺项；`missing-cards.tsv`列出未单列的原键、[核验结论](../scope/spelling-findings.json)对应的卡片及异拼。资料核查不代替正式范围署名。音标、词义、搭配、词根证据与每段音频仍需要完整校审。
 '''
 (out/'scope.md').write_text(text,encoding='utf-8',newline='\n')
 print('Candidate words:',len(candidates),'Cards:',len(app_words),'Missing cards:',len(missing),'Structural issues:',len(problems),flush=True)

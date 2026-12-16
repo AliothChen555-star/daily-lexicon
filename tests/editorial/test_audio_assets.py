@@ -71,6 +71,28 @@ class AudioAssetsTests(unittest.TestCase):
             atomic_json(manifest_path, manifest)
             self.assertIn('audio-format-or-duration', [issue['issue'] for issue in workspace(root)['audioIssues']])
 
+    def test_wav_checks_old_overrides_and_declared_synthesis_settings(self):
+        from audio_assets import matching_wav_synthesis
+
+        phones = list('ɹˈiːd.')
+        legacy = {'synthesisText': 'reed.', 'phonemes': [phones]}
+        self.assertTrue(matching_wav_synthesis(legacy, 'reed.', phones))
+        self.assertFalse(matching_wav_synthesis(legacy, 'reed.', list('ɹˈɛd.')))
+        self.assertFalse(matching_wav_synthesis({**legacy, 'phonemeOverride': phones}, 'reed.', None))
+        self.assertFalse(matching_wav_synthesis({**legacy, 'phonemizer': 'en-gb'}, 'reed.', phones))
+
+    def test_workspace_rejects_stale_wav_synthesis_even_when_file_hash_matches(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = make_fixture(Path(temp))
+            path = root / 'public/audio/manifest.json'
+            self.assertEqual(workspace(root)['audioIssues'], [])
+            original = read_json(path)
+            for field, value in [('phonemeOverride', ['x']), ('synthesisText', 'sea.'), ('phonemizer', 'en-gb')]:
+                with self.subTest(field=field):
+                    manifest = [{**row, field: value} if row['file'] == 'see.wav' else row for row in original]
+                    atomic_json(path, manifest)
+                    self.assertIn('audio-missing-or-changed', [i['issue'] for i in workspace(root)['audioIssues']])
+
     def test_explicit_synthesis_override_requeues_only_the_changed_clip(self):
         generator_path = Path(__file__).resolve().parents[2] / 'scripts/generate-audio.py'
         spec = spec_from_file_location('lexicon_audio_generator', generator_path)

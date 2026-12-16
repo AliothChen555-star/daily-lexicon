@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "appVersion": "1.0.0-dev.6",
-  "contentVersion": "0.7.1",
+  "appVersion": "1.0.0-dev.7",
+  "contentVersion": "0.7.2",
   "catalogVersion": "0.7.0",
-  "contentHash": "62b539e31f31ad9e37cda987f11c43d61ac54a248ac7825e03bb64519aeacf05",
+  "contentHash": "66404b82da60455ba62d8479b067ab2b9ea752d7137b6b272e831af32ef50412",
   "candidateWords": 9089,
   "targetWords": 8375,
   "referenceWords": 7109,
@@ -429,7 +429,7 @@
       "id": "version",
       "label": "正式发行版本",
       "passed": false,
-      "detail": "当前为1.0.0-dev.6，目标为1.0.0"
+      "detail": "当前为1.0.0-dev.7，目标为1.0.0"
     },
     {
       "id": "official-extraction",

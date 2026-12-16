@@ -1,0 +1,103 @@
+{
+  "checkedOn": "2026-12-15",
+  "method": "Codex AI 逐项比对原页、固定参考标签与所列资料。仅用于教学拼写和制卡清点，正式范围仍待署名验收。",
+  "studySha256": "e29d3eb75b021474b68316f8e3e5b8197c364ffc14cdfb49a63ef1a318d6fa75",
+  "pdfSha256": "9166d3c03b7bc43abd9d9df91bd2ef8085b4419286f1e5ca100dea68f3cfd1f1",
+  "entries": [
+    {
+      "word": "cance",
+      "sourceSpelling": "cance",
+      "sourceRows": [],
+      "action": "retain-source-only",
+      "headwords": [],
+      "variant": null,
+      "reason": "只有 ECDICT 的 gk 标签，固定大纲索引无此项。Anglo-Norman Dictionary 的历史异形不足以支持现代考试单列。chance、cancel、cancer 各有独立原项，不猜测原意。",
+      "reference": "https://www.anglo-norman.net/entry/cheance"
+    },
+    {
+      "word": "celcius",
+      "sourceSpelling": "Celcius",
+      "sourceRows": [
+        "cet16-039-42:0"
+      ],
+      "action": "use-existing",
+      "headwords": [
+        "Celsius"
+      ],
+      "variant": null,
+      "reason": "NIST 对 °C 的单位名称明确采用 Celsius 并保留大写 C。原栏的 -cius 不作为本课程的单位拼写。",
+      "reference": "https://www.nist.gov/pml/special-publication-330/sp-330-section-5"
+    },
+    {
+      "word": "connecxion",
+      "sourceSpelling": "connecxion",
+      "sourceRows": [
+        "cet16-046-22:1"
+      ],
+      "action": "use-existing",
+      "headwords": [
+        "connection"
+      ],
+      "variant": "connexion",
+      "reason": "PDF 第 20 页直接列出 connection/connexion。第 46 页 -xion 对应 ction，机械等长替换多留了一个 c。词典确认两形同义，异拼并入原卡。",
+      "reference": "https://dictionary.cambridge.org/dictionary/english/connexion"
+    },
+    {
+      "word": "humourous",
+      "sourceSpelling": "humourous",
+      "sourceRows": [
+        "cet16-078-32:1"
+      ],
+      "action": "use-existing",
+      "headwords": [
+        "humorous"
+      ],
+      "variant": null,
+      "reason": "按形容词条 humorous 取形。名词 humor 和 humour 的拼写差异不能直接移到形容词。",
+      "reference": "https://dictionary.cambridge.org/dictionary/english/humorous"
+    },
+    {
+      "word": "instalation",
+      "sourceSpelling": "instalation",
+      "sourceRows": [
+        "cet16-082-09:1"
+      ],
+      "action": "use-existing",
+      "headwords": [
+        "installation"
+      ],
+      "variant": null,
+      "reason": "安装义名词 installation 保留两个 l。动词栏的括号不作为简写该名词的依据。",
+      "reference": "https://dictionary.cambridge.org/us/dictionary/english/installation"
+    },
+    {
+      "word": "jewelery",
+      "sourceSpelling": "jewelery",
+      "sourceRows": [
+        "cet16-084-26:1"
+      ],
+      "action": "use-existing",
+      "headwords": [
+        "jewellery",
+        "jewelry"
+      ],
+      "variant": null,
+      "reason": "英式 jewellery 与美式 jewelry 都已制卡。美式词尾是 -ry，不能只删掉英式的一个 l。",
+      "reference": "https://dictionary.cambridge.org/dictionary/english/jewellery"
+    },
+    {
+      "word": "sobre",
+      "sourceSpelling": "sobre",
+      "sourceRows": [
+        "cet16-125-32:0"
+      ],
+      "action": "use-existing",
+      "headwords": [
+        "sober"
+      ],
+      "variant": null,
+      "reason": "本课采用现代英语形容词 sober，清醒和严肃两义都归此词。仅凭 -re 缩写不足以给 sobre 单列同义卡。",
+      "reference": "https://dictionary.cambridge.org/us/dictionary/english/sober"
+    }
+  ]
+}

@@ -27,11 +27,11 @@ content/reports/card-audit.tsv content/reports/missing-cards.tsv content/reports
 content/reports/release.json content/reports/scope-comparison.tsv content/reports/scope.json
 content/reports/scope-review-decisions.tsv content/reports/scope-review-variants.tsv
 content/reports/scope-review-homographs.tsv content/reports/scope-review-supplement.tsv
-docs/范围复核.md docs/词库修订-0.7.1.md
+docs/范围复核.md docs/词库修订-0.7.1.md docs/词库修订-0.7.2.md docs/verification/0.7.2-card-screen.tsv
 content/reports/scope.md content/scope/cet2016-*.json content/scope/ECDICT-LICENSE
 content/scope/ecdict-words.tsv content/scope/homographs.json content/scope/normalization-queue.json
 content/scope/source.json content/scope/spelling-variants.json content/scope/study-scope.tsv
-content/scope/study-source.json
+content/scope/study-source.json content/scope/spelling-findings.json
 docs/1.0开发任务书.md docs/验证记录.md docs/verification/v[0-9]*.md docs/previews/*.png
 editorial/*.js editorial/*.css editorial/*.html electron/*.cjs
 public/favicon.svg public/lexicon.sqlite public/licenses/GPL-3.0.txt

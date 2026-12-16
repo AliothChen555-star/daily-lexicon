@@ -1,8 +1,8 @@
-word	sourceSpellings	sourceTags	status
-cance	cance	gk	target-card-needed
-celcius	Celcius		target-card-needed
-connecxion	connecxion		target-card-needed
-humourous	humourous		target-card-needed
-instalation	instalation		target-card-needed
-jewelery	jewelery		target-card-needed
-sobre	sobre		target-card-needed
+word	sourceSpellings	sourceTags	status	headwords	variant
+cance	cance	gk	retain-source-only		
+celcius	Celcius		use-existing	Celsius	
+connecxion	connecxion		use-existing	connection	connexion
+humourous	humourous		use-existing	humorous	
+instalation	instalation		use-existing	installation	
+jewelery	jewelery		use-existing	jewellery jewelry	
+sobre	sobre		use-existing	sober	

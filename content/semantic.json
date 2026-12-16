@@ -2783,7 +2783,6 @@
               "reputation",
               "repute",
               "so-called",
-              "miss",
               "alleged",
               "notoriety",
               "renown"
@@ -2810,8 +2809,7 @@
               "elderly",
               "teen",
               "youngster",
-              "youthful",
-              "substitute"
+              "youthful"
             ]
           },
           {
@@ -2940,7 +2938,7 @@
               "widow",
               "widower",
               "motherly",
-              "subordination"
+              "clan"
             ]
           },
           {
@@ -2995,7 +2993,6 @@
               "pregnancy",
               "juvenile",
               "maternity",
-              "hometown",
               "inborn",
               "premature",
               "grow",
@@ -3041,7 +3038,8 @@
               "parenting",
               "rear",
               "foster",
-              "nurture"
+              "nurture",
+              "nursery"
             ]
           }
         ]
@@ -3220,20 +3218,20 @@
               "dwelling",
               "tenant",
               "cell",
-              "outdoors",
               "attic",
               "indoors",
               "inhabit",
-              "outdoor",
               "residence",
-              "dwell"
+              "dwell",
+              "bathtub",
+              "tub",
+              "backyard"
             ]
           },
           {
             "id": "col-unit-019",
             "label": "家具与装饰",
             "words": [
-              "royal",
               "armchair",
               "bedclothes",
               "bench",
@@ -3314,7 +3312,8 @@
               "broom",
               "brush",
               "wash",
-              "maid"
+              "maid",
+              "sponge"
             ]
           },
           {
@@ -3365,8 +3364,7 @@
               "bucket",
               "kit",
               "vessel",
-              "basin",
-              "bunch"
+              "basin"
             ]
           }
         ]
@@ -3443,7 +3441,8 @@
               "zipper",
               "jewellery",
               "slipper",
-              "pair"
+              "pair",
+              "bead"
             ]
           },
           {
@@ -3456,7 +3455,6 @@
               "pin",
               "sew",
               "silk",
-              "towel",
               "knit",
               "patch",
               "ribbon",
@@ -3475,7 +3473,9 @@
               "string",
               "thread",
               "nylon",
-              "weave"
+              "weave",
+              "fiber",
+              "fibre"
             ]
           },
           {
@@ -3501,7 +3501,8 @@
               "graceful",
               "showy",
               "striking",
-              "cosmetic"
+              "cosmetic",
+              "hip"
             ]
           },
           {
@@ -3517,7 +3518,8 @@
               "shaver",
               "lotion",
               "pure",
-              "purity"
+              "purity",
+              "towel"
             ]
           }
         ]
@@ -3572,8 +3574,7 @@
               "cucumber",
               "paddy",
               "cauliflower",
-              "pumpkin",
-              "vanilla"
+              "pumpkin"
             ]
           },
           {
@@ -3695,7 +3696,8 @@
               "tasty",
               "oily",
               "greasy",
-              "spicy"
+              "spicy",
+              "vanilla"
             ]
           },
           {
@@ -3706,7 +3708,6 @@
               "diet",
               "dumpling",
               "feed",
-              "fibre",
               "gruel",
               "hotdog",
               "noodle",
@@ -3728,7 +3729,6 @@
               "spaghetti",
               "intake",
               "digestion",
-              "fiber",
               "nourish",
               "metabolic",
               "cholesterol",
@@ -3772,7 +3772,6 @@
             "id": "col-unit-037",
             "label": "餐具与厨具",
             "words": [
-              "bathtub",
               "bowl",
               "china",
               "chopsticks",
@@ -3788,7 +3787,6 @@
               "chopstick",
               "mug",
               "tray",
-              "tub",
               "spoonful",
               "fork",
               "spoon"
@@ -3800,7 +3798,6 @@
             "words": [
               "picnic",
               "pub",
-              "bar",
               "cafeteria",
               "canteen",
               "convenience",
@@ -3909,7 +3906,6 @@
               "desperate",
               "disappoint",
               "disappointment",
-              "extreme",
               "hopeless",
               "mourn",
               "regret",
@@ -3982,7 +3978,8 @@
               "intimidation",
               "bother",
               "moldy",
-              "mouldy"
+              "mouldy",
+              "horror"
             ]
           },
           {
@@ -4084,8 +4081,7 @@
               "strangle",
               "drastic",
               "slack",
-              "tight",
-              "loose"
+              "tight"
             ]
           },
           {
@@ -4209,7 +4205,11 @@
               "quest",
               "allure",
               "allurement",
-              "crush"
+              "crush",
+              "tempt",
+              "impulse",
+              "seduction",
+              "seduce"
             ]
           },
           {
@@ -4238,7 +4238,6 @@
               "favourite",
               "like",
               "popular",
-              "appeal",
               "attractive",
               "seductive"
             ]
@@ -4484,7 +4483,6 @@
               "readily",
               "rigor",
               "rigour",
-              "substantial",
               "hardy"
             ]
           },
@@ -4526,7 +4524,8 @@
               "easy-going",
               "impulsive",
               "disposition",
-              "temperament"
+              "temperament",
+              "spontaneity"
             ]
           },
           {
@@ -4553,7 +4552,8 @@
               "malicious",
               "ruthless",
               "vulgar",
-              "wicked"
+              "wicked",
+              "scandal"
             ]
           },
           {
@@ -4780,7 +4780,6 @@
               "denunciation",
               "criticism",
               "satirical",
-              "bizarre",
               "ironic",
               "ironical"
             ]
@@ -4793,16 +4792,12 @@
               "liar",
               "idiot",
               "cheat",
-              "bully",
               "silly",
               "deceive",
               "exaggerate",
               "exaggeration",
               "falsehood",
               "outrageous",
-              "seduce",
-              "seduction",
-              "tempt",
               "foolish",
               "ridiculous",
               "deceit",
@@ -4812,7 +4807,6 @@
               "overstate",
               "absurd",
               "allege",
-              "evade",
               "expose",
               "conceal",
               "concealment",
@@ -4874,7 +4868,8 @@
               "acquaint",
               "interpret",
               "familiarise",
-              "familiarize"
+              "familiarize",
+              "assimilate"
             ]
           },
           {
@@ -4990,7 +4985,8 @@
               "deducible",
               "deduction",
               "paradoxical",
-              "logic"
+              "logic",
+              "intuition"
             ]
           },
           {
@@ -5186,7 +5182,6 @@
             "id": "col-unit-091",
             "label": "正确与错误",
             "words": [
-              "casual",
               "overt",
               "direct",
               "mistaken",
@@ -5207,7 +5202,6 @@
             "id": "col-unit-092",
             "label": "价值与重要性",
             "words": [
-              "historic",
               "predominate",
               "deserve",
               "precious",
@@ -5250,7 +5244,8 @@
               "noteworthy",
               "predominance",
               "predominant",
-              "milestone"
+              "milestone",
+              "trivial"
             ]
           },
           {
@@ -5300,7 +5295,8 @@
               "flaw",
               "merit",
               "remarkable",
-              "conducive"
+              "conducive",
+              "impressive"
             ]
           }
         ]
@@ -5346,7 +5342,6 @@
               "tactic",
               "preparatory",
               "undertaking",
-              "discharge",
               "timetable"
             ]
           },
@@ -5455,7 +5450,8 @@
               "outlaw",
               "sanction",
               "warrant",
-              "hereby"
+              "hereby",
+              "censorship"
             ]
           },
           {
@@ -5483,7 +5479,8 @@
               "plead",
               "request",
               "instruction",
-              "application"
+              "application",
+              "appeal"
             ]
           },
           {
@@ -5533,7 +5530,8 @@
               "trying",
               "venture",
               "endeavor",
-              "endeavour"
+              "endeavour",
+              "frantically"
             ]
           },
           {
@@ -5578,7 +5576,8 @@
               "blunder",
               "lose",
               "forfeit",
-              "discard"
+              "discard",
+              "miss"
             ]
           },
           {
@@ -5589,7 +5588,6 @@
               "hardship",
               "plight",
               "poverty",
-              "persecution",
               "tough",
               "troublesome",
               "thorny",
@@ -5615,7 +5613,8 @@
               "obstacle",
               "beset",
               "obstruct",
-              "tricky"
+              "tricky",
+              "handicap"
             ]
           },
           {
@@ -5700,7 +5699,6 @@
             "words": [
               "influential",
               "impress",
-              "impressive",
               "overwhelm",
               "reaction",
               "detrimental",
@@ -5767,8 +5765,7 @@
               "limp",
               "stagger",
               "stroll",
-              "tread",
-              "hike"
+              "tread"
             ]
           },
           {
@@ -5790,7 +5787,6 @@
             "label": "进入与离开",
             "words": [
               "entry",
-              "evacuate",
               "intervene",
               "dive",
               "admission",
@@ -5817,7 +5813,6 @@
               "return",
               "linger",
               "retreat",
-              "detain",
               "rewind",
               "tropic"
             ]
@@ -5845,7 +5840,6 @@
             "label": "上升与下降",
             "words": [
               "descent",
-              "elevator",
               "escalate",
               "upgrade",
               "duck",
@@ -5890,7 +5884,9 @@
               "sneak",
               "stalk",
               "dodge",
-              "exile"
+              "exile",
+              "hiding",
+              "evade"
             ]
           },
           {
@@ -5954,7 +5950,8 @@
               "sitting",
               "perch",
               "wink",
-              "grace"
+              "grace",
+              "stand"
             ]
           },
           {
@@ -6144,14 +6141,14 @@
               "transmission",
               "diffusion",
               "propagate",
-              "propagation"
+              "propagation",
+              "transference"
             ]
           },
           {
             "id": "col-unit-131",
             "label": "收集与积累",
             "words": [
-              "collective",
               "heap",
               "pile",
               "accumulate",
@@ -6162,7 +6159,8 @@
               "amass",
               "cumulative",
               "stack",
-              "accumulative"
+              "accumulative",
+              "bunch"
             ]
           },
           {
@@ -6254,7 +6252,8 @@
               "knot",
               "inherent",
               "intrinsically",
-              "fixed"
+              "fixed",
+              "loose"
             ]
           },
           {
@@ -6273,7 +6272,8 @@
               "array",
               "cluster",
               "batch",
-              "placement"
+              "placement",
+              "reshuffle"
             ]
           }
         ]
@@ -6476,9 +6476,7 @@
               "neutralize",
               "clearing",
               "deduct",
-              "deductible",
               "abolish",
-              "disarmament",
               "exemption",
               "elimination"
             ]
@@ -6493,7 +6491,6 @@
               "copy",
               "tag",
               "caption",
-              "title",
               "notation",
               "mark",
               "underline",
@@ -6607,7 +6604,6 @@
               "waggon",
               "wagon",
               "caravan",
-              "prototype",
               "hybrid",
               "locomotive"
             ]
@@ -6646,7 +6642,6 @@
               "fleet",
               "liner",
               "boating",
-              "arrow",
               "helicopter",
               "jet",
               "rocket",
@@ -6742,7 +6737,9 @@
               "contractor",
               "architecture",
               "lofty",
-              "design"
+              "design",
+              "platform",
+              "prop"
             ]
           },
           {
@@ -6760,7 +6757,8 @@
               "lock",
               "ladder",
               "entrance",
-              "cavity"
+              "cavity",
+              "bar"
             ]
           },
           {
@@ -6775,7 +6773,6 @@
               "pavement",
               "lap",
               "avenue",
-              "choke",
               "bridge",
               "freeway",
               "sideway",
@@ -6801,7 +6798,6 @@
             "id": "col-unit-156",
             "label": "场馆与公共建筑",
             "words": [
-              "nursery",
               "stadium",
               "cinema",
               "lobby",
@@ -6811,7 +6807,6 @@
               "openly",
               "studio",
               "palace",
-              "airport",
               "warehouse",
               "museum",
               "casino",
@@ -6836,7 +6831,6 @@
               "sprawl",
               "municipal",
               "parish",
-              "profile",
               "cosmopolitan",
               "park",
               "city",
@@ -6847,7 +6841,8 @@
               "skyline",
               "suburb",
               "suburban",
-              "township"
+              "township",
+              "hometown"
             ]
           },
           {
@@ -6860,7 +6855,7 @@
               "drainage",
               "pipe",
               "plug",
-              "electricity"
+              "elevator"
             ]
           }
         ]
@@ -6895,7 +6890,6 @@
             "id": "col-unit-160",
             "label": "肢体与骨骼",
             "words": [
-              "hip",
               "ankle",
               "belly",
               "breast",
@@ -6978,7 +6972,8 @@
               "throat",
               "gasp",
               "urinate",
-              "sneeze"
+              "sneeze",
+              "choke"
             ]
           },
           {
@@ -7001,7 +6996,6 @@
               "perceptive",
               "insightful",
               "vision",
-              "intuition",
               "intuitive",
               "apparent",
               "monitor",
@@ -7102,7 +7096,6 @@
               "hysterical",
               "serious",
               "feverish",
-              "handicap",
               "infectious",
               "paralyse",
               "paralyze",
@@ -7214,7 +7207,10 @@
               "therapy",
               "acupuncture",
               "psychiatric",
-              "malpractice"
+              "malpractice",
+              "abortion",
+              "transplantation",
+              "discharge"
             ]
           },
           {
@@ -7298,7 +7294,6 @@
             "words": [
               "addict",
               "habit",
-              "firework",
               "smoker",
               "cigar",
               "smoke",
@@ -7501,10 +7496,10 @@
               "reproductive",
               "biochemical",
               "biotechnology",
-              "develop",
               "evolution",
               "evolutionary",
-              "reproduction"
+              "reproduction",
+              "colony"
             ]
           }
         ]
@@ -7544,7 +7539,6 @@
               "bloom",
               "blossom",
               "wither",
-              "crown",
               "bamboo",
               "botanical",
               "bush",
@@ -7587,11 +7581,9 @@
               "farm",
               "plantation",
               "ranch",
-              "transference",
               "irrigate",
               "irrigation",
-              "cultivation",
-              "transplantation"
+              "cultivation"
             ]
           },
           {
@@ -7611,8 +7603,6 @@
               "soil",
               "fertile",
               "fertility",
-              "marsh",
-              "assimilate",
               "saturation"
             ]
           },
@@ -7705,9 +7695,7 @@
               "marine",
               "pirate",
               "anchorage",
-              "sponge",
               "seashell",
-              "depth",
               "gulf",
               "seaweed",
               "Atlantic",
@@ -7728,7 +7716,6 @@
               "tidal",
               "tide",
               "piracy",
-              "customs",
               "offshore",
               "port",
               "seaside",
@@ -7749,7 +7736,8 @@
               "lake",
               "pond",
               "stream",
-              "flow"
+              "flow",
+              "marsh"
             ]
           },
           {
@@ -7774,7 +7762,8 @@
               "diamond",
               "crystal",
               "jewel",
-              "pearl"
+              "pearl",
+              "stone"
             ]
           },
           {
@@ -7837,7 +7826,6 @@
               "kingdom",
               "Switzerland",
               "Tibet",
-              "congressional",
               "motherland",
               "nationwide",
               "London",
@@ -7867,7 +7855,6 @@
               "Swiss",
               "ancestor",
               "ancestry",
-              "clan",
               "tribal",
               "tribe",
               "colonial",
@@ -7905,7 +7892,6 @@
               "star",
               "lunar",
               "planetary",
-              "heaven",
               "orbit",
               "orbital",
               "observatory",
@@ -7975,7 +7961,6 @@
               "smoggy",
               "stormy",
               "rainbow",
-              "kite",
               "wavy"
             ]
           },
@@ -7985,7 +7970,6 @@
             "words": [
               "doom",
               "catastrophe",
-              "spontaneity",
               "pop",
               "catastrophic",
               "disastrous",
@@ -8165,7 +8149,7 @@
               "specialisation",
               "specialization",
               "hacker",
-              "tech"
+              "consultant"
             ]
           },
           {
@@ -8266,7 +8250,6 @@
               "supervisor",
               "superintendent",
               "dominance",
-              "sovereign",
               "supremacy",
               "mentor",
               "appoint",
@@ -8274,8 +8257,6 @@
               "ascendance",
               "lead",
               "dominate",
-              "regardless",
-              "irrespective",
               "control",
               "manage",
               "oversee",
@@ -8293,7 +8274,8 @@
               "executive",
               "management",
               "managerial",
-              "trustee"
+              "trustee",
+              "subordination"
             ]
           },
           {
@@ -8351,7 +8333,8 @@
               "combination",
               "convergence",
               "fusion",
-              "joint"
+              "joint",
+              "collective"
             ]
           },
           {
@@ -8423,7 +8406,6 @@
             "label": "分配与供应",
             "words": [
               "ration",
-              "match",
               "provide",
               "allotment",
               "adequately",
@@ -8446,7 +8428,6 @@
               "opponent",
               "rivalry",
               "jockey",
-              "emulation",
               "compete",
               "contestant",
               "competition",
@@ -8521,7 +8502,6 @@
               "ware",
               "commodity",
               "item",
-              "consultant",
               "grocery",
               "goods",
               "supermarket",
@@ -8543,7 +8523,8 @@
               "voucher",
               "affordability",
               "affordable",
-              "clearance"
+              "clearance",
+              "hike"
             ]
           },
           {
@@ -8578,7 +8559,8 @@
               "import",
               "commerce",
               "exportation",
-              "importation"
+              "importation",
+              "customs"
             ]
           },
           {
@@ -8604,7 +8586,6 @@
               "production",
               "yield",
               "produce",
-              "abortion",
               "factory",
               "industry",
               "industrial",
@@ -8652,8 +8633,6 @@
             "id": "col-unit-223",
             "label": "货币与支付",
             "words": [
-              "prop",
-              "platform",
               "afford",
               "cash",
               "cent",
@@ -8690,7 +8669,8 @@
               "toll",
               "tuition",
               "subsidise",
-              "subsidize"
+              "subsidize",
+              "deductible"
             ]
           },
           {
@@ -8755,7 +8735,9 @@
               "middle-class",
               "abundant",
               "abundance",
-              "affluence"
+              "affluence",
+              "possess",
+              "rich"
             ]
           },
           {
@@ -8769,7 +8751,8 @@
               "taxation",
               "auditor",
               "accountancy",
-              "accounting"
+              "accounting",
+              "auditing"
             ]
           },
           {
@@ -8792,8 +8775,7 @@
               "economic",
               "economy",
               "recession",
-              "economics",
-              "rich"
+              "economics"
             ]
           },
           {
@@ -8845,8 +8827,7 @@
               "provision",
               "regulatory",
               "decree",
-              "statutory",
-              "pattern"
+              "statutory"
             ]
           },
           {
@@ -8949,7 +8930,10 @@
               "fraud",
               "infringement",
               "forgery",
-              "smuggling"
+              "smuggling",
+              "persecution",
+              "bully",
+              "detain"
             ]
           },
           {
@@ -8989,7 +8973,9 @@
               "oblige",
               "slavery",
               "sovereignty",
-              "behalf"
+              "behalf",
+              "privilege",
+              "privileged"
             ]
           },
           {
@@ -9015,7 +9001,8 @@
               "protest",
               "petition",
               "demonstration",
-              "discord"
+              "discord",
+              "movement"
             ]
           },
           {
@@ -9072,17 +9059,16 @@
               "firefighter",
               "fireman",
               "incident",
-              "salvation",
               "disaster",
               "salvage",
-              "frantically",
               "rescue",
               "encounter",
               "ambulance",
               "emergency",
               "accidental",
               "accident",
-              "evacuation"
+              "evacuation",
+              "evacuate"
             ]
           }
         ]
@@ -9120,7 +9106,10 @@
               "senate",
               "bureaucracy",
               "legislator",
-              "presidency"
+              "presidency",
+              "royal",
+              "congressional",
+              "crown"
             ]
           },
           {
@@ -9146,7 +9135,6 @@
               "election",
               "nominate",
               "nominee",
-              "reign",
               "turnout",
               "ruler",
               "political",
@@ -9169,7 +9157,6 @@
               "alien",
               "envoy",
               "patriot",
-              "colony",
               "international",
               "diplomacy",
               "imperialist",
@@ -9186,7 +9173,8 @@
               "republic",
               "abroad",
               "foreign",
-              "overseas"
+              "overseas",
+              "sovereign"
             ]
           },
           {
@@ -9217,7 +9205,8 @@
               "besiege",
               "loot",
               "trench",
-              "war"
+              "war",
+              "disarmament"
             ]
           },
           {
@@ -9426,7 +9415,8 @@
               "scholastic",
               "schooling",
               "polytechnic",
-              "term"
+              "term",
+              "elementary"
             ]
           },
           {
@@ -9470,7 +9460,6 @@
               "eligible",
               "eminence",
               "rigorous",
-              "possess",
               "admittance",
               "enrol",
               "enrollment",
@@ -9514,8 +9503,7 @@
               "finding",
               "revelation",
               "specimen",
-              "clone",
-              "simulate"
+              "clone"
             ]
           },
           {
@@ -9523,11 +9511,11 @@
             "label": "统计与数据",
             "words": [
               "census",
-              "auditing",
               "statistics",
               "datum",
               "statistic",
-              "statistical"
+              "statistical",
+              "average"
             ]
           },
           {
@@ -9547,7 +9535,6 @@
               "tick",
               "rifle",
               "censor",
-              "censorship",
               "discover",
               "explore",
               "analyse",
@@ -9607,7 +9594,8 @@
               "catalog",
               "index",
               "encyclopaedia",
-              "encyclopedia"
+              "encyclopedia",
+              "title"
             ]
           },
           {
@@ -9634,7 +9622,8 @@
               "transcript",
               "autobiographic",
               "autobiographical",
-              "edit"
+              "edit",
+              "preface"
             ]
           }
         ]
@@ -9735,7 +9724,6 @@
               "translate",
               "translation",
               "context",
-              "preface",
               "Arabic",
               "contextual"
             ]
@@ -9857,7 +9845,6 @@
               "expressive",
               "narrate",
               "narration",
-              "narrator",
               "summarise",
               "summarize",
               "indicate",
@@ -9888,7 +9875,9 @@
               "manifestation",
               "metaphorical",
               "portrayal",
-              "elaboration"
+              "elaboration",
+              "suggestive",
+              "exponent"
             ]
           }
         ]
@@ -9991,7 +9980,8 @@
               "mail",
               "fax",
               "postbox",
-              "postcode"
+              "postcode",
+              "telegram"
             ]
           },
           {
@@ -10013,7 +10003,8 @@
               "symbol",
               "graphically",
               "illustration",
-              "indicator"
+              "indicator",
+              "arrow"
             ]
           },
           {
@@ -10024,7 +10015,6 @@
               "secrecy",
               "synthesise",
               "synthesize",
-              "hiding",
               "source",
               "identification",
               "confidential",
@@ -10072,7 +10062,8 @@
               "bass",
               "rhythm",
               "rhythmic",
-              "tune"
+              "tune",
+              "concert"
             ]
           },
           {
@@ -10083,7 +10074,6 @@
               "satirist",
               "witch",
               "biography",
-              "horror",
               "irony",
               "tragedy",
               "comic",
@@ -10109,7 +10099,8 @@
               "biographical",
               "legendary",
               "mythical",
-              "plot"
+              "plot",
+              "narrator"
             ]
           },
           {
@@ -10174,7 +10165,6 @@
             "label": "文化与习俗",
             "words": [
               "mainstream",
-              "concert",
               "civilise",
               "civilize",
               "formal",
@@ -10189,7 +10179,8 @@
               "cultural",
               "Thanksgiving",
               "renaissance",
-              "assimilation"
+              "assimilation",
+              "casual"
             ]
           },
           {
@@ -10211,7 +10202,9 @@
               "contemporary",
               "era",
               "epoch",
-              "medieval"
+              "medieval",
+              "historic",
+              "reign"
             ]
           },
           {
@@ -10268,7 +10261,9 @@
               "Christianity",
               "scripture",
               "cult",
-              "paradise"
+              "paradise",
+              "salvation",
+              "heaven"
             ]
           },
           {
@@ -10314,7 +10309,6 @@
               "skateboard",
               "football",
               "marathon",
-              "movement",
               "swim",
               "skating",
               "skiing",
@@ -10396,7 +10390,9 @@
               "lottery",
               "chess",
               "entertainment",
-              "game"
+              "game",
+              "firework",
+              "kite"
             ]
           },
           {
@@ -10458,7 +10454,6 @@
               "station",
               "tram",
               "shuttle",
-              "stand",
               "commute",
               "transit",
               "cab",
@@ -10470,7 +10465,8 @@
               "metro",
               "subway",
               "dock",
-              "wharf"
+              "wharf",
+              "airport"
             ]
           }
         ]
@@ -10513,7 +10509,6 @@
               "darken",
               "gold",
               "illumination",
-              "glamour",
               "glamourous",
               "black",
               "colour",
@@ -10531,8 +10526,6 @@
               "shallow",
               "demonstrative",
               "prominent",
-              "suggestive",
-              "superficial",
               "telling",
               "trace",
               "conspicuous",
@@ -10587,7 +10580,8 @@
               "diameter",
               "expansive",
               "high",
-              "altitude"
+              "altitude",
+              "depth"
             ]
           },
           {
@@ -10598,7 +10592,6 @@
               "considerable",
               "size",
               "chunk",
-              "trivial",
               "trifle",
               "strength",
               "mass",
@@ -10633,7 +10626,6 @@
               "sizable",
               "tremendous",
               "big",
-              "particle",
               "voluminous"
             ]
           },
@@ -10654,7 +10646,9 @@
               "stiff",
               "rough",
               "firm",
-              "durability"
+              "durability",
+              "soften",
+              "superficial"
             ]
           },
           {
@@ -10681,7 +10675,6 @@
               "nickel",
               "copper",
               "ivory",
-              "stone",
               "plastic",
               "silver",
               "wooden",
@@ -10698,7 +10691,6 @@
             "label": "外观与美丑",
             "words": [
               "grand",
-              "scandal",
               "lovely",
               "seem",
               "ugly",
@@ -10720,7 +10712,9 @@
               "slender",
               "beauty",
               "gorgeous",
-              "magnificent"
+              "magnificent",
+              "profile",
+              "glamour"
             ]
           },
           {
@@ -10741,10 +10735,8 @@
               "icy",
               "moist",
               "moisture",
-              "soften",
               "stuffy",
               "normal",
-              "average",
               "freeze",
               "ice",
               "temperature",
@@ -10791,7 +10783,8 @@
               "embody",
               "facet",
               "subtlety",
-              "trait"
+              "trait",
+              "pattern"
             ]
           },
           {
@@ -10813,7 +10806,8 @@
               "multiple",
               "analogue",
               "assorted",
-              "assortment"
+              "assortment",
+              "substitute"
             ]
           },
           {
@@ -10834,7 +10828,6 @@
               "equivalence",
               "equivalent",
               "identical",
-              "relativity",
               "resemblance",
               "seemingly",
               "homogeneous",
@@ -10846,7 +10839,8 @@
               "akin",
               "analogous",
               "correlative",
-              "reciprocal"
+              "reciprocal",
+              "match"
             ]
           },
           {
@@ -10867,7 +10861,9 @@
               "comparative",
               "distinct",
               "comparison",
-              "contrast"
+              "contrast",
+              "versus",
+              "unlike"
             ]
           },
           {
@@ -10880,12 +10876,10 @@
               "usually",
               "commonplace",
               "customary",
-              "privileged",
               "strange",
               "odd",
               "weird",
               "general",
-              "privilege",
               "peculiar",
               "preferential",
               "specifically",
@@ -10910,7 +10904,8 @@
               "especially",
               "generally",
               "normally",
-              "rarity"
+              "rarity",
+              "bizarre"
             ]
           },
           {
@@ -11158,7 +11153,8 @@
               "percent",
               "percentage",
               "proportional",
-              "ratio"
+              "ratio",
+              "fraction"
             ]
           },
           {
@@ -11212,7 +11208,6 @@
               "count",
               "multiply",
               "subtract",
-              "fraction",
               "aggregate",
               "calculator",
               "algebra",
@@ -11390,7 +11385,6 @@
             "label": "物理与力学",
             "words": [
               "physicist",
-              "impulse",
               "magnetic",
               "inertia",
               "momentum",
@@ -11407,7 +11401,8 @@
               "mechanics",
               "optical",
               "force",
-              "dynamics"
+              "dynamics",
+              "relativity"
             ]
           },
           {
@@ -11440,7 +11435,6 @@
               "molecule",
               "nucleus",
               "atomic",
-              "bead",
               "molecular",
               "element",
               "atom",
@@ -11453,7 +11447,8 @@
               "sodium",
               "sulfur",
               "sulphur",
-              "uranium"
+              "uranium",
+              "particle"
             ]
           },
           {
@@ -11514,12 +11509,12 @@
               "insulator",
               "electric",
               "electrical",
-              "telegram",
               "telegraph",
               "cable",
               "volt",
               "voltage",
-              "circuit"
+              "circuit",
+              "electricity"
             ]
           },
           {
@@ -11581,7 +11576,9 @@
               "automation",
               "query",
               "output",
-              "process"
+              "process",
+              "emulation",
+              "simulate"
             ]
           },
           {
@@ -11632,7 +11629,9 @@
               "technical",
               "advanced",
               "high-tech",
-              "technological"
+              "technological",
+              "prototype",
+              "tech"
             ]
           },
           {
@@ -11837,7 +11836,8 @@
               "fluctuate",
               "fluctuation",
               "phase",
-              "increasingly"
+              "increasingly",
+              "develop"
             ]
           },
           {
@@ -11979,10 +11979,8 @@
               "September",
               "calendar",
               "monthly",
-              "periodic",
               "quarterly",
-              "annual",
-              "weekly"
+              "annual"
             ]
           },
           {
@@ -12105,7 +12103,6 @@
               "everyday",
               "occasional",
               "habitual",
-              "reshuffle",
               "reuse",
               "repeat",
               "incidentally",
@@ -12131,7 +12128,9 @@
               "occasionally",
               "oftentimes",
               "rarely",
-              "repeatedly"
+              "repeatedly",
+              "periodic",
+              "weekly"
             ]
           },
           {
@@ -12285,14 +12284,15 @@
               "upper",
               "upstairs",
               "within",
-              "atop"
+              "atop",
+              "outdoor",
+              "outdoors"
             ]
           },
           {
             "id": "col-unit-348",
             "label": "前后与周围",
             "words": [
-              "backyard",
               "advance",
               "back",
               "backward",
@@ -12455,7 +12455,9 @@
               "mostly",
               "scarcely",
               "range",
-              "domain"
+              "domain",
+              "extreme",
+              "substantial"
             ]
           },
           {
@@ -12499,7 +12501,6 @@
             "id": "col-unit-355",
             "label": "转折与让步",
             "words": [
-              "unlike",
               "although",
               "yet",
               "concession",
@@ -12507,7 +12508,6 @@
               "roundabout",
               "redirect",
               "despite",
-              "versus",
               "convertible",
               "inversion",
               "invert",
@@ -12620,7 +12620,6 @@
               "cue",
               "whoever",
               "imply",
-              "exponent",
               "anybody",
               "anyone",
               "anything",
@@ -12677,7 +12676,6 @@
               "thirty",
               "sixty",
               "trillion",
-              "elementary",
               "eight",
               "eighth",
               "eighty",
@@ -12730,7 +12728,9 @@
               "aboard",
               "off",
               "against",
-              "considering"
+              "considering",
+              "irrespective",
+              "regardless"
             ]
           },
           {

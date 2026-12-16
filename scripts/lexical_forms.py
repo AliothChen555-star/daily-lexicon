@@ -7,8 +7,8 @@ PUNCT = str.maketrans({"’": "'", "‐": "-", "‑": "-"})
 # Only the value of a named inflection may supply a new spelling. Never tokenise
 # free-form explanations or phonetic transcriptions as English words.
 FORM_FIELD = re.compile(
-    r'^(?:过去式(?:[和与及]过去分词)?|过去分词|现在分词|第三人称(?:单数)?|复数|比较级|最高级|宾格|(?:形容词性|名词性)物主代词)'
-    r'(?:是|为)?[ ：:]*([a-z]+(?:(?:\s*(?:或|、)\s*|\s+/\s+)[a-z]+)*)(?=$|[ /，。、])', re.I)
+    r'^(?:过去式(?:[和与及]过去分词)?|过去分词|现在时|现在分词|所有格|第三人称(?:单数)?|复数|比较级|最高级|宾格|(?:形容词性|名词性)物主代词)'
+    r'(?:是|为)?[ ：:]*([a-z]+(?:(?:\s*(?:或|、)\s*|\s+/\s+)[a-z]+)*)(?=$|[ /，。、（(])', re.I)
 
 
 def normalized_spelling(text):

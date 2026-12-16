@@ -64,7 +64,7 @@ export function matchesWord(w: Word, query: string) {
       ...(w.variants ?? []).map(v => v.form)].join('\n').normalize('NFC').toLowerCase().replaceAll('’', "'");
     const forms = new Set<string>();
     for (const note of w.forms) {
-      const match = /^(?:过去式(?:[和与及]过去分词)?|过去分词|现在分词|第三人称(?:单数)?|复数|比较级|最高级|宾格|(?:形容词性|名词性)物主代词)(?:是|为)?[ ：:]*([a-z]+(?:(?:\s*(?:或|、)\s*|\s+\/\s+)[a-z]+)*)/i.exec(note);
+      const match = /^(?:过去式(?:[和与及]过去分词)?|过去分词|现在时|现在分词|所有格|第三人称(?:单数)?|复数|比较级|最高级|宾格|(?:形容词性|名词性)物主代词)(?:是|为)?[ ：:]*([a-z]+(?:(?:\s*(?:或|、)\s*|\s+\/\s+)[a-z]+)*)(?=$|[ \/，。、（(])/i.exec(note);
       if (match) for (const form of match[1].toLowerCase().split(/[^a-z]+/)) forms.add(form);
     }
     entry = { text, forms };

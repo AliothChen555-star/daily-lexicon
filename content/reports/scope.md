@@ -1,6 +1,6 @@
 # 词库范围与词卡清点
 
-内容版本：0.7.1。范围采用[官方词表](https://cet.neea.edu.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf)与[ECDICT基础及参考标签](https://github.com/skywind3000/ECDICT)。ECDICT固定提交 `39cfb9672c0906b63569e0453c2e6abfb9ab182a`。保留的字段仅为拼写和级别标签；未复制释义、例句、音标或音频。原始文件SHA-256：`d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc`。MIT许可见 `../scope/ECDICT-LICENSE`。
+内容版本：0.7.2。范围采用[官方词表](https://cet.neea.edu.cn/res/Home/1704/55b02330ac17274664f06d9d3db8249d.pdf)与[ECDICT基础及参考标签](https://github.com/skywind3000/ECDICT)。ECDICT固定提交 `39cfb9672c0906b63569e0453c2e6abfb9ab182a`。保留的字段仅为拼写和级别标签；未复制释义、例句、音标或音频。原始文件SHA-256：`d1ecbdf9ee2b920afb6f430ca6b6bb9f559588cf0dff86e04bd255f9390843cc`。MIT许可见 `../scope/ECDICT-LICENSE`。
 
 | 项目 | 数量 |
 | --- | ---: |
@@ -11,10 +11,12 @@
 | 需另行裁定的短语或特殊拼写 | 7 |
 | 本版可学习词卡 | 8381 |
 | 已制卡与候选名单相交 | 8368 |
-| 候选名单中尚未制作的词卡 | 7 |
+| 未单列卡片的原始候选键 | 7 |
+| 其中已核查的来源字形 | 7 |
+| 尚无说明的缺卡键 | 0 |
 | 主题 / 场景 / 概念 | 37 / 136 / 550 |
 | 构词归组覆盖 | 8381 |
-| 古典词根 / 现代词族 / 独立词组 | 15 / 2010 / 451 |
+| 古典词根 / 现代词族 / 独立词组 | 15 / 2010 / 452 |
 | 本地音频 | 25143 |
 | 结构、目标词与音频问题 | 0 |
 | 完整人工审核通过的卡片 | 0 |
@@ -36,4 +38,4 @@
 
 完整提取与当前卡片义项覆盖是两回事；8381张卡不能据拼写相交就视为覆盖所有官方义项。详见`scope-comparison.tsv`、`../scope/normalization-queue.json`与`../scope/homographs.json`。
 
-8381张卡片为原创辅助编写草稿，不能自动标为人工审核通过。`card-audit.tsv`逐卡记录分组、标签与缺项；`missing-cards.tsv`列出全部待制作目标词。音标、词义、搭配、词根证据与每段音频仍需要完整校审。
+8381张卡片为原创辅助编写草稿，不能自动标为人工审核通过。`card-audit.tsv`逐卡记录分组、标签与缺项；`missing-cards.tsv`列出未单列的原键、[核验结论](../scope/spelling-findings.json)对应的卡片及异拼。资料核查不代替正式范围署名。音标、词义、搭配、词根证据与每段音频仍需要完整校审。

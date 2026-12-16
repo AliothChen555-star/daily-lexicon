@@ -1,11 +1,11 @@
 {
   "id": "daily-lexicon-editorial",
-  "version": "0.7.1",
+  "version": "0.7.2",
   "catalogVersion": "0.7.0",
   "title": "基础与四六级词库",
   "channel": "development",
   "expectedWords": 8381,
   "license": "CC-BY-SA-4.0",
-  "notice": "当前已收录8381词。新增词卡采用离线音频。正文和词表字形仍在校审。",
+  "notice": "当前已收录8381词，含离线发音。逐卡人工校审和平台验收尚未完成。",
   "scopeId": "cet2016-basic-scope-v1"
 }

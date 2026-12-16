@@ -14,23 +14,9 @@ import subprocess
 import tempfile
 import wave
 
-from audio_assets import verify_voice, audio_duration, audio_filename, matching_opus_synthesis
+from audio_assets import verify_voice, audio_duration, audio_filename, matching_opus_synthesis, matching_wav_synthesis
 from content_core import ROOT, atomic_json, read_json
 
-
-OVERRIDES = {
-    'suspect': 'səspˈɛkt.', 'transport': 'tɹˈænspɔːɹt.', 'dictate': 'dˈɪkteɪt.',
-    'live': 'lˈɪv.', 'use': 'jˈuːz.', 'house': 'hˈaʊs.',
-    'frequent': 'fɹˈiːkwənt.', 'coordinate': 'koʊˈɔːɹdɪneɪt.',
-    'legitimate': 'lɪdʒˈɪtəmət.', 'replicate': 'ɹˈɛplɪkeɪt.',
-    'graduate': 'ɡɹˈædʒuˌeɪt.', 'route': 'ɹˈuːt.',
-    'download': 'dˈaʊnloʊd.', 'upload': 'ʌplˈoʊd.', 'update': 'ʌpdˈeɪt.',
-    'online': 'ˌɑːnlˈaɪn.',
-    'excerpt': 'ˈɛksɜːɹpt.', 'convict': 'kənvˈɪkt.',
-    'affiliate': 'ɐfˈɪlɪʲət.', 'refund': 'ɹˈiːfʌnd.',
-    'glossary': 'ɡlˈɑːsɚɹi.', 'longitude': 'lˈɑːndʒətuːd.', 'peninsula': 'pənˈɪnsələ.',
-    'console': 'kənsˈoʊl.',
-}
 
 OPUS_OPTIONS = (
     '-map_metadata', '-1', '-ar', '24000', '-ac', '1',
@@ -85,11 +71,6 @@ def load_voice(voice_directory, workers):
 
 
 def clip_settings(target, text, annotation, phonemizer):
-    if target.name == 'read.wav':
-        return Clip(target, text, 'reed.', None, phonemizer)
-    if target.suffix == '.wav' and target.stem in OVERRIDES:
-        return Clip(target, text, text, list(OVERRIDES[target.stem]), phonemizer)
-
     synthesis_text = annotation.get('synthesisText', text)
     override = annotation.get('audioPhonemes')
     if not isinstance(synthesis_text, str) or not synthesis_text.strip():
@@ -111,9 +92,7 @@ def matching_entry(clip, entry):
             return False
         if clip.phonemizer is not None and entry.get('phonemizer') != clip.phonemizer:
             return False
-    elif entry.get('synthesisText') != clip.synthesis_text or (
-        clip.override is not None and entry.get('phonemes') != [clip.override]
-    ):
+    elif not matching_wav_synthesis(entry, clip.synthesis_text, clip.override, clip.phonemizer):
         return False
     audio = target.read_bytes()
     if hashlib.sha256(audio).hexdigest() != entry.get('sha256'):
@@ -139,7 +118,7 @@ def scan_targets(content, directory, entries, phonemizers=None, opus_phonemizer=
             target = directory / name
             if target.is_symlink():
                 raise ValueError(f'音频路径是符号链接：{name}')
-            fallback = opus_phonemizer if target.suffix == '.ogg' else None
+            fallback = opus_phonemizer if target.suffix == '.ogg' else 'en-us'
             clip = clip_settings(target, text, annotation, phonemizers.get(word['source'], fallback))
             if matching_entry(clip, entries.get(name)):
                 continue
@@ -163,10 +142,9 @@ def phonemize_batch(voice, targets, default_phonemizer):
             'file': clip.target.name, 'text': clip.text,
             'synthesisText': clip.synthesis_text, 'phonemes': phonemes,
         }
-        if clip.target.suffix == '.ogg':
-            row['phonemizer'] = voice.config.espeak_voice
-            if clip.override is not None:
-                row['phonemeOverride'] = clip.override
+        row['phonemizer'] = voice.config.espeak_voice
+        if clip.override is not None:
+            row['phonemeOverride'] = clip.override
         yield clip.target, row
 
 

@@ -9,7 +9,7 @@ from pathlib import Path
 import sys
 
 from official_scope import PDF_SHA256, PDF_URL, comparable
-from study_scope import ROOT, load_scope, read_json
+from study_scope import ROOT, load_scope, read_json, spelling_findings
 
 
 # Checked against the printed indices of the pinned PDF. The cues are questions
@@ -113,17 +113,6 @@ DEFERRED = {
     'p.m.': '仅有参考四六级标签。核对时间缩写的大小写、句点和朗读方式。',
 }
 
-SPELLING_NOTES = {
-    'cance': '固定参考表仅有 gk 标签，无大纲行。原意未明，不据近形词猜改。',
-    'celcius': '原栏为 Celsius/-cius。对照 SI 单位名称 Celsius，保留原文供核。',
-    'connecxion': 'PDF 第20页说明明列 connection/connexion。第46页 -xion 等长替换多留了 c，'
-                  '建议排除误展开，另审 connexion 的收录方式。',
-    'humourous': '对照同一行的名词和形容词。核对词典的 humorous，勿机械保留名词中的 u。',
-    'instalation': '核对名词 installation，勿把动词 instal(l) 的括号规则直接套用到名词。',
-    'jewelery': '对读本栏的 jewellery 和基础参考另收的 jewelry，保留原栏供核。',
-    'sobre': '原栏为 sober/-re。核对 sober 的英语用法，其他语种的同形词不足以确定异拼。',
-}
-
 HAND_FILLED = ('decision', 'reviewer', 'evidence')
 REVIEW_SHEETS = ('decisions', 'variants', 'homographs')
 FACTS = ('kind', 'word', 'spelling', 'card', 'cardId', 'studyLevel', 'tags', 'proposal', 'reason',
@@ -131,10 +120,10 @@ FACTS = ('kind', 'word', 'spelling', 'card', 'cardId', 'studyLevel', 'tags', 'pr
          'row', 'rowForms', 'source', 'references')
 
 
-def variant_advice(expression, spelling):
+def variant_advice(expression, spelling, findings):
     key = spelling.casefold()
-    if key in SPELLING_NOTES:
-        return '建议不单列', SPELLING_NOTES[key]
+    if key in findings:
+        return '资料核验后不单列', findings[key]['reason']
     if key in {'honourary', 'glamourous', 'cigaret', 'instal'}:
         return '保留待辨', '对照批次词典线索核对使用频率和推荐拼写，避免两形无区别地并教。'
     if expression in ('Biblical/biblical', 'Internet/internet'):
@@ -142,7 +131,7 @@ def variant_advice(expression, spelling):
     if expression in ('advisor/-er', 'labo(u)r', 'skeptical/sceptical', 'judg(e)ment', 'specialty/speciality'):
         return '建议保留', '第20页说明也列出这组异拼，核对两个拼写的展示与索引。'
     if expression == 'connection/-xion':
-        return '建议保留', '第20页说明直接列有 connection，另核对同栏的缩写式替换。'
+        return '建议保留', '第20页列出 connection/connexion。原卡已收录 connexion 作为检索异拼。'
     if expression == 'a/an':
         return '分别保留', '核对两个冠词形式与后接读音的搭配。'
     if expression == "coup(d'état)":
@@ -226,6 +215,10 @@ def tables(root=ROOT):
         raise ValueError('原始 PDF 与所核词表不符。')
     entries = scope['entries']
     cards, catalogs, checks, questions = sources(root)
+    current = read_json(root / 'src/data/content.json')
+    findings = spelling_findings(scope, {w['word'].casefold():w for w in current['words']}, root)
+    for key, finding in findings.items():
+        checks[key].append(finding['reference'])
     result = {name:[] for name in ('variants', 'homographs', 'decisions', 'supplement')}
     cells, heads = defaultdict(list), defaultdict(list)
     proposed = []
@@ -268,7 +261,7 @@ def tables(root=ROOT):
     for record, form in proposed:
         for spelling in form['variants']:
             add('variants', 'normalization', spelling, locate(record, form),
-                *variant_advice(form['expression'], spelling))
+                *variant_advice(form['expression'], spelling, findings))
 
     for word, rows in sorted(groups.items()):
         for record, form in rows:
@@ -290,12 +283,12 @@ def tables(root=ROOT):
         question = questions.get(word)
         if question and (question['display'] != entry['display'] or question['evidence'] != entry['evidence']):
             raise ValueError(f'词目 {word} 的批次证据与范围索引不符。')
-        if word in SPELLING_NOTES and not question:
+        if word in findings and not question:
             raise ValueError(f'找不到 {word} 的批次核对记录。')
         where = locate(*cells[word][0]) if cells[word] else {'source':ecdict}
-        proposal = '建议不单列' if word in SPELLING_NOTES else '核对缺卡'
+        proposal = '资料核验后不单列' if word in findings else '核对缺卡'
         add('decisions', 'missing', entry['display'], where, proposal,
-            SPELLING_NOTES.get(word, '暂定目标缺卡。先核对来源是否支持独立收录。'))
+            findings.get(word, {}).get('reason', '暂定目标缺卡。先核对来源是否支持独立收录。'))
     for item in scope['source']['deferredEntries']:
         word = item['word']
         where = {'source':'content/scope/source.json#deferredEntries'}
